@@ -1,0 +1,124 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Irakli_Bagration_of_Mukhrani a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Irakli_Bagration_of_Mukhrani ;
+    :hasChild data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Irakli_Bagration_of_Mukhrani,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasSex data:male ;
+    :hasSon data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isAncestorOf data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isBloodrelationOf data:Irakli_Bagration_of_Mukhrani ;
+    :isBrotherOf data:Irakli_Bagration_of_Mukhrani ;
+    :isFatherOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isParentOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSiblingOf data:Irakli_Bagration_of_Mukhrani ;
+    :isUncleOf data:Bagrat_de_Bagration_y_de_Baviera .
+
+data:Prince_Ferdinand_of_Bavaria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Ferdinand_of_Bavaria ;
+    :hasChild data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasDaughter data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasSex data:male ;
+    :isAncestorOf data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isBloodrelationOf data:Prince_Ferdinand_of_Bavaria ;
+    :isBrotherOf data:Prince_Ferdinand_of_Bavaria ;
+    :isFatherOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isParentOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isSiblingOf data:Prince_Ferdinand_of_Bavaria ;
+    :isUncleOf data:Infanta_Maria_de_las_Mercedes_of_Spain .
+
+data:Prince_Juan_de_Bagration-Mukhrani a :Man,
+        :Person ;
+    :hasAncestor data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasBrother data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasFather data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasParent data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani,
+        data:Prince_Ferdinand_of_Bavaria,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isBrotherOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isChildOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSiblingOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isSonOf data:Bagrat_de_Bagration_y_de_Baviera .
+
+data:Infanta_Maria_de_las_Mercedes_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Ferdinand_of_Bavaria ;
+    :hasChild data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasFather data:Prince_Ferdinand_of_Bavaria ;
+    :hasParent data:Prince_Ferdinand_of_Bavaria ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasSon data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isAncestorOf data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isAuntOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isBloodrelationOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isChildOf data:Prince_Ferdinand_of_Bavaria ;
+    :isDaughterOf data:Prince_Ferdinand_of_Bavaria ;
+    :isMotherOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isParentOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSiblingOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isSisterOf data:Infanta_Maria_de_las_Mercedes_of_Spain .
+
+data:Bagrat_de_Bagration_y_de_Baviera a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasBrother data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasChild data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasFather data:Irakli_Bagration_of_Mukhrani ;
+    :hasMother data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasParent data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani,
+        data:Prince_Ferdinand_of_Bavaria,
+        data:Prince_Juan_de_Bagration-Mukhrani ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isAncestorOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isBloodrelationOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isBrotherOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isChildOf data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :isFatherOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isParentOf data:Prince_Juan_de_Bagration-Mukhrani ;
+    :isSiblingOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSonOf data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :isUncleOf data:Prince_Juan_de_Bagration-Mukhrani .
+

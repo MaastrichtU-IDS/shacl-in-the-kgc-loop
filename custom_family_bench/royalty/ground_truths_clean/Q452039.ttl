@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Isabelle_of_Orléans-Braganza a :Person ;
+    :hasSex data:female .
+
+data:Prince_Aimone-_6th_Duke_of_Aosta a :Person ;
+    :hasParent data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasSex data:male .
+
+data:Prince_Philippe-_Count_of_Paris a :Person ;
+    :hasSex data:male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:Prince_Aimone-_4th_Duke_of_Aosta a :Person ;
+    :hasParent data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasSex data:male .
+
+data:Prince_Amedeo-_5th_Duke_of_Aosta a :Person ;
+    :hasParent data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSex data:male .
+
+data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta a :Person ;
+    :hasSex data:male .
+
+data:Princess_Irene-_Duchess_of_Aosta a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

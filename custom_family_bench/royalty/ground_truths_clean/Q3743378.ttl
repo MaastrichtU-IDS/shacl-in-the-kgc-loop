@@ -1,0 +1,49 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Amelia_Windsor a :Person ;
+    :hasParent data:George_Windsor-_Earl_of_St_Andrews,
+        data:Sylvana_Windsor-_Countess_of_St_Andrews ;
+    :hasSex data:female .
+
+data:Edward_Windsor-_Lord_Downpatrick a :Person ;
+    :hasParent data:George_Windsor-_Earl_of_St_Andrews,
+        data:Sylvana_Windsor-_Countess_of_St_Andrews ;
+    :hasSex data:male .
+
+data:Lord_Nicholas_Windsor a :Person ;
+    :hasParent data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:Marina_Windsor a :Person ;
+    :hasParent data:George_Windsor-_Earl_of_St_Andrews,
+        data:Sylvana_Windsor-_Countess_of_St_Andrews ;
+    :hasSex data:female .
+
+data:Prince_George-_Duke_of_Kent a :Person ;
+    :hasSex data:male .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Katharine-_Duchess_of_Kent a :Person ;
+    :hasSex data:female .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent,
+        data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:George_Windsor-_Earl_of_St_Andrews a :Person ;
+    :hasParent data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:Sylvana_Windsor-_Countess_of_St_Andrews a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

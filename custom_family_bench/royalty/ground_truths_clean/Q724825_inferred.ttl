@@ -1,0 +1,356 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Marina_Karella a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasDaughter data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasRelation data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Marina_Karella ;
+    :isAncestorOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isAuntOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Marina_Karella ;
+    :isMotherOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isParentOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSiblingOf data:Marina_Karella ;
+    :isSisterOf data:Marina_Karella .
+
+data:Prince_Henri_dOrléans a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Jean_dOrléans_1 ;
+    :hasBrother data:Prince_Henri_dOrléans ;
+    :hasFather data:Prince_Jean_dOrléans_1 ;
+    :hasParent data:Prince_Jean_dOrléans_1 ;
+    :hasRelation data:Prince_Henri_dOrléans,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Françoise_of_Orléans ;
+    :isBloodrelationOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isBrotherOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isChildOf data:Prince_Jean_dOrléans_1 ;
+    :isSiblingOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isSonOf data:Prince_Jean_dOrléans_1 ;
+    :isUncleOf data:Prince_Michael_of_Greece_and_Denmark .
+
+data:Constantine_I_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece ;
+    :hasBrother data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasParent data:George_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isBrotherOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece ;
+    :isSiblingOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_Michael_of_Greece_and_Denmark .
+
+data:Prince_Jean_dOrléans_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Jean_dOrléans_1 ;
+    :hasChild data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :hasDaughter data:Princess_Françoise_of_Orléans ;
+    :hasRelation data:Prince_Henri_dOrléans,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Henri_dOrléans ;
+    :isAncestorOf data:Prince_Henri_dOrléans,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Prince_Jean_dOrléans_1 ;
+    :isBrotherOf data:Prince_Jean_dOrléans_1 ;
+    :isFatherOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isParentOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isSiblingOf data:Prince_Jean_dOrléans_1 ;
+    :isUncleOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans .
+
+data:Prince_Nicholas_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece ;
+    :hasBrother data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasParent data:George_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isBrotherOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece ;
+    :isSiblingOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_Michael_of_Greece_and_Denmark .
+
+data:Princess_Françoise_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Jean_dOrléans_1 ;
+    :hasBrother data:Prince_Henri_dOrléans ;
+    :hasChild data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasFather data:Prince_Jean_dOrléans_1 ;
+    :hasParent data:Prince_Jean_dOrléans_1 ;
+    :hasRelation data:Prince_Henri_dOrléans,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Françoise_of_Orléans ;
+    :hasSon data:Prince_Michael_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isAuntOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isChildOf data:Prince_Jean_dOrléans_1 ;
+    :isDaughterOf data:Prince_Jean_dOrléans_1 ;
+    :isMotherOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans ;
+    :isSisterOf data:Prince_Henri_dOrléans,
+        data:Princess_Françoise_of_Orléans .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isAncestorOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isParentOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark .
+
+data:Prince_Christopher_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece ;
+    :hasBrother data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasChild data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasParent data:George_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Michael_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isBrotherOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece ;
+    :isFatherOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_Michael_of_Greece_and_Denmark .
+
+data:Princess_Alexandra_of_Greece a :Person,
+        :Woman ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Marina_Karella,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :hasFather data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasMother data:Marina_Karella ;
+    :hasParent data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Marina_Karella,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isChildOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isDaughterOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSisterOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta .
+
+data:Princess_Olga-_Duchess_of_Aosta a :Person,
+        :Woman ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Marina_Karella,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :hasFather data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasMother data:Marina_Karella ;
+    :hasParent data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Marina_Karella,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isChildOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isDaughterOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSisterOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta .
+
+data:Prince_Michael_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Jean_dOrléans_1,
+        data:Princess_Françoise_of_Orléans ;
+    :hasBrother data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasChild data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasDaughter data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasFather data:Prince_Christopher_of_Greece_and_Denmark ;
+    :hasMother data:Princess_Françoise_of_Orléans ;
+    :hasParent data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Marina_Karella,
+        data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Prince_Henri_dOrléans,
+        data:Prince_Jean_dOrléans_1,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Prince_Nicholas_of_Greece_and_Denmark,
+        data:Princess_Alexandra_of_Greece,
+        data:Princess_Françoise_of_Orléans,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isChildOf data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :isFatherOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isParentOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSiblingOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSonOf data:Prince_Christopher_of_Greece_and_Denmark,
+        data:Princess_Françoise_of_Orléans ;
+    :isUncleOf data:Princess_Alexandra_of_Greece,
+        data:Princess_Olga-_Duchess_of_Aosta .
+

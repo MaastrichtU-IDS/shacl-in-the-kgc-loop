@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Carlo-_Duke_of_Castro a :Person ;
+    :hasParent data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSex data:male .
+
+data:Prince_Charles_Bonaparte a :Person ;
+    :hasSex data:male .
+
+data:Princess_Béatrice_of_the_Two_Sicilies a :Person ;
+    :hasParent data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSex data:female .
+
+data:Prince_Ferdinando-_Duke_of_Castro a :Person ;
+    :hasSex data:male .
+
+data:Princess_Chantal-_Duchess_of_Castro a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Christopher_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasBrother data:Prince_Christopher_of_Greece_and_Denmark ;
+    :hasRelation data:Prince_Christopher_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Christopher_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Christopher_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Christopher_of_Greece_and_Denmark .
+
+data:Grand_Duke_George_Mikhailovich_of_Russia_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :hasChild data:Princess_Xenia_Georgievna_of_Russia ;
+    :hasDaughter data:Princess_Xenia_Georgievna_of_Russia ;
+    :hasRelation data:Grand_Duke_George_Mikhailovich_of_Russia_1,
+        data:Princess_Xenia_Georgievna_of_Russia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Xenia_Georgievna_of_Russia ;
+    :isBloodrelationOf data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :isBrotherOf data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :isFatherOf data:Princess_Xenia_Georgievna_of_Russia ;
+    :isParentOf data:Princess_Xenia_Georgievna_of_Russia ;
+    :isSiblingOf data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :isUncleOf data:Princess_Xenia_Georgievna_of_Russia .
+
+data:Princess_Xenia_Georgievna_of_Russia a :Person,
+        :Woman ;
+    :hasAncestor data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :hasFather data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :hasParent data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :hasRelation data:Grand_Duke_George_Mikhailovich_of_Russia_1,
+        data:Princess_Xenia_Georgievna_of_Russia ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Xenia_Georgievna_of_Russia ;
+    :isBloodrelationOf data:Princess_Xenia_Georgievna_of_Russia ;
+    :isChildOf data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :isDaughterOf data:Grand_Duke_George_Mikhailovich_of_Russia_1 ;
+    :isSiblingOf data:Princess_Xenia_Georgievna_of_Russia ;
+    :isSisterOf data:Princess_Xenia_Georgievna_of_Russia .
+

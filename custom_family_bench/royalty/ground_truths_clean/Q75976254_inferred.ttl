@@ -1,0 +1,66 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :hasRelation data:Prince_Donatus-_Landgrave_of_Hesse,
+        data:Princess_Paulina_of_Hesse_and_by_Rhine,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSon data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isAncestorOf data:Prince_Donatus-_Landgrave_of_Hesse,
+        data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isAuntOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isBloodrelationOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isMotherOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isParentOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isSiblingOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isSisterOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg .
+
+data:Princess_Paulina_of_Hesse_and_by_Rhine a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Donatus-_Landgrave_of_Hesse,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasFather data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :hasParent data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :hasRelation data:Prince_Donatus-_Landgrave_of_Hesse,
+        data:Princess_Paulina_of_Hesse_and_by_Rhine,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isBloodrelationOf data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isChildOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isDaughterOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isSiblingOf data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isSisterOf data:Princess_Paulina_of_Hesse_and_by_Rhine .
+
+data:Prince_Donatus-_Landgrave_of_Hesse a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasBrother data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :hasChild data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :hasDaughter data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :hasMother data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasParent data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Prince_Donatus-_Landgrave_of_Hesse,
+        data:Princess_Paulina_of_Hesse_and_by_Rhine,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isBloodrelationOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isBrotherOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isChildOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isFatherOf data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isParentOf data:Princess_Paulina_of_Hesse_and_by_Rhine ;
+    :isSiblingOf data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :isSonOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isUncleOf data:Princess_Paulina_of_Hesse_and_by_Rhine .
+

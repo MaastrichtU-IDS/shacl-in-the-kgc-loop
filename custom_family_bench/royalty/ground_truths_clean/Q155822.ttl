@@ -1,0 +1,56 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Aspasia_Manos a :Person ;
+    :hasSex data:female .
+
+data:Carol_II_of_Romania a :Person ;
+    :hasSex data:male .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasParent data:Frederica_of_Hanover ;
+    :hasSex data:male .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Prince_August_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Joachim_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Sophia_of_Prussia a :Person ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Frederica_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Wilhelm_II a :Person ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:Frederick_III-_German_Emperor a :Person ;
+    :hasSex data:male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

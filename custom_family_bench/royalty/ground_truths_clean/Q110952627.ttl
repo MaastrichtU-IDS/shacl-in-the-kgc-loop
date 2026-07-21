@@ -1,0 +1,20 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Person ;
+    :hasSex data:male .
+
+data:Juan_Carlos_I_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:Princess_María_de_la_Esperanza_of_Bourbon-Two_Sicilies a :Person ;
+    :hasParent data:Princess_Louise_of_Orléans ;
+    :hasSex data:female .
+
+data:Princess_Louise_of_Orléans a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

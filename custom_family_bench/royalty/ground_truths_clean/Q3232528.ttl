@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Irene_Urdangarin_y_de_Borbón a :Person ;
+    :hasParent data:Infanta_Cristina_of_Spain,
+        data:Iñaki_Urdangarin ;
+    :hasSex data:female .
+
+data:Infanta_Cristina_of_Spain a :Person ;
+    :hasParent data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female .
+
+data:Iñaki_Urdangarin a :Person ;
+    :hasSex data:male .
+
+data:Juan_Carlos_I_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,134 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Emmanuelle_de_Dampierre a :Person,
+        :Woman ;
+    :hasRelation data:Emmanuelle_de_Dampierre ;
+    :hasSex data:female ;
+    :hasSister data:Emmanuelle_de_Dampierre ;
+    :isBloodrelationOf data:Emmanuelle_de_Dampierre ;
+    :isSiblingOf data:Emmanuelle_de_Dampierre ;
+    :isSisterOf data:Emmanuelle_de_Dampierre .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Jaime-_Duke_of_Segovia ;
+    :isAncestorOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isParentOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Jaime-_Duke_of_Segovia .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isBrotherOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isChildOf data:Alfonso_XIII ;
+    :isSiblingOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isSonOf data:Alfonso_XIII .
+
+data:María_Margarita_Vargas_Santaella a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Eugénie_de_Bourbon ;
+    :hasDaughter data:Eugénie_de_Bourbon ;
+    :hasRelation data:Carmen_Martínez-Bordiú_y_Franco,
+        data:Eugénie_de_Bourbon,
+        data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:female ;
+    :hasSister data:María_Margarita_Vargas_Santaella ;
+    :isAncestorOf data:Eugénie_de_Bourbon ;
+    :isAuntOf data:Eugénie_de_Bourbon ;
+    :isBloodrelationOf data:María_Margarita_Vargas_Santaella ;
+    :isMotherOf data:Eugénie_de_Bourbon ;
+    :isParentOf data:Eugénie_de_Bourbon ;
+    :isSiblingOf data:María_Margarita_Vargas_Santaella ;
+    :isSisterOf data:María_Margarita_Vargas_Santaella .
+
+data:Carmen_Martínez-Bordiú_y_Franco a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Louis_Alphonse_de_Bourbon ;
+    :hasRelation data:Carmen_Martínez-Bordiú_y_Franco,
+        data:Eugénie_de_Bourbon,
+        data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:female ;
+    :hasSister data:Carmen_Martínez-Bordiú_y_Franco ;
+    :hasSon data:Louis_Alphonse_de_Bourbon ;
+    :isAncestorOf data:Eugénie_de_Bourbon,
+        data:Louis_Alphonse_de_Bourbon ;
+    :isAuntOf data:Louis_Alphonse_de_Bourbon ;
+    :isBloodrelationOf data:Carmen_Martínez-Bordiú_y_Franco ;
+    :isMotherOf data:Louis_Alphonse_de_Bourbon ;
+    :isParentOf data:Louis_Alphonse_de_Bourbon ;
+    :isSiblingOf data:Carmen_Martínez-Bordiú_y_Franco ;
+    :isSisterOf data:Carmen_Martínez-Bordiú_y_Franco .
+
+data:Louis_Alphonse_de_Bourbon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Carmen_Martínez-Bordiú_y_Franco ;
+    :hasBrother data:Louis_Alphonse_de_Bourbon ;
+    :hasChild data:Eugénie_de_Bourbon ;
+    :hasDaughter data:Eugénie_de_Bourbon ;
+    :hasMother data:Carmen_Martínez-Bordiú_y_Franco ;
+    :hasParent data:Carmen_Martínez-Bordiú_y_Franco ;
+    :hasRelation data:Carmen_Martínez-Bordiú_y_Franco,
+        data:Eugénie_de_Bourbon,
+        data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:male ;
+    :isAncestorOf data:Eugénie_de_Bourbon ;
+    :isBloodrelationOf data:Louis_Alphonse_de_Bourbon ;
+    :isBrotherOf data:Louis_Alphonse_de_Bourbon ;
+    :isChildOf data:Carmen_Martínez-Bordiú_y_Franco ;
+    :isFatherOf data:Eugénie_de_Bourbon ;
+    :isParentOf data:Eugénie_de_Bourbon ;
+    :isSiblingOf data:Louis_Alphonse_de_Bourbon ;
+    :isSonOf data:Carmen_Martínez-Bordiú_y_Franco ;
+    :isUncleOf data:Eugénie_de_Bourbon .
+
+data:Eugénie_de_Bourbon a :Person,
+        :Woman ;
+    :hasAncestor data:Carmen_Martínez-Bordiú_y_Franco,
+        data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasFather data:Louis_Alphonse_de_Bourbon ;
+    :hasMother data:María_Margarita_Vargas_Santaella ;
+    :hasParent data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasRelation data:Carmen_Martínez-Bordiú_y_Franco,
+        data:Eugénie_de_Bourbon,
+        data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:female ;
+    :hasSister data:Eugénie_de_Bourbon ;
+    :isBloodrelationOf data:Eugénie_de_Bourbon ;
+    :isChildOf data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :isDaughterOf data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :isSiblingOf data:Eugénie_de_Bourbon ;
+    :isSisterOf data:Eugénie_de_Bourbon .
+

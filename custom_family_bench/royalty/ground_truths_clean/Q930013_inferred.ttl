@@ -1,0 +1,445 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Anne_of_Romania a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasRelation data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Anne_of_Romania ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Queen_Anne_of_Romania ;
+    :isMotherOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isParentOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Queen_Anne_of_Romania ;
+    :isSisterOf data:Queen_Anne_of_Romania .
+
+data:Carol_II_of_Romania a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Carol_II_of_Romania ;
+    :hasChild data:Michael_I_of_Romania ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania ;
+    :hasSex data:male ;
+    :hasSon data:Michael_I_of_Romania ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Carol_II_of_Romania ;
+    :isBrotherOf data:Carol_II_of_Romania ;
+    :isFatherOf data:Michael_I_of_Romania ;
+    :isParentOf data:Michael_I_of_Romania ;
+    :isSiblingOf data:Carol_II_of_Romania ;
+    :isUncleOf data:Michael_I_of_Romania .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Constantine_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_I_of_Greece ;
+    :isAncestorOf data:Constantine_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Constantine_I_of_Greece ;
+    :isParentOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Constantine_I_of_Greece .
+
+data:Olga_Constantinovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Constantine_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :hasSon data:Constantine_I_of_Greece ;
+    :isAncestorOf data:Constantine_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isAuntOf data:Constantine_I_of_Greece ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isMotherOf data:Constantine_I_of_Greece ;
+    :isParentOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Princess_Irene-_Duchess_of_Aosta a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Helen_of_Greece_and_Denmark,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isAuntOf data:Michael_I_of_Romania ;
+    :isBloodrelationOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isDaughterOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSisterOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark .
+
+data:Princess_Katherine_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Helen_of_Greece_and_Denmark,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isAuntOf data:Michael_I_of_Romania ;
+    :isBloodrelationOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isDaughterOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSisterOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark .
+
+data:Paul_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSister data:Helen_of_Greece_and_Denmark,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isBrotherOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSonOf data:Constantine_I_of_Greece ;
+    :isUncleOf data:Michael_I_of_Romania .
+
+data:Princess_Elena_of_Romania a :Person,
+        :Woman ;
+    :hasAncestor data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Queen_Anne_of_Romania ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isSiblingOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSisterOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+
+data:Margareta_of_Romania a :Person,
+        :Woman ;
+    :hasAncestor data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Queen_Anne_of_Romania ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isSiblingOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSisterOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+
+data:Michael_I_of_Romania a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Michael_I_of_Romania ;
+    :hasChild data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasFather data:Carol_II_of_Romania ;
+    :hasMother data:Helen_of_Greece_and_Denmark ;
+    :hasParent data:Carol_II_of_Romania,
+        data:Helen_of_Greece_and_Denmark ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania ;
+    :hasSex data:male ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Michael_I_of_Romania ;
+    :isBrotherOf data:Michael_I_of_Romania ;
+    :isChildOf data:Carol_II_of_Romania,
+        data:Helen_of_Greece_and_Denmark ;
+    :isFatherOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isParentOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Michael_I_of_Romania ;
+    :isSonOf data:Carol_II_of_Romania,
+        data:Helen_of_Greece_and_Denmark ;
+    :isUncleOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+
+data:Helen_of_Greece_and_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasChild data:Michael_I_of_Romania ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Helen_of_Greece_and_Denmark,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSon data:Michael_I_of_Romania ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Michael_I_of_Romania ;
+    :isBloodrelationOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isDaughterOf data:Constantine_I_of_Greece ;
+    :isMotherOf data:Michael_I_of_Romania ;
+    :isParentOf data:Michael_I_of_Romania ;
+    :isSiblingOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSisterOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark .
+
+data:Constantine_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Constantine_I_of_Greece ;
+    :hasChild data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasDaughter data:Helen_of_Greece_and_Denmark,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasMother data:Olga_Constantinovna_of_Russia ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasRelation data:Carol_II_of_Romania,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Olga_Constantinovna_of_Russia,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Paul_of_Greece ;
+    :isAncestorOf data:Helen_of_Greece_and_Denmark,
+        data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Paul_of_Greece,
+        data:Princess_Elena_of_Romania,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_I_of_Greece ;
+    :isBrotherOf data:Constantine_I_of_Greece ;
+    :isChildOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isFatherOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isParentOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_I_of_Greece ;
+    :isSonOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isUncleOf data:Helen_of_Greece_and_Denmark,
+        data:Paul_of_Greece,
+        data:Princess_Irene-_Duchess_of_Aosta,
+        data:Princess_Katherine_of_Greece_and_Denmark .
+

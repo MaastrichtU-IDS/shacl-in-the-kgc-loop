@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso_XII_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:Bagrat_de_Bagration_y_de_Baviera a :Person ;
+    :hasParent data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Irakli_Bagration_of_Mukhrani a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

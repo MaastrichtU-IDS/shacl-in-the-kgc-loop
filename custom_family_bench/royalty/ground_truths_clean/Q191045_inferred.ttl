@@ -1,0 +1,395 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Queen_Letizia_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasDaughter data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Letizia_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Letizia_of_Spain ;
+    :isAncestorOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isAuntOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Queen_Letizia_of_Spain ;
+    :isMotherOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isParentOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSiblingOf data:Queen_Letizia_of_Spain ;
+    :isSisterOf data:Queen_Letizia_of_Spain .
+
+data:Constantine_II_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:Paul_of_Greece ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasFather data:Paul_of_Greece ;
+    :hasParent data:Paul_of_Greece ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isBrotherOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Paul_of_Greece ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSonOf data:Paul_of_Greece ;
+    :isUncleOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Juan-_Count_of_Barcelona .
+
+data:Paul_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasChild data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Paul_of_Greece ;
+    :isBrotherOf data:Paul_of_Greece ;
+    :isFatherOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Paul_of_Greece ;
+    :isUncleOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain .
+
+data:Infante_Juan-_Count_of_Barcelona a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Juan-_Count_of_Barcelona ;
+    :hasChild data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII ;
+    :isFatherOf data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII ;
+    :isUncleOf data:Juan_Carlos_I_of_Spain .
+
+data:Infanta_Cristina_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Cristina_of_Spain ;
+    :isAuntOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isDaughterOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSisterOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain .
+
+data:Juan_Carlos_I_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_Cristina_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasParent data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isFatherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isUncleOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain .
+
+data:Infanta_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Letizia_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasMother data:Queen_Letizia_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Letizia_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isChildOf data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSisterOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+
+data:Leonor-_Princess_of_Asturias a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Letizia_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasMother data:Queen_Letizia_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Letizia_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isChildOf data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSisterOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+
+data:Queen_Sofía_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Paul_of_Greece ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_Cristina_of_Spain ;
+    :hasFather data:Paul_of_Greece ;
+    :hasParent data:Paul_of_Greece ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isAuntOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Paul_of_Greece ;
+    :isDaughterOf data:Paul_of_Greece ;
+    :isMotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain .
+
+data:Felipe_VI_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasChild data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasDaughter data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Paul_of_Greece,
+        data:Queen_Letizia_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Cristina_of_Spain ;
+    :isAncestorOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isFatherOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isParentOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSonOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isUncleOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+

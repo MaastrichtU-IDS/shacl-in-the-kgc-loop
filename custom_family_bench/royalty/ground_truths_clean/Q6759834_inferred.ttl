@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Margaret_Rhodes a :Person,
+        :Woman ;
+    :hasRelation data:Margaret_Rhodes ;
+    :hasSex data:female ;
+    :hasSister data:Margaret_Rhodes ;
+    :isBloodrelationOf data:Margaret_Rhodes ;
+    :isSiblingOf data:Margaret_Rhodes ;
+    :isSisterOf data:Margaret_Rhodes .
+
+data:Mary_Elphinstone-_Lady_Elphinstone a :Person,
+        :Woman ;
+    :hasRelation data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :hasSex data:female ;
+    :hasSister data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :isBloodrelationOf data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :isSiblingOf data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :isSisterOf data:Mary_Elphinstone-_Lady_Elphinstone .
+

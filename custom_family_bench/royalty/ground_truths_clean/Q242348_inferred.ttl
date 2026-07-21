@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Queen_Sofía_of_Spain .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Princess_Alexia_of_Greece_and_Denmark .
+
+data:Princess_Alexia_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Alexia_of_Greece_and_Denmark .
+

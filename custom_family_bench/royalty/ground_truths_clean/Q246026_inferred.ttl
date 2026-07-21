@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Leonora_Anson-_Countess_of_Lichfield a :Person,
+        :Woman ;
+    :hasRelation data:Leonora_Anson-_Countess_of_Lichfield ;
+    :hasSex data:female ;
+    :hasSister data:Leonora_Anson-_Countess_of_Lichfield ;
+    :isBloodrelationOf data:Leonora_Anson-_Countess_of_Lichfield ;
+    :isSiblingOf data:Leonora_Anson-_Countess_of_Lichfield ;
+    :isSisterOf data:Leonora_Anson-_Countess_of_Lichfield .
+
+data:Princess_Anne_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasDaughter data:Lady_Elizabeth_Shakerley ;
+    :hasRelation data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Anne_of_Denmark ;
+    :hasSon data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAncestorOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Princess_Anne_of_Denmark ;
+    :isMotherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isParentOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Princess_Anne_of_Denmark .
+
+data:Thomas_Anson-_Viscount_Anson a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Thomas_Anson-_Viscount_Anson ;
+    :hasChild data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasDaughter data:Lady_Elizabeth_Shakerley ;
+    :hasRelation data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSon data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAncestorOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Thomas_Anson-_Viscount_Anson ;
+    :isBrotherOf data:Thomas_Anson-_Viscount_Anson ;
+    :isFatherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isParentOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Thomas_Anson-_Viscount_Anson ;
+    :isUncleOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Lady_Elizabeth_Shakerley a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasFather data:Thomas_Anson-_Viscount_Anson ;
+    :hasMother data:Princess_Anne_of_Denmark ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasRelation data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isChildOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isDaughterOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isSiblingOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSisterOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Patrick_Anson-_5th_Earl_of_Lichfield a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasFather data:Thomas_Anson-_Viscount_Anson ;
+    :hasMother data:Princess_Anne_of_Denmark ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasRelation data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSister data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBrotherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isChildOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isSiblingOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSonOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson .
+

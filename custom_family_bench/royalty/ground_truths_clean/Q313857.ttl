@@ -1,0 +1,36 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso-_Prince_of_Asturias a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male .
+
+data:Juan_Carlos_I_of_Spain a :Person ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:male .
+
+data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona a :Person ;
+    :hasSex data:female .
+
+data:Infante_Juan-_Count_of_Barcelona a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Alfonso_XIII a :Person ;
+    :hasSex data:male .
+
+data:Victoria_Eugenie_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+

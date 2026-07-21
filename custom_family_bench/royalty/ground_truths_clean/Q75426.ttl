@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:Lady_Gabriella_Windsor a :Person ;
+    :hasParent data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasSex data:female .
+
+data:Marie_Christine-_Princess_Michael_of_Kent a :Person ;
+    :hasSex data:female .
+
+data:Prince_Michael_of_Kent a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

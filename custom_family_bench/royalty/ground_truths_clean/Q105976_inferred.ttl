@@ -1,0 +1,100 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Kira_of_Prussia a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Kira_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Kira_of_Prussia ;
+    :isBloodrelationOf data:Princess_Kira_of_Prussia ;
+    :isSiblingOf data:Princess_Kira_of_Prussia ;
+    :isSisterOf data:Princess_Kira_of_Prussia .
+
+data:Duchess_Cecilie_of_Mecklenburg-Schwerin a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :hasDaughter data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Princess_Cecilie_Viktoria_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isAuntOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isBloodrelationOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :isMotherOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isParentOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isSiblingOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :isSisterOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Princess_Cecilie_Viktoria_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Princess_Cecilie_Viktoria_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Wilhelm-_German_Crown_Prince .
+
+data:Wilhelm-_German_Crown_Prince a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Wilhelm_II ;
+    :hasBrother data:Wilhelm-_German_Crown_Prince ;
+    :hasChild data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :hasDaughter data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasParent data:Wilhelm_II ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Princess_Cecilie_Viktoria_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isBloodrelationOf data:Wilhelm-_German_Crown_Prince ;
+    :isBrotherOf data:Wilhelm-_German_Crown_Prince ;
+    :isChildOf data:Wilhelm_II ;
+    :isFatherOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isParentOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isSiblingOf data:Wilhelm-_German_Crown_Prince ;
+    :isSonOf data:Wilhelm_II ;
+    :isUncleOf data:Princess_Cecilie_Viktoria_of_Prussia .
+
+data:Princess_Cecilie_Viktoria_of_Prussia a :Person,
+        :Woman ;
+    :hasAncestor data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasFather data:Wilhelm-_German_Crown_Prince ;
+    :hasMother data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Princess_Cecilie_Viktoria_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isBloodrelationOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isChildOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isDaughterOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Princess_Cecilie_Viktoria_of_Prussia ;
+    :isSisterOf data:Princess_Cecilie_Viktoria_of_Prussia .
+

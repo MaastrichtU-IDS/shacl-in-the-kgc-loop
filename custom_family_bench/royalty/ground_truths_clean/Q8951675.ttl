@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Archduchess_Eleonore_of_Austria a :Person ;
+    :hasParent data:Karl_von_Habsburg ;
+    :hasSex data:female .
+
+data:Archduke_Ferdinand_Zvonimir_of_Austria a :Person ;
+    :hasParent data:Karl_von_Habsburg ;
+    :hasSex data:male .
+
+data:Otto_von_Habsburg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Karl_von_Habsburg a :Person ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasSex data:male .
+
+data:male a :Male .
+

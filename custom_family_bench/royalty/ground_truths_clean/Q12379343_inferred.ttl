@@ -1,0 +1,139 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marina_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Marina_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Marina_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Marina_of_Greece_and_Denmark .
+
+data:Paul_Mowatt a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul_Mowatt ;
+    :hasChild data:Zenouska_Mowatt ;
+    :hasDaughter data:Zenouska_Mowatt ;
+    :hasRelation data:Angus_Ogilvy,
+        data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt,
+        data:Zenouska_Mowatt ;
+    :hasSex data:male ;
+    :isAncestorOf data:Zenouska_Mowatt ;
+    :isBloodrelationOf data:Paul_Mowatt ;
+    :isBrotherOf data:Paul_Mowatt ;
+    :isFatherOf data:Zenouska_Mowatt ;
+    :isParentOf data:Zenouska_Mowatt ;
+    :isSiblingOf data:Paul_Mowatt ;
+    :isUncleOf data:Zenouska_Mowatt .
+
+data:James_Ogilvy a :Man,
+        :Person ;
+    :hasAncestor data:Angus_Ogilvy ;
+    :hasBrother data:James_Ogilvy ;
+    :hasFather data:Angus_Ogilvy ;
+    :hasParent data:Angus_Ogilvy ;
+    :hasRelation data:Angus_Ogilvy,
+        data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt,
+        data:Zenouska_Mowatt ;
+    :hasSex data:male ;
+    :hasSister data:Marina_Ogilvy ;
+    :isBloodrelationOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isBrotherOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isChildOf data:Angus_Ogilvy ;
+    :isSiblingOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isSonOf data:Angus_Ogilvy ;
+    :isUncleOf data:Zenouska_Mowatt .
+
+data:Angus_Ogilvy a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Angus_Ogilvy ;
+    :hasChild data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :hasDaughter data:Marina_Ogilvy ;
+    :hasRelation data:Angus_Ogilvy,
+        data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt,
+        data:Zenouska_Mowatt ;
+    :hasSex data:male ;
+    :hasSon data:James_Ogilvy ;
+    :isAncestorOf data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Zenouska_Mowatt ;
+    :isBloodrelationOf data:Angus_Ogilvy ;
+    :isBrotherOf data:Angus_Ogilvy ;
+    :isFatherOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isParentOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isSiblingOf data:Angus_Ogilvy ;
+    :isUncleOf data:James_Ogilvy,
+        data:Marina_Ogilvy .
+
+data:Zenouska_Mowatt a :Person,
+        :Woman ;
+    :hasAncestor data:Angus_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt ;
+    :hasFather data:Paul_Mowatt ;
+    :hasMother data:Marina_Ogilvy ;
+    :hasParent data:Marina_Ogilvy,
+        data:Paul_Mowatt ;
+    :hasRelation data:Angus_Ogilvy,
+        data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt,
+        data:Zenouska_Mowatt ;
+    :hasSex data:female ;
+    :hasSister data:Zenouska_Mowatt ;
+    :isBloodrelationOf data:Zenouska_Mowatt ;
+    :isChildOf data:Marina_Ogilvy,
+        data:Paul_Mowatt ;
+    :isDaughterOf data:Marina_Ogilvy,
+        data:Paul_Mowatt ;
+    :isSiblingOf data:Zenouska_Mowatt ;
+    :isSisterOf data:Zenouska_Mowatt .
+
+data:Marina_Ogilvy a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Angus_Ogilvy ;
+    :hasBrother data:James_Ogilvy ;
+    :hasChild data:Zenouska_Mowatt ;
+    :hasDaughter data:Zenouska_Mowatt ;
+    :hasFather data:Angus_Ogilvy ;
+    :hasParent data:Angus_Ogilvy ;
+    :hasRelation data:Angus_Ogilvy,
+        data:James_Ogilvy,
+        data:Marina_Ogilvy,
+        data:Paul_Mowatt,
+        data:Zenouska_Mowatt ;
+    :hasSex data:female ;
+    :hasSister data:Marina_Ogilvy ;
+    :isAncestorOf data:Zenouska_Mowatt ;
+    :isAuntOf data:Zenouska_Mowatt ;
+    :isBloodrelationOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isChildOf data:Angus_Ogilvy ;
+    :isDaughterOf data:Angus_Ogilvy ;
+    :isMotherOf data:Zenouska_Mowatt ;
+    :isParentOf data:Zenouska_Mowatt ;
+    :isSiblingOf data:James_Ogilvy,
+        data:Marina_Ogilvy ;
+    :isSisterOf data:James_Ogilvy,
+        data:Marina_Ogilvy .
+

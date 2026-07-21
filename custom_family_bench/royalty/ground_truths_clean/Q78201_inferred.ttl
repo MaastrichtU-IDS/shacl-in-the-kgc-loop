@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Margarita_of_Leiningen a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :hasRelation data:Karl_Friedrich-_Prince_of_Hohenzollern,
+        data:Princess_Margarita_of_Leiningen ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margarita_of_Leiningen ;
+    :hasSon data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isAncestorOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isAuntOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isBloodrelationOf data:Princess_Margarita_of_Leiningen ;
+    :isMotherOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isParentOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isSiblingOf data:Princess_Margarita_of_Leiningen ;
+    :isSisterOf data:Princess_Margarita_of_Leiningen .
+
+data:Karl_Friedrich-_Prince_of_Hohenzollern a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Margarita_of_Leiningen ;
+    :hasBrother data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :hasMother data:Princess_Margarita_of_Leiningen ;
+    :hasParent data:Princess_Margarita_of_Leiningen ;
+    :hasRelation data:Karl_Friedrich-_Prince_of_Hohenzollern,
+        data:Princess_Margarita_of_Leiningen ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isBrotherOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isChildOf data:Princess_Margarita_of_Leiningen ;
+    :isSiblingOf data:Karl_Friedrich-_Prince_of_Hohenzollern ;
+    :isSonOf data:Princess_Margarita_of_Leiningen .
+

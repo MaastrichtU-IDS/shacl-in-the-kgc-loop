@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Georg_Friedrich-_Prince_of_Prussia a :Person ;
+    :hasParent data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Prince_Louis_Ferdinand_of_Prussia a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

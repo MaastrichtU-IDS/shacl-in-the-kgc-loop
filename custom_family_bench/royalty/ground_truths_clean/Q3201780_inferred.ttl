@@ -1,0 +1,124 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Helene_of_Waldeck_and_Pyrmont a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Friedrich_August_of_Oldenburg ;
+    :hasRelation data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Duke_Friedrich_August_of_Oldenburg,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSon data:Duke_Friedrich_August_of_Oldenburg ;
+    :isAncestorOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isAuntOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isBloodrelationOf data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isMotherOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isParentOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isSiblingOf data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isSisterOf data:Princess_Helene_of_Waldeck_and_Pyrmont .
+
+data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :hasRelation data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Duke_Friedrich_August_of_Oldenburg,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin ;
+    :hasSon data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isAncestorOf data:Duke_Friedrich_August_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isAuntOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isBloodrelationOf data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin ;
+    :isMotherOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isParentOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isSiblingOf data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin ;
+    :isSisterOf data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasChild data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :hasRelation data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Duke_Friedrich_August_of_Oldenburg,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :hasSon data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isAncestorOf data:Duke_Friedrich_August_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isBloodrelationOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isBrotherOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isFatherOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isParentOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isSiblingOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isUncleOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg .
+
+data:Duke_Friedrich_August_of_Oldenburg a :Man,
+        :Person ;
+    :hasAncestor data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasBrother data:Duke_Friedrich_August_of_Oldenburg ;
+    :hasFather data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :hasMother data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasParent data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasRelation data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Duke_Friedrich_August_of_Oldenburg,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isBrotherOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isChildOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isSiblingOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isSonOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont .
+
+data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasBrother data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :hasChild data:Duke_Friedrich_August_of_Oldenburg ;
+    :hasFather data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasMother data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin ;
+    :hasParent data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasRelation data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Duke_Friedrich_August_of_Oldenburg,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg,
+        data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Friedrich_August_of_Oldenburg ;
+    :isAncestorOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isBloodrelationOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isBrotherOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isChildOf data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isFatherOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isParentOf data:Duke_Friedrich_August_of_Oldenburg ;
+    :isSiblingOf data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg ;
+    :isSonOf data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isUncleOf data:Duke_Friedrich_August_of_Oldenburg .
+

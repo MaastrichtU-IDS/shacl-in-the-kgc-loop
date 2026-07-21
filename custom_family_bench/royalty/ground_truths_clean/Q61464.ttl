@@ -1,0 +1,27 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male .
+
+data:Frederick_Francis_IV a :Person ;
+    :hasParent data:Frederick_Francis_III ;
+    :hasSex data:male .
+
+data:Frederick_Francis_III a :Person ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:Princess_Augusta_Reuss_of_Köstritz a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+

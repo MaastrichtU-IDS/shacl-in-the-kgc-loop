@@ -1,0 +1,338 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Maria_da_Glória-_Duchess_of_Segorbe a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Alexander_of_Serbia_1 ;
+    :hasRelation data:Prince_Alexander_of_Serbia_1,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSon data:Prince_Alexander_of_Serbia_1 ;
+    :isAncestorOf data:Prince_Alexander_of_Serbia_1 ;
+    :isAuntOf data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isMotherOf data:Prince_Alexander_of_Serbia_1 ;
+    :isParentOf data:Prince_Alexander_of_Serbia_1 ;
+    :isSiblingOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSisterOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Peter_II_of_Yugoslavia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Peter_II_of_Yugoslavia ;
+    :hasChild data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia,
+        data:Peter_II_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:male ;
+    :hasSon data:Alexander-_Crown_Prince_of_Serbia ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:Peter_II_of_Yugoslavia ;
+    :isBrotherOf data:Peter_II_of_Yugoslavia ;
+    :isFatherOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isParentOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isSiblingOf data:Peter_II_of_Yugoslavia ;
+    :isUncleOf data:Alexander-_Crown_Prince_of_Serbia .
+
+data:Aspasia_Manos a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:female ;
+    :hasSister data:Aspasia_Manos ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isAuntOf data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Aspasia_Manos ;
+    :isMotherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Aspasia_Manos ;
+    :isSisterOf data:Aspasia_Manos .
+
+data:George_II_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isSonOf data:Constantine_I_of_Greece ;
+    :isUncleOf data:Alexandra_of_Yugoslavia .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Constantine_I_of_Greece ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_I_of_Greece ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Constantine_I_of_Greece ;
+    :isParentOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Constantine_I_of_Greece .
+
+data:Olga_Constantinovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Constantine_I_of_Greece ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :hasSon data:Constantine_I_of_Greece ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isAuntOf data:Constantine_I_of_Greece ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isMotherOf data:Constantine_I_of_Greece ;
+    :isParentOf data:Constantine_I_of_Greece ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Alexander_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:male ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isChildOf data:Constantine_I_of_Greece ;
+    :isFatherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isSonOf data:Constantine_I_of_Greece ;
+    :isUncleOf data:Alexandra_of_Yugoslavia .
+
+data:Prince_Alexander_of_Serbia_1 a :Man,
+        :Person ;
+    :hasAncestor data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Peter_II_of_Yugoslavia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Prince_Alexander_of_Serbia_1 ;
+    :hasFather data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasMother data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasParent data:Alexander-_Crown_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Peter_II_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Alexander_of_Serbia_1 ;
+    :isBrotherOf data:Prince_Alexander_of_Serbia_1 ;
+    :isChildOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSiblingOf data:Prince_Alexander_of_Serbia_1 ;
+    :isSonOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Alexander-_Crown_Prince_of_Serbia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Peter_II_of_Yugoslavia ;
+    :hasBrother data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasChild data:Prince_Alexander_of_Serbia_1 ;
+    :hasFather data:Peter_II_of_Yugoslavia ;
+    :hasMother data:Alexandra_of_Yugoslavia ;
+    :hasParent data:Alexandra_of_Yugoslavia,
+        data:Peter_II_of_Yugoslavia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Peter_II_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Alexander_of_Serbia_1 ;
+    :isAncestorOf data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isBrotherOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isChildOf data:Alexandra_of_Yugoslavia,
+        data:Peter_II_of_Yugoslavia ;
+    :isFatherOf data:Prince_Alexander_of_Serbia_1 ;
+    :isParentOf data:Prince_Alexander_of_Serbia_1 ;
+    :isSiblingOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isSonOf data:Alexandra_of_Yugoslavia,
+        data:Peter_II_of_Yugoslavia ;
+    :isUncleOf data:Prince_Alexander_of_Serbia_1 .
+
+data:Alexandra_of_Yugoslavia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_of_Greece,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasChild data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasFather data:Alexander_of_Greece ;
+    :hasMother data:Aspasia_Manos ;
+    :hasParent data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Peter_II_of_Yugoslavia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_of_Yugoslavia ;
+    :hasSon data:Alexander-_Crown_Prince_of_Serbia ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isAuntOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isBloodrelationOf data:Alexandra_of_Yugoslavia ;
+    :isChildOf data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :isDaughterOf data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :isMotherOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isParentOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isSiblingOf data:Alexandra_of_Yugoslavia ;
+    :isSisterOf data:Alexandra_of_Yugoslavia .
+
+data:Constantine_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Constantine_I_of_Greece ;
+    :hasChild data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :hasFather data:George_I_of_Greece ;
+    :hasMother data:Olga_Constantinovna_of_Russia ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Constantine_I_of_Greece,
+        data:George_II_of_Greece,
+        data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:George_II_of_Greece,
+        data:Prince_Alexander_of_Serbia_1 ;
+    :isBloodrelationOf data:Constantine_I_of_Greece ;
+    :isBrotherOf data:Constantine_I_of_Greece ;
+    :isChildOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isFatherOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isParentOf data:Alexander_of_Greece,
+        data:George_II_of_Greece ;
+    :isSiblingOf data:Constantine_I_of_Greece ;
+    :isSonOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isUncleOf data:Alexander_of_Greece,
+        data:George_II_of_Greece .
+

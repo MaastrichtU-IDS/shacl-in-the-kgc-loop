@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :hasDaughter data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :hasRelation data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany,
+        data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isAncestorOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isAuntOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isMotherOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isParentOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isSiblingOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isSisterOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany .
+
+data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg a :Person,
+        :Woman ;
+    :hasAncestor data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasMother data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasParent data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasRelation data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany,
+        data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isChildOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isDaughterOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isSiblingOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isSisterOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg .
+
+data:Duchess_Rosa-_Duchess_of_Württemberg a :Person,
+        :Woman ;
+    :hasAncestor data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasMother data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasParent data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasRelation data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany,
+        data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isChildOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isDaughterOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isSiblingOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg ;
+    :isSisterOf data:Duchess_Helena-_Hereditary_Duchess_of_Württemberg,
+        data:Duchess_Rosa-_Duchess_of_Württemberg .
+

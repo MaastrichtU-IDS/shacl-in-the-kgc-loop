@@ -1,0 +1,20 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Countess_Athena_of_Monpezat a :Person ;
+    :hasParent data:Princess_Marie_of_Denmark ;
+    :hasSex data:female .
+
+data:Henrik-_Prince_Consort_of_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Margrethe_II_of_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Princess_Marie_of_Denmark a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

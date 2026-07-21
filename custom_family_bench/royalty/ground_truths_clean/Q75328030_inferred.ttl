@@ -1,0 +1,147 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Allegra_Hicks a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Angelica_Hicks ;
+    :hasDaughter data:Angelica_Hicks ;
+    :hasRelation data:Allegra_Hicks,
+        data:Angelica_Hicks ;
+    :hasSex data:female ;
+    :hasSister data:Allegra_Hicks ;
+    :isAncestorOf data:Angelica_Hicks ;
+    :isAuntOf data:Angelica_Hicks ;
+    :isBloodrelationOf data:Allegra_Hicks ;
+    :isMotherOf data:Angelica_Hicks ;
+    :isParentOf data:Angelica_Hicks ;
+    :isSiblingOf data:Allegra_Hicks ;
+    :isSisterOf data:Allegra_Hicks .
+
+data:David_Nightingale_Hicks a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:David_Nightingale_Hicks ;
+    :hasChild data:Ashley_Hicks ;
+    :hasRelation data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:David_Nightingale_Hicks ;
+    :hasSex data:male ;
+    :hasSon data:Ashley_Hicks ;
+    :isAncestorOf data:Angelica_Hicks,
+        data:Ashley_Hicks ;
+    :isBloodrelationOf data:David_Nightingale_Hicks ;
+    :isBrotherOf data:David_Nightingale_Hicks ;
+    :isFatherOf data:Ashley_Hicks ;
+    :isParentOf data:Ashley_Hicks ;
+    :isSiblingOf data:David_Nightingale_Hicks ;
+    :isUncleOf data:Ashley_Hicks .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Lady_Pamela_Hicks ;
+    :hasDaughter data:Lady_Pamela_Hicks ;
+    :hasRelation data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :isAncestorOf data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isBloodrelationOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isFatherOf data:Lady_Pamela_Hicks ;
+    :isParentOf data:Lady_Pamela_Hicks ;
+    :isSiblingOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isUncleOf data:Lady_Pamela_Hicks .
+
+data:Lady_Pamela_Hicks a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Ashley_Hicks ;
+    :hasFather data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasParent data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasRelation data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Pamela_Hicks ;
+    :hasSon data:Ashley_Hicks ;
+    :isAncestorOf data:Angelica_Hicks,
+        data:Ashley_Hicks ;
+    :isAuntOf data:Ashley_Hicks ;
+    :isBloodrelationOf data:Lady_Pamela_Hicks ;
+    :isChildOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isDaughterOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isMotherOf data:Ashley_Hicks ;
+    :isParentOf data:Ashley_Hicks ;
+    :isSiblingOf data:Lady_Pamela_Hicks ;
+    :isSisterOf data:Lady_Pamela_Hicks .
+
+data:Angelica_Hicks a :Person,
+        :Woman ;
+    :hasAncestor data:Allegra_Hicks,
+        data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasFather data:Ashley_Hicks ;
+    :hasMother data:Allegra_Hicks ;
+    :hasParent data:Allegra_Hicks,
+        data:Ashley_Hicks ;
+    :hasRelation data:Allegra_Hicks,
+        data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Angelica_Hicks ;
+    :isBloodrelationOf data:Angelica_Hicks ;
+    :isChildOf data:Allegra_Hicks,
+        data:Ashley_Hicks ;
+    :isDaughterOf data:Allegra_Hicks,
+        data:Ashley_Hicks ;
+    :isSiblingOf data:Angelica_Hicks ;
+    :isSisterOf data:Angelica_Hicks .
+
+data:Ashley_Hicks a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasBrother data:Ashley_Hicks ;
+    :hasChild data:Angelica_Hicks ;
+    :hasDaughter data:Angelica_Hicks ;
+    :hasFather data:David_Nightingale_Hicks ;
+    :hasMother data:Lady_Pamela_Hicks ;
+    :hasParent data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasRelation data:Angelica_Hicks,
+        data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :isAncestorOf data:Angelica_Hicks ;
+    :isBloodrelationOf data:Ashley_Hicks ;
+    :isBrotherOf data:Ashley_Hicks ;
+    :isChildOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isFatherOf data:Angelica_Hicks ;
+    :isParentOf data:Angelica_Hicks ;
+    :isSiblingOf data:Ashley_Hicks ;
+    :isSonOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isUncleOf data:Angelica_Hicks .
+

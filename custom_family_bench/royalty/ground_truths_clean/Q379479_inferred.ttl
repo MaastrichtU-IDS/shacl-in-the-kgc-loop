@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Astrid-_Archduchess_of_Austria-Este a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isBloodrelationOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSiblingOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSisterOf data:Princess_Astrid-_Archduchess_of_Austria-Este .
+
+data:Robert-_Archduke_of_Austria-Este a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Robert-_Archduke_of_Austria-Este ;
+    :hasChild data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :hasRelation data:Prince_Lorenz-_Archduke_of_Austria-Este,
+        data:Robert-_Archduke_of_Austria-Este ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isAncestorOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isBloodrelationOf data:Robert-_Archduke_of_Austria-Este ;
+    :isBrotherOf data:Robert-_Archduke_of_Austria-Este ;
+    :isFatherOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isParentOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isSiblingOf data:Robert-_Archduke_of_Austria-Este ;
+    :isUncleOf data:Prince_Lorenz-_Archduke_of_Austria-Este .
+
+data:Prince_Lorenz-_Archduke_of_Austria-Este a :Man,
+        :Person ;
+    :hasAncestor data:Robert-_Archduke_of_Austria-Este ;
+    :hasBrother data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :hasFather data:Robert-_Archduke_of_Austria-Este ;
+    :hasParent data:Robert-_Archduke_of_Austria-Este ;
+    :hasRelation data:Prince_Lorenz-_Archduke_of_Austria-Este,
+        data:Robert-_Archduke_of_Austria-Este ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isBrotherOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isChildOf data:Robert-_Archduke_of_Austria-Este ;
+    :isSiblingOf data:Prince_Lorenz-_Archduke_of_Austria-Este ;
+    :isSonOf data:Robert-_Archduke_of_Austria-Este .
+

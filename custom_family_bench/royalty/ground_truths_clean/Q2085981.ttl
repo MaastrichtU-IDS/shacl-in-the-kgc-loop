@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Countess_Adelaide_of_Lippe-Biesterfeld a :Person ;
+    :hasParent data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasSex data:female .
+
+data:Ernest_II-_Count_of_Lippe-Biesterfeld a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

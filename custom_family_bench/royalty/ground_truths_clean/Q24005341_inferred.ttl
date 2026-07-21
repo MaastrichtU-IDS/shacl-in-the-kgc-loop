@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :hasDaughter data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :hasRelation data:Princess_Mafalda_of_Hesse_and_by_Rhine,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isAncestorOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isAuntOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isBloodrelationOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isMotherOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isParentOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isSiblingOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isSisterOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg .
+
+data:Princess_Mafalda_of_Hesse_and_by_Rhine a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasMother data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasParent data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Princess_Mafalda_of_Hesse_and_by_Rhine,
+        data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isBloodrelationOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isChildOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isDaughterOf data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Princess_Mafalda_of_Hesse_and_by_Rhine ;
+    :isSisterOf data:Princess_Mafalda_of_Hesse_and_by_Rhine .
+

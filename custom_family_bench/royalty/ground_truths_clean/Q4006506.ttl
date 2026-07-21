@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Urraca_of_the_Two_Sicilies a :Person ;
+    :hasParent data:Prince_Ferdinand_Pius-_Duke_of_Calabria,
+        data:Princess_Maria-_Duchess_of_Calabria ;
+    :hasSex data:female .
+
+data:Prince_Ferdinand_Pius-_Duke_of_Calabria a :Person ;
+    :hasParent data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male .
+
+data:Princess_Maria-_Duchess_of_Calabria a :Person ;
+    :hasSex data:female .
+
+data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

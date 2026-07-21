@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Nina_Georgievna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:David_Chavchavadze ;
+    :hasRelation data:David_Chavchavadze,
+        data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :hasSex data:female ;
+    :hasSister data:Nina_Georgievna_of_Russia ;
+    :hasSon data:David_Chavchavadze ;
+    :isAncestorOf data:David_Chavchavadze ;
+    :isAuntOf data:David_Chavchavadze ;
+    :isBloodrelationOf data:Nina_Georgievna_of_Russia ;
+    :isMotherOf data:David_Chavchavadze ;
+    :isParentOf data:David_Chavchavadze ;
+    :isSiblingOf data:Nina_Georgievna_of_Russia ;
+    :isSisterOf data:Nina_Georgievna_of_Russia .
+
+data:Paul_Chavchavadze a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul_Chavchavadze ;
+    :hasChild data:David_Chavchavadze ;
+    :hasRelation data:David_Chavchavadze,
+        data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :hasSex data:male ;
+    :hasSon data:David_Chavchavadze ;
+    :isAncestorOf data:David_Chavchavadze ;
+    :isBloodrelationOf data:Paul_Chavchavadze ;
+    :isBrotherOf data:Paul_Chavchavadze ;
+    :isFatherOf data:David_Chavchavadze ;
+    :isParentOf data:David_Chavchavadze ;
+    :isSiblingOf data:Paul_Chavchavadze ;
+    :isUncleOf data:David_Chavchavadze .
+
+data:David_Chavchavadze a :Man,
+        :Person ;
+    :hasAncestor data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :hasBrother data:David_Chavchavadze ;
+    :hasFather data:Paul_Chavchavadze ;
+    :hasMother data:Nina_Georgievna_of_Russia ;
+    :hasParent data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :hasRelation data:David_Chavchavadze,
+        data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:David_Chavchavadze ;
+    :isBrotherOf data:David_Chavchavadze ;
+    :isChildOf data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze ;
+    :isSiblingOf data:David_Chavchavadze ;
+    :isSonOf data:Nina_Georgievna_of_Russia,
+        data:Paul_Chavchavadze .
+

@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Karl_Friedrich-_Prince_of_Hohenzollern a :Person ;
+    :hasParent data:Princess_Margarita_of_Leiningen ;
+    :hasSex data:male .
+
+data:Princess_Margarita_of_Leiningen a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

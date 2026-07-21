@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Paul-Annick_Weiller a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul-Annick_Weiller ;
+    :hasChild data:Princess_Sibilla_of_Luxembourg ;
+    :hasDaughter data:Princess_Sibilla_of_Luxembourg ;
+    :hasRelation data:Paul-Annick_Weiller,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Paul-Annick_Weiller ;
+    :isBrotherOf data:Paul-Annick_Weiller ;
+    :isFatherOf data:Princess_Sibilla_of_Luxembourg ;
+    :isParentOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSiblingOf data:Paul-Annick_Weiller ;
+    :isUncleOf data:Princess_Sibilla_of_Luxembourg .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasChild data:Olimpia_Torlonia ;
+    :hasDaughter data:Olimpia_Torlonia ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Olimpia_Torlonia,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Olimpia_Torlonia,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isBrotherOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isFatherOf data:Olimpia_Torlonia ;
+    :isParentOf data:Olimpia_Torlonia ;
+    :isSiblingOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isUncleOf data:Olimpia_Torlonia .
+
+data:Infanta_Beatriz_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Olimpia_Torlonia ;
+    :hasDaughter data:Olimpia_Torlonia ;
+    :hasRelation data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Beatriz_of_Spain ;
+    :isAncestorOf data:Olimpia_Torlonia,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :isAuntOf data:Olimpia_Torlonia ;
+    :isBloodrelationOf data:Infanta_Beatriz_of_Spain ;
+    :isMotherOf data:Olimpia_Torlonia ;
+    :isParentOf data:Olimpia_Torlonia ;
+    :isSiblingOf data:Infanta_Beatriz_of_Spain ;
+    :isSisterOf data:Infanta_Beatriz_of_Spain .
+
+data:Princess_Sibilla_of_Luxembourg a :Person,
+        :Woman ;
+    :hasAncestor data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller ;
+    :hasFather data:Paul-Annick_Weiller ;
+    :hasMother data:Olimpia_Torlonia ;
+    :hasParent data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Princess_Sibilla_of_Luxembourg ;
+    :isChildOf data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller ;
+    :isDaughterOf data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller ;
+    :isSiblingOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSisterOf data:Princess_Sibilla_of_Luxembourg .
+
+data:Olimpia_Torlonia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasChild data:Princess_Sibilla_of_Luxembourg ;
+    :hasDaughter data:Princess_Sibilla_of_Luxembourg ;
+    :hasFather data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasMother data:Infanta_Beatriz_of_Spain ;
+    :hasParent data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:female ;
+    :hasSister data:Olimpia_Torlonia ;
+    :isAncestorOf data:Princess_Sibilla_of_Luxembourg ;
+    :isAuntOf data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Olimpia_Torlonia ;
+    :isChildOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :isDaughterOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :isMotherOf data:Princess_Sibilla_of_Luxembourg ;
+    :isParentOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSiblingOf data:Olimpia_Torlonia ;
+    :isSisterOf data:Olimpia_Torlonia .
+

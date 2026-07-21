@@ -1,0 +1,27 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Elizabeth_II a :Person ;
+    :hasParent data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:Princess_Anne_of_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Princess_Margaret-_Countess_of_Snowdon a :Person ;
+    :hasParent data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:Rose_Leveson-Gower-_Countess_Granville a :Person ;
+    :hasSex data:female .
+
+data:William_Leveson-Gower-_4th_Earl_Granville a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Karl_Emich_of_Leiningen a :Person ;
+    :hasParent data:Emich-_7th_Prince_of_Leiningen ;
+    :hasSex data:male .
+
+data:Emich-_7th_Prince_of_Leiningen a :Person ;
+    :hasParent data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Maria_Kirillovna_of_Russia a :Person ;
+    :hasParent data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

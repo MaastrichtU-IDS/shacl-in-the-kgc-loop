@@ -1,0 +1,43 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Katherine_Bowes-Lyon a :Person ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasSex data:female .
+
+data:Lady_Elizabeth_Shakerley a :Person ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Thomas_Anson-_6th_Earl_of_Lichfield a :Person ;
+    :hasParent data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasSex data:male .
+
+data:Patrick_Anson-_5th_Earl_of_Lichfield a :Person ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male .
+
+data:Fenella_Hepburn-Stuart-Forbes-Trefusis a :Person ;
+    :hasSex data:female .
+
+data:John_Bowes-Lyon a :Person ;
+    :hasSex data:male .
+
+data:Princess_Anne_of_Denmark a :Person ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasSex data:female .
+
+data:Thomas_Anson-_Viscount_Anson a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

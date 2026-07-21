@@ -1,0 +1,101 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Edward_Windsor-_Lord_Downpatrick a :Man,
+        :Person ;
+    :hasAncestor data:George_Windsor-_Earl_of_St_Andrews,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasBrother data:Edward_Windsor-_Lord_Downpatrick ;
+    :hasFather data:George_Windsor-_Earl_of_St_Andrews ;
+    :hasParent data:George_Windsor-_Earl_of_St_Andrews ;
+    :hasRelation data:Edward_Windsor-_Lord_Downpatrick,
+        data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isBrotherOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isChildOf data:George_Windsor-_Earl_of_St_Andrews ;
+    :isSiblingOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isSonOf data:George_Windsor-_Earl_of_St_Andrews .
+
+data:Lord_Nicholas_Windsor a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Edward-_Duke_of_Kent ;
+    :hasBrother data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :hasFather data:Prince_Edward-_Duke_of_Kent ;
+    :hasParent data:Prince_Edward-_Duke_of_Kent ;
+    :hasRelation data:Edward_Windsor-_Lord_Downpatrick,
+        data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isBrotherOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isChildOf data:Prince_Edward-_Duke_of_Kent ;
+    :isSiblingOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isSonOf data:Prince_Edward-_Duke_of_Kent ;
+    :isUncleOf data:Edward_Windsor-_Lord_Downpatrick .
+
+data:Prince_Edward-_Duke_of_Kent a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Edward-_Duke_of_Kent ;
+    :hasChild data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :hasRelation data:Edward_Windsor-_Lord_Downpatrick,
+        data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :hasSon data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isAncestorOf data:Edward_Windsor-_Lord_Downpatrick,
+        data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isBloodrelationOf data:Prince_Edward-_Duke_of_Kent ;
+    :isBrotherOf data:Prince_Edward-_Duke_of_Kent ;
+    :isFatherOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isParentOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isSiblingOf data:Prince_Edward-_Duke_of_Kent ;
+    :isUncleOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor .
+
+data:George_Windsor-_Earl_of_St_Andrews a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Edward-_Duke_of_Kent ;
+    :hasBrother data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :hasChild data:Edward_Windsor-_Lord_Downpatrick ;
+    :hasFather data:Prince_Edward-_Duke_of_Kent ;
+    :hasParent data:Prince_Edward-_Duke_of_Kent ;
+    :hasRelation data:Edward_Windsor-_Lord_Downpatrick,
+        data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :hasSon data:Edward_Windsor-_Lord_Downpatrick ;
+    :isAncestorOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isBloodrelationOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isBrotherOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isChildOf data:Prince_Edward-_Duke_of_Kent ;
+    :isFatherOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isParentOf data:Edward_Windsor-_Lord_Downpatrick ;
+    :isSiblingOf data:George_Windsor-_Earl_of_St_Andrews,
+        data:Lord_Nicholas_Windsor ;
+    :isSonOf data:Prince_Edward-_Duke_of_Kent ;
+    :isUncleOf data:Edward_Windsor-_Lord_Downpatrick .
+

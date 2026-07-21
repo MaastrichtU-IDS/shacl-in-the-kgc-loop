@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Irene_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Irene_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Irene_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Irene_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Irene_of_Greece_and_Denmark .
+
+data:Queen_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Queen_Sofía_of_Spain .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Prince_Nikolaos_of_Greece_and_Denmark .
+
+data:Prince_Nikolaos_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasBrother data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isSonOf data:Constantine_II_of_Greece .
+

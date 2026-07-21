@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Wittekind-_Prince_of_Waldeck_and_Pyrmont a :Person ;
+    :hasParent data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

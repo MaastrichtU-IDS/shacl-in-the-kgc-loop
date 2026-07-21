@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Christoph_of_Schleswig-Holstein a :Person ;
+    :hasParent data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein ;
+    :hasSex data:male .
+
+data:Marie_Alix-_Duchess_of_Schleswig-Holstein a :Person ;
+    :hasSex data:female .
+
+data:Peter-_Duke_of_Schleswig-Holstein a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

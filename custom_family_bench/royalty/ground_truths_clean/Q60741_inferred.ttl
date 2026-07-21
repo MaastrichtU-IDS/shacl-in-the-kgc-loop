@@ -1,0 +1,174 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Mafalda_of_Savoy a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Mafalda_of_Savoy ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Mafalda_of_Savoy ;
+    :isBloodrelationOf data:Princess_Mafalda_of_Savoy ;
+    :isSiblingOf data:Princess_Mafalda_of_Savoy ;
+    :isSisterOf data:Princess_Mafalda_of_Savoy .
+
+data:Prince_Frederick_Charles_of_Hesse a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Frederick_Charles_of_Hesse ;
+    :hasChild data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :hasRelation data:Prince_Frederick_Charles_of_Hesse,
+        data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isAncestorOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isBloodrelationOf data:Prince_Frederick_Charles_of_Hesse ;
+    :isBrotherOf data:Prince_Frederick_Charles_of_Hesse ;
+    :isFatherOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isParentOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isSiblingOf data:Prince_Frederick_Charles_of_Hesse ;
+    :isUncleOf data:Prince_Philipp-_Landgrave_of_Hesse .
+
+data:Sophia_of_Prussia a :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_III-_German_Emperor ;
+    :hasBrother data:Wilhelm_II ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasParent data:Frederick_III-_German_Emperor ;
+    :hasRelation data:Frederick_III-_German_Emperor,
+        data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia ;
+    :isAuntOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isBloodrelationOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor ;
+    :isDaughterOf data:Frederick_III-_German_Emperor ;
+    :isSiblingOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isSisterOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II .
+
+data:Wilhelm_II a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_III-_German_Emperor ;
+    :hasBrother data:Wilhelm_II ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasParent data:Frederick_III-_German_Emperor ;
+    :hasRelation data:Frederick_III-_German_Emperor,
+        data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia ;
+    :isBloodrelationOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isBrotherOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor ;
+    :isSiblingOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isSonOf data:Frederick_III-_German_Emperor ;
+    :isUncleOf data:Prince_Philipp-_Landgrave_of_Hesse .
+
+data:Prince_Philipp-_Landgrave_of_Hesse a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_III-_German_Emperor,
+        data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasBrother data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :hasFather data:Prince_Frederick_Charles_of_Hesse ;
+    :hasMother data:Princess_Margaret_of_Prussia ;
+    :hasParent data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasRelation data:Frederick_III-_German_Emperor,
+        data:Prince_Frederick_Charles_of_Hesse,
+        data:Prince_Philipp-_Landgrave_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isBrotherOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isChildOf data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :isSiblingOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isSonOf data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia .
+
+data:Frederick_III-_German_Emperor a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_III-_German_Emperor ;
+    :hasChild data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :hasDaughter data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia ;
+    :hasRelation data:Frederick_III-_German_Emperor,
+        data:Prince_Philipp-_Landgrave_of_Hesse,
+        data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Wilhelm_II ;
+    :isAncestorOf data:Prince_Philipp-_Landgrave_of_Hesse,
+        data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isBloodrelationOf data:Frederick_III-_German_Emperor ;
+    :isBrotherOf data:Frederick_III-_German_Emperor ;
+    :isFatherOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isParentOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isSiblingOf data:Frederick_III-_German_Emperor ;
+    :isUncleOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II .
+
+data:Princess_Margaret_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_III-_German_Emperor ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasParent data:Frederick_III-_German_Emperor ;
+    :hasRelation data:Frederick_III-_German_Emperor,
+        data:Prince_Philipp-_Landgrave_of_Hesse,
+        data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia ;
+    :hasSon data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isAncestorOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isAuntOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isBloodrelationOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor ;
+    :isDaughterOf data:Frederick_III-_German_Emperor ;
+    :isMotherOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isParentOf data:Prince_Philipp-_Landgrave_of_Hesse ;
+    :isSiblingOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II ;
+    :isSisterOf data:Princess_Margaret_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Wilhelm_II .
+

@@ -1,0 +1,165 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Marie-Chantal-_Crown_Princess_of_Greece a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasRelation data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isAncestorOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isAuntOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isMotherOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isSisterOf data:Marie-Chantal-_Crown_Princess_of_Greece .
+
+data:Princess_Alexia_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasBrother data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isAuntOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSisterOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark .
+
+data:Princess_Theodora_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasBrother data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isAuntOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSisterOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark .
+
+data:Princess_Maria-Olympia_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece,
+        data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasFather data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasMother data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasParent data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isChildOf data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece ;
+    :isDaughterOf data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece ;
+    :isSiblingOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Maria-Olympia_of_Greece_and_Denmark .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Maria-Olympia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Pavlos-_Crown_Prince_of_Greece ;
+    :isAncestorOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Maria-Olympia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isParentOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark .
+
+data:Pavlos-_Crown_Prince_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasBrother data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasChild data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Maria-Olympia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isAncestorOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isBrotherOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Maria-Olympia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSonOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Princess_Maria-Olympia_of_Greece_and_Denmark .
+

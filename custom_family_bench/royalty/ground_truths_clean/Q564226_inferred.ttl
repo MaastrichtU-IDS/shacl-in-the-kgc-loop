@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_I_of_Greece a :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasRelation data:George_I_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isSiblingOf data:George_I_of_Greece .
+
+data:Grand_Duchess_Maria_Pavlovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lennart_Bernadotte ;
+    :hasRelation data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Lennart_Bernadotte,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Maria_Pavlovna_of_Russia ;
+    :hasSon data:Lennart_Bernadotte ;
+    :isAncestorOf data:Lennart_Bernadotte ;
+    :isAuntOf data:Lennart_Bernadotte ;
+    :isBloodrelationOf data:Grand_Duchess_Maria_Pavlovna_of_Russia ;
+    :isMotherOf data:Lennart_Bernadotte ;
+    :isParentOf data:Lennart_Bernadotte ;
+    :isSiblingOf data:Grand_Duchess_Maria_Pavlovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Maria_Pavlovna_of_Russia .
+
+data:Prince_Wilhelm-_Duke_of_Södermanland a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasChild data:Lennart_Bernadotte ;
+    :hasRelation data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Lennart_Bernadotte,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasSex data:male ;
+    :hasSon data:Lennart_Bernadotte ;
+    :isAncestorOf data:Lennart_Bernadotte ;
+    :isBloodrelationOf data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :isBrotherOf data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :isFatherOf data:Lennart_Bernadotte ;
+    :isParentOf data:Lennart_Bernadotte ;
+    :isSiblingOf data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :isUncleOf data:Lennart_Bernadotte .
+
+data:Lennart_Bernadotte a :Man,
+        :Person ;
+    :hasAncestor data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasBrother data:Lennart_Bernadotte ;
+    :hasFather data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasMother data:Grand_Duchess_Maria_Pavlovna_of_Russia ;
+    :hasParent data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasRelation data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Lennart_Bernadotte,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Lennart_Bernadotte ;
+    :isBrotherOf data:Lennart_Bernadotte ;
+    :isChildOf data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :isSiblingOf data:Lennart_Bernadotte ;
+    :isSonOf data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Prince_Wilhelm-_Duke_of_Södermanland .
+

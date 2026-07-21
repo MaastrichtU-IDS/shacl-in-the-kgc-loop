@@ -1,0 +1,359 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Ian_Malcolm a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ian_Malcolm ;
+    :hasChild data:Mary_Malcolm ;
+    :hasDaughter data:Mary_Malcolm ;
+    :hasRelation data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Mary_Malcolm ;
+    :hasSex data:male ;
+    :isAncestorOf data:Mary_Malcolm ;
+    :isBloodrelationOf data:Ian_Malcolm ;
+    :isBrotherOf data:Ian_Malcolm ;
+    :isFatherOf data:Mary_Malcolm ;
+    :isParentOf data:Mary_Malcolm ;
+    :isSiblingOf data:Ian_Malcolm ;
+    :isUncleOf data:Mary_Malcolm .
+
+data:Lillie_Langtry a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Jeanne_Marie_Langtry ;
+    :hasDaughter data:Jeanne_Marie_Langtry ;
+    :hasRelation data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Mary_Malcolm ;
+    :hasSex data:female ;
+    :hasSister data:Lillie_Langtry ;
+    :isAncestorOf data:Jeanne_Marie_Langtry,
+        data:Mary_Malcolm ;
+    :isAuntOf data:Jeanne_Marie_Langtry ;
+    :isBloodrelationOf data:Lillie_Langtry ;
+    :isMotherOf data:Jeanne_Marie_Langtry ;
+    :isParentOf data:Jeanne_Marie_Langtry ;
+    :isSiblingOf data:Lillie_Langtry ;
+    :isSisterOf data:Lillie_Langtry .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Man,
+        :Person ;
+    :hasAncestor data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg,
+        data:Princess_Alice_of_Battenberg ;
+    :hasBrother data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBrotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isChildOf data:Princess_Alice_of_Battenberg ;
+    :isSiblingOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isSonOf data:Princess_Alice_of_Battenberg .
+
+data:Mary_Malcolm a :Person,
+        :Woman ;
+    :hasAncestor data:Edward_Langtry,
+        data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasFather data:Ian_Malcolm ;
+    :hasMother data:Jeanne_Marie_Langtry ;
+    :hasParent data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :hasRelation data:Edward_Langtry,
+        data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Mary_Malcolm,
+        data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Mary_Malcolm ;
+    :isBloodrelationOf data:Mary_Malcolm ;
+    :isChildOf data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :isDaughterOf data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :isSiblingOf data:Mary_Malcolm ;
+    :isSisterOf data:Mary_Malcolm .
+
+data:Louise_Mountbatten a :Person,
+        :Woman ;
+    :hasAncestor data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasFather data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasParent data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Prince_Louis_of_Battenberg,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isAuntOf data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBloodrelationOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isChildOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isDaughterOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isSiblingOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Man,
+        :Person ;
+    :hasAncestor data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasFather data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasParent data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Prince_Louis_of_Battenberg,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSister data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isBloodrelationOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isBrotherOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isChildOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isSiblingOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSonOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isUncleOf data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh .
+
+data:Edward_Langtry a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasChild data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :hasDaughter data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Mary_Malcolm,
+        data:Prince_Louis_of_Battenberg,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSon data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isAncestorOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :isBloodrelationOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isBrotherOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isFatherOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isParentOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSiblingOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isUncleOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg .
+
+data:Prince_Louis_of_Battenberg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasChild data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :hasDaughter data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Mary_Malcolm,
+        data:Prince_Louis_of_Battenberg,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSon data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isAncestorOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :isBloodrelationOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isBrotherOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isFatherOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isParentOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSiblingOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isUncleOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasFather data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasParent data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Prince_Louis_of_Battenberg,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSon data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isAncestorOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isAuntOf data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBloodrelationOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isChildOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isDaughterOf data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isMotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isParentOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isSiblingOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg .
+
+data:Jeanne_Marie_Langtry a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Edward_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Mary_Malcolm ;
+    :hasDaughter data:Mary_Malcolm ;
+    :hasFather data:Edward_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasMother data:Lillie_Langtry ;
+    :hasParent data:Edward_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasRelation data:Edward_Langtry,
+        data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Mary_Malcolm,
+        data:Prince_Louis_of_Battenberg,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Jeanne_Marie_Langtry,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isAncestorOf data:Mary_Malcolm ;
+    :isAuntOf data:Mary_Malcolm,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBloodrelationOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isChildOf data:Edward_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isDaughterOf data:Edward_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :isMotherOf data:Mary_Malcolm ;
+    :isParentOf data:Mary_Malcolm ;
+    :isSiblingOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Jeanne_Marie_Langtry,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Louise_Mountbatten,
+        data:Princess_Alice_of_Battenberg .
+

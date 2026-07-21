@@ -1,0 +1,395 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Juan_Carlos_I_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Felipe_VI_of_Spain ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isFatherOf data:Felipe_VI_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isUncleOf data:Felipe_VI_of_Spain .
+
+data:Constantine_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_I_of_Greece ;
+    :hasChild data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Paul_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Constantine_I_of_Greece ;
+    :isBrotherOf data:Constantine_I_of_Greece ;
+    :isFatherOf data:Paul_of_Greece ;
+    :isParentOf data:Paul_of_Greece ;
+    :isSiblingOf data:Constantine_I_of_Greece ;
+    :isUncleOf data:Paul_of_Greece .
+
+data:Princess_Viktoria_Luise_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Frederica_of_Hanover ;
+    :hasDaughter data:Frederica_of_Hanover ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Viktoria_Luise_of_Prussia ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Frederica_of_Hanover ;
+    :isBloodrelationOf data:Princess_Viktoria_Luise_of_Prussia ;
+    :isMotherOf data:Frederica_of_Hanover ;
+    :isParentOf data:Frederica_of_Hanover ;
+    :isSiblingOf data:Princess_Viktoria_Luise_of_Prussia ;
+    :isSisterOf data:Princess_Viktoria_Luise_of_Prussia .
+
+data:Victoria-_Princess_Royal a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Sophia_of_Prussia ;
+    :hasDaughter data:Sophia_of_Prussia ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Victoria-_Princess_Royal ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia ;
+    :isAuntOf data:Sophia_of_Prussia ;
+    :isBloodrelationOf data:Victoria-_Princess_Royal ;
+    :isMotherOf data:Sophia_of_Prussia ;
+    :isParentOf data:Sophia_of_Prussia ;
+    :isSiblingOf data:Victoria-_Princess_Royal ;
+    :isSisterOf data:Victoria-_Princess_Royal .
+
+data:Infanta_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain ;
+    :isChildOf data:Felipe_VI_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain ;
+    :isSisterOf data:Infanta_Sofía_of_Spain .
+
+data:Sophia_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Victoria-_Princess_Royal ;
+    :hasChild data:Paul_of_Greece ;
+    :hasMother data:Victoria-_Princess_Royal ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Sophia_of_Prussia ;
+    :hasSon data:Paul_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Paul_of_Greece ;
+    :isBloodrelationOf data:Sophia_of_Prussia ;
+    :isChildOf data:Victoria-_Princess_Royal ;
+    :isDaughterOf data:Victoria-_Princess_Royal ;
+    :isMotherOf data:Paul_of_Greece ;
+    :isParentOf data:Paul_of_Greece ;
+    :isSiblingOf data:Sophia_of_Prussia ;
+    :isSisterOf data:Sophia_of_Prussia .
+
+data:Frederica_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Viktoria_Luise_of_Prussia ;
+    :hasChild data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Queen_Sofía_of_Spain ;
+    :hasMother data:Princess_Viktoria_Luise_of_Prussia ;
+    :hasParent data:Princess_Viktoria_Luise_of_Prussia ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isChildOf data:Princess_Viktoria_Luise_of_Prussia ;
+    :isDaughterOf data:Princess_Viktoria_Luise_of_Prussia ;
+    :isMotherOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Constantine_II_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isBrotherOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSonOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isUncleOf data:Felipe_VI_of_Spain .
+
+data:Felipe_VI_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasChild data:Infanta_Sofía_of_Spain ;
+    :hasDaughter data:Infanta_Sofía_of_Spain ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isFatherOf data:Infanta_Sofía_of_Spain ;
+    :isParentOf data:Infanta_Sofía_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain ;
+    :isSonOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isUncleOf data:Infanta_Sofía_of_Spain .
+
+data:Paul_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasChild data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Queen_Sofía_of_Spain ;
+    :hasFather data:Constantine_I_of_Greece ;
+    :hasMother data:Sophia_of_Prussia ;
+    :hasParent data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Paul_of_Greece ;
+    :isBrotherOf data:Paul_of_Greece ;
+    :isChildOf data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :isFatherOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Paul_of_Greece ;
+    :isSonOf data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :isUncleOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain .
+
+data:Queen_Sofía_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_I_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Felipe_VI_of_Spain ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Constantine_I_of_Greece,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Princess_Viktoria_Luise_of_Prussia,
+        data:Queen_Sofía_of_Spain,
+        data:Sophia_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain ;
+    :isAuntOf data:Felipe_VI_of_Spain ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isDaughterOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isMotherOf data:Felipe_VI_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Constantine_II_of_Greece,
+        data:Queen_Sofía_of_Spain .
+

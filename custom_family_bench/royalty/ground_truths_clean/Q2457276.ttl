@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso_XIII a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasSex data:male .
+
+data:Infanta_Isabel_Alfonsa_of_Spain a :Person ;
+    :hasParent data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:female .
+
+data:Infanta_Maria_Teresa_Isabel_of_Spain a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasSex data:female .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Person ;
+    :hasSex data:male .
+
+data:María_de_las_Mercedes-_Princess_of_Asturias a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasSex data:female .
+
+data:Alfonso_XII_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:Maria_Christina_of_Austria a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

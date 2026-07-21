@@ -1,0 +1,204 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Diana-_Princess_of_Wales a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:William-_Prince_of_Wales ;
+    :hasRelation data:Diana-_Princess_of_Wales,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:female ;
+    :hasSister data:Diana-_Princess_of_Wales ;
+    :hasSon data:William-_Prince_of_Wales ;
+    :isAncestorOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :isAuntOf data:William-_Prince_of_Wales ;
+    :isBloodrelationOf data:Diana-_Princess_of_Wales ;
+    :isMotherOf data:William-_Prince_of_Wales ;
+    :isParentOf data:William-_Prince_of_Wales ;
+    :isSiblingOf data:Diana-_Princess_of_Wales ;
+    :isSisterOf data:Diana-_Princess_of_Wales .
+
+data:Catherine-_Princess_of_Wales a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :hasRelation data:Catherine-_Princess_of_Wales,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :hasSex data:female ;
+    :hasSister data:Catherine-_Princess_of_Wales ;
+    :hasSon data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isAncestorOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isAuntOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isBloodrelationOf data:Catherine-_Princess_of_Wales ;
+    :isMotherOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isParentOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isSiblingOf data:Catherine-_Princess_of_Wales ;
+    :isSisterOf data:Catherine-_Princess_of_Wales .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Charles_III ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :hasSon data:Charles_III ;
+    :isAncestorOf data:Charles_III,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :isAuntOf data:Charles_III ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Charles_III ;
+    :isParentOf data:Charles_III ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Charles_III a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II ;
+    :hasBrother data:Charles_III ;
+    :hasChild data:William-_Prince_of_Wales ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male ;
+    :hasSon data:William-_Prince_of_Wales ;
+    :isAncestorOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :isBloodrelationOf data:Charles_III ;
+    :isBrotherOf data:Charles_III ;
+    :isChildOf data:Elizabeth_II ;
+    :isFatherOf data:William-_Prince_of_Wales ;
+    :isParentOf data:William-_Prince_of_Wales ;
+    :isSiblingOf data:Charles_III ;
+    :isSonOf data:Elizabeth_II ;
+    :isUncleOf data:William-_Prince_of_Wales .
+
+data:Prince_George_of_Wales a :Man,
+        :Person ;
+    :hasAncestor data:Catherine-_Princess_of_Wales,
+        data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:William-_Prince_of_Wales ;
+    :hasBrother data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :hasFather data:William-_Prince_of_Wales ;
+    :hasMother data:Catherine-_Princess_of_Wales ;
+    :hasParent data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasRelation data:Catherine-_Princess_of_Wales,
+        data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isBrotherOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isChildOf data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :isSiblingOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isSonOf data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales .
+
+data:Prince_Louis_of_Wales a :Man,
+        :Person ;
+    :hasAncestor data:Catherine-_Princess_of_Wales,
+        data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:William-_Prince_of_Wales ;
+    :hasBrother data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :hasFather data:William-_Prince_of_Wales ;
+    :hasMother data:Catherine-_Princess_of_Wales ;
+    :hasParent data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasRelation data:Catherine-_Princess_of_Wales,
+        data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isBrotherOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isChildOf data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :isSiblingOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isSonOf data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales .
+
+data:William-_Prince_of_Wales a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II ;
+    :hasBrother data:William-_Prince_of_Wales ;
+    :hasChild data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :hasFather data:Charles_III ;
+    :hasMother data:Diana-_Princess_of_Wales ;
+    :hasParent data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :hasRelation data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male ;
+    :hasSon data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isAncestorOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isBloodrelationOf data:William-_Prince_of_Wales ;
+    :isBrotherOf data:William-_Prince_of_Wales ;
+    :isChildOf data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :isFatherOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isParentOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales ;
+    :isSiblingOf data:William-_Prince_of_Wales ;
+    :isSonOf data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :isUncleOf data:Prince_George_of_Wales,
+        data:Prince_Louis_of_Wales .
+

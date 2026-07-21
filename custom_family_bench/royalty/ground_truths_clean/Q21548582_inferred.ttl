@@ -1,0 +1,66 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Rose_Leveson-Gower-_Countess_Granville a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :hasRelation data:Granville_Leveson-Gower-_5th_Earl_Granville,
+        data:Granville_Leveson-Gower-_6th_Earl_Granville,
+        data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasSex data:female ;
+    :hasSister data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasSon data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isAncestorOf data:Granville_Leveson-Gower-_5th_Earl_Granville,
+        data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isAuntOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isBloodrelationOf data:Rose_Leveson-Gower-_Countess_Granville ;
+    :isMotherOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isParentOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isSiblingOf data:Rose_Leveson-Gower-_Countess_Granville ;
+    :isSisterOf data:Rose_Leveson-Gower-_Countess_Granville .
+
+data:Granville_Leveson-Gower-_6th_Earl_Granville a :Man,
+        :Person ;
+    :hasAncestor data:Granville_Leveson-Gower-_5th_Earl_Granville,
+        data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasBrother data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :hasFather data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :hasParent data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :hasRelation data:Granville_Leveson-Gower-_5th_Earl_Granville,
+        data:Granville_Leveson-Gower-_6th_Earl_Granville,
+        data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isBrotherOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isChildOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isSiblingOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isSonOf data:Granville_Leveson-Gower-_5th_Earl_Granville .
+
+data:Granville_Leveson-Gower-_5th_Earl_Granville a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasBrother data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :hasChild data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :hasMother data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasParent data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasRelation data:Granville_Leveson-Gower-_5th_Earl_Granville,
+        data:Granville_Leveson-Gower-_6th_Earl_Granville,
+        data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasSex data:male ;
+    :hasSon data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isAncestorOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isBloodrelationOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isBrotherOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isChildOf data:Rose_Leveson-Gower-_Countess_Granville ;
+    :isFatherOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isParentOf data:Granville_Leveson-Gower-_6th_Earl_Granville ;
+    :isSiblingOf data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :isSonOf data:Rose_Leveson-Gower-_Countess_Granville ;
+    :isUncleOf data:Granville_Leveson-Gower-_6th_Earl_Granville .
+

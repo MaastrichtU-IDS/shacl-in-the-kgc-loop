@@ -1,0 +1,164 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Benedikte_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :hasDaughter data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Benedikte_of_Denmark,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Benedikte_of_Denmark ;
+    :hasSon data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isAncestorOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isAuntOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBloodrelationOf data:Princess_Benedikte_of_Denmark ;
+    :isMotherOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isParentOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Princess_Benedikte_of_Denmark ;
+    :isSisterOf data:Princess_Benedikte_of_Denmark .
+
+data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasChild data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :hasDaughter data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Benedikte_of_Denmark,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:male ;
+    :hasSon data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isAncestorOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBloodrelationOf data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isBrotherOf data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isFatherOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isParentOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isUncleOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg .
+
+data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasBrother data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasFather data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasMother data:Princess_Benedikte_of_Denmark ;
+    :hasParent data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Benedikte_of_Denmark,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBloodrelationOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBrotherOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isChildOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isSonOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg .
+
+data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasBrother data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasFather data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasMother data:Princess_Benedikte_of_Denmark ;
+    :hasParent data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Benedikte_of_Denmark,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBloodrelationOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isChildOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isDaughterOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isSisterOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg .
+
+data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasBrother data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasFather data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasMother data:Princess_Benedikte_of_Denmark ;
+    :hasParent data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasRelation data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Benedikte_of_Denmark,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isBloodrelationOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isChildOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isDaughterOf data:Princess_Benedikte_of_Denmark,
+        data:Richard-_6th_Prince_of_Sayn-Wittgenstein-Berleburg ;
+    :isSiblingOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg ;
+    :isSisterOf data:Gustav-_7th_Prince_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Alexandra_of_Sayn-Wittgenstein-Berleburg,
+        data:Princess_Nathalie_of_Sayn-Wittgenstein-Berleburg .
+

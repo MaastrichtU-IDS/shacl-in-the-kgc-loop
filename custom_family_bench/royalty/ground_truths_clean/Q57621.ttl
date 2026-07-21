@@ -1,0 +1,60 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Frederica_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:Prince_August_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Eitel_Friedrich_of_Prussia a :Person ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Joachim_of_Prussia a :Person ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:male .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Duchess_Cecilie_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:female .
+
+data:Frederick_Francis_III a :Person ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Wilhelm-_German_Crown_Prince a :Person ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Person ;
+    :hasSex data:female .
+
+data:Wilhelm_II a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

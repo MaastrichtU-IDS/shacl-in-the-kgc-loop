@@ -1,0 +1,102 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Robin_Medforth-Mills a :Man,
+        :Person ;
+    :hasBrother data:Robin_Medforth-Mills ;
+    :hasRelation data:Robin_Medforth-Mills ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Robin_Medforth-Mills ;
+    :isBrotherOf data:Robin_Medforth-Mills ;
+    :isSiblingOf data:Robin_Medforth-Mills .
+
+data:Queen_Anne_of_Romania a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Princess_Elena_of_Romania ;
+    :hasRelation data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Anne_of_Romania ;
+    :isAncestorOf data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Queen_Anne_of_Romania ;
+    :isMotherOf data:Princess_Elena_of_Romania ;
+    :isParentOf data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Queen_Anne_of_Romania ;
+    :isSisterOf data:Queen_Anne_of_Romania .
+
+data:Helen_of_Greece_and_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Michael_I_of_Romania ;
+    :hasRelation data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Helen_of_Greece_and_Denmark ;
+    :hasSon data:Michael_I_of_Romania ;
+    :isAncestorOf data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Michael_I_of_Romania ;
+    :isBloodrelationOf data:Helen_of_Greece_and_Denmark ;
+    :isMotherOf data:Michael_I_of_Romania ;
+    :isParentOf data:Michael_I_of_Romania ;
+    :isSiblingOf data:Helen_of_Greece_and_Denmark ;
+    :isSisterOf data:Helen_of_Greece_and_Denmark .
+
+data:Michael_I_of_Romania a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Helen_of_Greece_and_Denmark ;
+    :hasBrother data:Michael_I_of_Romania ;
+    :hasChild data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Princess_Elena_of_Romania ;
+    :hasMother data:Helen_of_Greece_and_Denmark ;
+    :hasParent data:Helen_of_Greece_and_Denmark ;
+    :hasRelation data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Michael_I_of_Romania ;
+    :isBrotherOf data:Michael_I_of_Romania ;
+    :isChildOf data:Helen_of_Greece_and_Denmark ;
+    :isFatherOf data:Princess_Elena_of_Romania ;
+    :isParentOf data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Michael_I_of_Romania ;
+    :isSonOf data:Helen_of_Greece_and_Denmark ;
+    :isUncleOf data:Princess_Elena_of_Romania .
+
+data:Princess_Elena_of_Romania a :Person,
+        :Woman ;
+    :hasAncestor data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Helen_of_Greece_and_Denmark,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Princess_Elena_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isSiblingOf data:Princess_Elena_of_Romania ;
+    :isSisterOf data:Princess_Elena_of_Romania .
+

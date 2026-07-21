@@ -1,0 +1,149 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Mike_Tindall a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Mike_Tindall ;
+    :hasChild data:Lucas_Tindall ;
+    :hasRelation data:Lucas_Tindall,
+        data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :hasSon data:Lucas_Tindall ;
+    :isAncestorOf data:Lucas_Tindall ;
+    :isBloodrelationOf data:Mike_Tindall ;
+    :isBrotherOf data:Mike_Tindall ;
+    :isFatherOf data:Lucas_Tindall ;
+    :isParentOf data:Lucas_Tindall ;
+    :isSiblingOf data:Mike_Tindall ;
+    :isUncleOf data:Lucas_Tindall .
+
+data:Mark_Phillips a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Mark_Phillips ;
+    :hasChild data:Zara_Tindall ;
+    :hasDaughter data:Zara_Tindall ;
+    :hasRelation data:Lucas_Tindall,
+        data:Mark_Phillips,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :isAncestorOf data:Lucas_Tindall,
+        data:Zara_Tindall ;
+    :isBloodrelationOf data:Mark_Phillips ;
+    :isBrotherOf data:Mark_Phillips ;
+    :isFatherOf data:Zara_Tindall ;
+    :isParentOf data:Zara_Tindall ;
+    :isSiblingOf data:Mark_Phillips ;
+    :isUncleOf data:Zara_Tindall .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Anne-_Princess_Royal ;
+    :hasDaughter data:Anne-_Princess_Royal ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Lucas_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :isAncestorOf data:Anne-_Princess_Royal,
+        data:Lucas_Tindall,
+        data:Zara_Tindall ;
+    :isAuntOf data:Anne-_Princess_Royal ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Anne-_Princess_Royal ;
+    :isParentOf data:Anne-_Princess_Royal ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Anne-_Princess_Royal a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Elizabeth_II ;
+    :hasChild data:Zara_Tindall ;
+    :hasDaughter data:Zara_Tindall ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Lucas_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Anne-_Princess_Royal ;
+    :isAncestorOf data:Lucas_Tindall,
+        data:Zara_Tindall ;
+    :isAuntOf data:Zara_Tindall ;
+    :isBloodrelationOf data:Anne-_Princess_Royal ;
+    :isChildOf data:Elizabeth_II ;
+    :isDaughterOf data:Elizabeth_II ;
+    :isMotherOf data:Zara_Tindall ;
+    :isParentOf data:Zara_Tindall ;
+    :isSiblingOf data:Anne-_Princess_Royal ;
+    :isSisterOf data:Anne-_Princess_Royal .
+
+data:Lucas_Tindall a :Man,
+        :Person ;
+    :hasAncestor data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Mark_Phillips,
+        data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasBrother data:Lucas_Tindall ;
+    :hasFather data:Mike_Tindall ;
+    :hasMother data:Zara_Tindall ;
+    :hasParent data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Lucas_Tindall,
+        data:Mark_Phillips,
+        data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Lucas_Tindall ;
+    :isBrotherOf data:Lucas_Tindall ;
+    :isChildOf data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :isSiblingOf data:Lucas_Tindall ;
+    :isSonOf data:Mike_Tindall,
+        data:Zara_Tindall .
+
+data:Zara_Tindall a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Mark_Phillips ;
+    :hasChild data:Lucas_Tindall ;
+    :hasFather data:Mark_Phillips ;
+    :hasMother data:Anne-_Princess_Royal ;
+    :hasParent data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Lucas_Tindall,
+        data:Mark_Phillips,
+        data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Zara_Tindall ;
+    :hasSon data:Lucas_Tindall ;
+    :isAncestorOf data:Lucas_Tindall ;
+    :isAuntOf data:Lucas_Tindall ;
+    :isBloodrelationOf data:Zara_Tindall ;
+    :isChildOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isDaughterOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isMotherOf data:Lucas_Tindall ;
+    :isParentOf data:Lucas_Tindall ;
+    :isSiblingOf data:Zara_Tindall ;
+    :isSisterOf data:Zara_Tindall .
+

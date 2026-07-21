@@ -1,0 +1,50 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Person ;
+    :hasSex data:male .
+
+data:Alfonso-_Prince_of_Asturias a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male .
+
+data:Infanta_Beatriz_of_Spain a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female .
+
+data:Infanta_Maria_Teresa_Isabel_of_Spain a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasSex data:female .
+
+data:Princess_Sibilla_of_Luxembourg a :Person ;
+    :hasParent data:Paul-Annick_Weiller ;
+    :hasSex data:female .
+
+data:Paul-Annick_Weiller a :Person ;
+    :hasSex data:male .
+
+data:Princess_Beatrice_of_the_United_Kingdom a :Person ;
+    :hasSex data:female .
+
+data:Alfonso_XIII a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasSex data:male .
+
+data:Alfonso_XII_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:Maria_Christina_of_Austria a :Person ;
+    :hasSex data:female .
+
+data:Victoria_Eugenie_of_Battenberg a :Person ;
+    :hasParent data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

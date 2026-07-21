@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Princess_Theodora_of_Greece_and_Denmark .
+
+data:Marie-Chantal-_Crown_Princess_of_Greece a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Achileas-Andreas_of_Denmark ;
+    :hasRelation data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Prince_Achileas-Andreas_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasSon data:Prince_Achileas-Andreas_of_Denmark ;
+    :isAncestorOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isAuntOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isBloodrelationOf data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isMotherOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isParentOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isSiblingOf data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isSisterOf data:Marie-Chantal-_Crown_Princess_of_Greece .
+
+data:Prince_Achileas-Andreas_of_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasBrother data:Prince_Achileas-Andreas_of_Denmark ;
+    :hasMother data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasParent data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasRelation data:Marie-Chantal-_Crown_Princess_of_Greece,
+        data:Prince_Achileas-Andreas_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isBrotherOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isChildOf data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :isSiblingOf data:Prince_Achileas-Andreas_of_Denmark ;
+    :isSonOf data:Marie-Chantal-_Crown_Princess_of_Greece .
+
+data:Princess_Theodora_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Princess_Theodora_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Princess_Theodora_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Theodora_of_Greece_and_Denmark .
+

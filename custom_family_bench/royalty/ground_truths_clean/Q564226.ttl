@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Lennart_Bernadotte a :Person ;
+    :hasParent data:Grand_Duchess_Maria_Pavlovna_of_Russia,
+        data:Prince_Wilhelm-_Duke_of_Södermanland ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Maria_Pavlovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Wilhelm-_Duke_of_Södermanland a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

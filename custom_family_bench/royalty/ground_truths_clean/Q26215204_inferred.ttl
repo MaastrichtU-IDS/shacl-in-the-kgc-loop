@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Willa_Chetwode a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :hasRelation data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:Willa_Chetwode ;
+    :hasSex data:female ;
+    :hasSister data:Willa_Chetwode ;
+    :hasSon data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isAncestorOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isAuntOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isBloodrelationOf data:Willa_Chetwode ;
+    :isMotherOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isParentOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isSiblingOf data:Willa_Chetwode ;
+    :isSisterOf data:Willa_Chetwode .
+
+data:Andrew_Elphinstone a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Andrew_Elphinstone ;
+    :hasChild data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :hasRelation data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:Andrew_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :hasSex data:male ;
+    :hasSon data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isAncestorOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isBloodrelationOf data:Andrew_Elphinstone ;
+    :isBrotherOf data:Andrew_Elphinstone ;
+    :isFatherOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isParentOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isSiblingOf data:Andrew_Elphinstone ;
+    :isUncleOf data:James_Elphinstone-_18th_Lord_Elphinstone .
+
+data:Jean_Frances_Hambro a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :hasRelation data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :hasSex data:female ;
+    :hasSister data:Jean_Frances_Hambro ;
+    :hasSon data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isAncestorOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isAuntOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isBloodrelationOf data:Jean_Frances_Hambro ;
+    :isMotherOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isParentOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isSiblingOf data:Jean_Frances_Hambro ;
+    :isSisterOf data:Jean_Frances_Hambro .
+
+data:Alexander_Elphinstone-_19th_Lord_Elphinstone a :Man,
+        :Person ;
+    :hasAncestor data:Andrew_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Jean_Frances_Hambro,
+        data:Willa_Chetwode ;
+    :hasBrother data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :hasFather data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :hasMother data:Willa_Chetwode ;
+    :hasParent data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Willa_Chetwode ;
+    :hasRelation data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:Andrew_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Jean_Frances_Hambro,
+        data:Willa_Chetwode ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isBrotherOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isChildOf data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Willa_Chetwode ;
+    :isSiblingOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isSonOf data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Willa_Chetwode .
+
+data:James_Elphinstone-_18th_Lord_Elphinstone a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Andrew_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :hasBrother data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :hasChild data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :hasFather data:Andrew_Elphinstone ;
+    :hasMother data:Jean_Frances_Hambro ;
+    :hasParent data:Andrew_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :hasRelation data:Alexander_Elphinstone-_19th_Lord_Elphinstone,
+        data:Andrew_Elphinstone,
+        data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isAncestorOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isBloodrelationOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isBrotherOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isChildOf data:Andrew_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :isFatherOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isParentOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone ;
+    :isSiblingOf data:James_Elphinstone-_18th_Lord_Elphinstone ;
+    :isSonOf data:Andrew_Elphinstone,
+        data:Jean_Frances_Hambro ;
+    :isUncleOf data:Alexander_Elphinstone-_19th_Lord_Elphinstone .
+

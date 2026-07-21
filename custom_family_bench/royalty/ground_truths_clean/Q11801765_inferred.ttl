@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:David_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:David_Bowes-Lyon ;
+    :hasChild data:Simon_Bowes-Lyon ;
+    :hasRelation data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay,
+        data:Simon_Bowes-Lyon ;
+    :hasSex data:male ;
+    :hasSon data:Simon_Bowes-Lyon ;
+    :isAncestorOf data:Simon_Bowes-Lyon ;
+    :isBloodrelationOf data:David_Bowes-Lyon ;
+    :isBrotherOf data:David_Bowes-Lyon ;
+    :isFatherOf data:Simon_Bowes-Lyon ;
+    :isParentOf data:Simon_Bowes-Lyon ;
+    :isSiblingOf data:David_Bowes-Lyon ;
+    :isUncleOf data:Simon_Bowes-Lyon .
+
+data:Rachel_Spender-Clay a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Simon_Bowes-Lyon ;
+    :hasRelation data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay,
+        data:Simon_Bowes-Lyon ;
+    :hasSex data:female ;
+    :hasSister data:Rachel_Spender-Clay ;
+    :hasSon data:Simon_Bowes-Lyon ;
+    :isAncestorOf data:Simon_Bowes-Lyon ;
+    :isAuntOf data:Simon_Bowes-Lyon ;
+    :isBloodrelationOf data:Rachel_Spender-Clay ;
+    :isMotherOf data:Simon_Bowes-Lyon ;
+    :isParentOf data:Simon_Bowes-Lyon ;
+    :isSiblingOf data:Rachel_Spender-Clay ;
+    :isSisterOf data:Rachel_Spender-Clay .
+
+data:Simon_Bowes-Lyon a :Man,
+        :Person ;
+    :hasAncestor data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay ;
+    :hasBrother data:Simon_Bowes-Lyon ;
+    :hasFather data:David_Bowes-Lyon ;
+    :hasMother data:Rachel_Spender-Clay ;
+    :hasParent data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay ;
+    :hasRelation data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay,
+        data:Simon_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Simon_Bowes-Lyon ;
+    :isBrotherOf data:Simon_Bowes-Lyon ;
+    :isChildOf data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay ;
+    :isSiblingOf data:Simon_Bowes-Lyon ;
+    :isSonOf data:David_Bowes-Lyon,
+        data:Rachel_Spender-Clay .
+

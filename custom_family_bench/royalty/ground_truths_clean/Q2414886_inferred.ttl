@@ -1,0 +1,234 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Serena_Armstrong-Jones-_Countess_of_Snowdon a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Margarita_Armstrong-Jones ;
+    :hasDaughter data:Lady_Margarita_Armstrong-Jones ;
+    :hasRelation data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasSex data:female ;
+    :hasSister data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :isAncestorOf data:Lady_Margarita_Armstrong-Jones ;
+    :isAuntOf data:Lady_Margarita_Armstrong-Jones ;
+    :isBloodrelationOf data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :isMotherOf data:Lady_Margarita_Armstrong-Jones ;
+    :isParentOf data:Lady_Margarita_Armstrong-Jones ;
+    :isSiblingOf data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :isSisterOf data:Serena_Armstrong-Jones-_Countess_of_Snowdon .
+
+data:George_VI a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_VI ;
+    :hasChild data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasDaughter data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasRelation data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasSex data:male ;
+    :isAncestorOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isBloodrelationOf data:George_VI ;
+    :isBrotherOf data:George_VI ;
+    :isFatherOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isParentOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isSiblingOf data:George_VI ;
+    :isUncleOf data:Princess_Margaret-_Countess_of_Snowdon .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasDaughter data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasRelation data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isAncestorOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isAuntOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isMotherOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isParentOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :hasChild data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :hasDaughter data:Lady_Sarah_Chatto ;
+    :hasRelation data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto ;
+    :hasSex data:male ;
+    :hasSon data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon ;
+    :isAncestorOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto ;
+    :isBloodrelationOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :isBrotherOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :isFatherOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isParentOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isSiblingOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :isUncleOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto .
+
+data:Lady_Margarita_Armstrong-Jones a :Person,
+        :Woman ;
+    :hasAncestor data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasFather data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon ;
+    :hasMother data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasParent data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasRelation data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Margarita_Armstrong-Jones ;
+    :isBloodrelationOf data:Lady_Margarita_Armstrong-Jones ;
+    :isChildOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :isDaughterOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :isSiblingOf data:Lady_Margarita_Armstrong-Jones ;
+    :isSisterOf data:Lady_Margarita_Armstrong-Jones .
+
+data:Lady_Sarah_Chatto a :Person,
+        :Woman ;
+    :hasAncestor data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:George_VI,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasBrother data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon ;
+    :hasFather data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :hasMother data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasParent data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasRelation data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Sarah_Chatto ;
+    :isAuntOf data:Lady_Margarita_Armstrong-Jones ;
+    :isBloodrelationOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isChildOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isDaughterOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isSiblingOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isSisterOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto .
+
+data:Princess_Margaret-_Countess_of_Snowdon a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasChild data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :hasDaughter data:Lady_Sarah_Chatto ;
+    :hasFather data:George_VI ;
+    :hasMother data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasParent data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasRelation data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasSon data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon ;
+    :isAncestorOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto ;
+    :isAuntOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isBloodrelationOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isChildOf data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isDaughterOf data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isMotherOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isParentOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isSiblingOf data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isSisterOf data:Princess_Margaret-_Countess_of_Snowdon .
+
+data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:George_VI,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasBrother data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon ;
+    :hasChild data:Lady_Margarita_Armstrong-Jones ;
+    :hasDaughter data:Lady_Margarita_Armstrong-Jones ;
+    :hasFather data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon ;
+    :hasMother data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasParent data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasRelation data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:George_VI,
+        data:Lady_Margarita_Armstrong-Jones,
+        data:Lady_Sarah_Chatto,
+        data:Princess_Margaret-_Countess_of_Snowdon,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasSex data:male ;
+    :hasSister data:Lady_Sarah_Chatto ;
+    :isAncestorOf data:Lady_Margarita_Armstrong-Jones ;
+    :isBloodrelationOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isBrotherOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isChildOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isFatherOf data:Lady_Margarita_Armstrong-Jones ;
+    :isParentOf data:Lady_Margarita_Armstrong-Jones ;
+    :isSiblingOf data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Lady_Sarah_Chatto ;
+    :isSonOf data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :isUncleOf data:Lady_Margarita_Armstrong-Jones .
+

@@ -1,0 +1,93 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Maria_Pia_of_Savoy a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Dimitri_Karađorđević ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Prince_Dimitri_Karađorđević,
+        data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Pia_of_Savoy ;
+    :hasSon data:Prince_Dimitri_Karađorđević ;
+    :isAncestorOf data:Prince_Dimitri_Karađorđević ;
+    :isAuntOf data:Prince_Dimitri_Karađorđević ;
+    :isBloodrelationOf data:Princess_Maria_Pia_of_Savoy ;
+    :isMotherOf data:Prince_Dimitri_Karađorđević ;
+    :isParentOf data:Prince_Dimitri_Karađorđević ;
+    :isSiblingOf data:Princess_Maria_Pia_of_Savoy ;
+    :isSisterOf data:Princess_Maria_Pia_of_Savoy .
+
+data:Prince_Paul_of_Yugoslavia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Paul_of_Yugoslavia ;
+    :hasChild data:Prince_Alexander_of_Serbia ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Prince_Dimitri_Karađorđević,
+        data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Alexander_of_Serbia ;
+    :isAncestorOf data:Prince_Alexander_of_Serbia,
+        data:Prince_Dimitri_Karađorđević ;
+    :isBloodrelationOf data:Prince_Paul_of_Yugoslavia ;
+    :isBrotherOf data:Prince_Paul_of_Yugoslavia ;
+    :isFatherOf data:Prince_Alexander_of_Serbia ;
+    :isParentOf data:Prince_Alexander_of_Serbia ;
+    :isSiblingOf data:Prince_Paul_of_Yugoslavia ;
+    :isUncleOf data:Prince_Alexander_of_Serbia .
+
+data:Prince_Alexander_of_Serbia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Paul_of_Yugoslavia ;
+    :hasBrother data:Prince_Alexander_of_Serbia ;
+    :hasChild data:Prince_Dimitri_Karađorđević ;
+    :hasFather data:Prince_Paul_of_Yugoslavia ;
+    :hasParent data:Prince_Paul_of_Yugoslavia ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Prince_Dimitri_Karađorđević,
+        data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Dimitri_Karađorđević ;
+    :isAncestorOf data:Prince_Dimitri_Karađorđević ;
+    :isBloodrelationOf data:Prince_Alexander_of_Serbia ;
+    :isBrotherOf data:Prince_Alexander_of_Serbia ;
+    :isChildOf data:Prince_Paul_of_Yugoslavia ;
+    :isFatherOf data:Prince_Dimitri_Karađorđević ;
+    :isParentOf data:Prince_Dimitri_Karađorđević ;
+    :isSiblingOf data:Prince_Alexander_of_Serbia ;
+    :isSonOf data:Prince_Paul_of_Yugoslavia ;
+    :isUncleOf data:Prince_Dimitri_Karađorđević .
+
+data:Prince_Dimitri_Karađorđević a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Alexander_of_Serbia,
+        data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasBrother data:Prince_Dimitri_Karađorđević ;
+    :hasFather data:Prince_Alexander_of_Serbia ;
+    :hasMother data:Princess_Maria_Pia_of_Savoy ;
+    :hasParent data:Prince_Alexander_of_Serbia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Prince_Dimitri_Karađorđević,
+        data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Dimitri_Karađorđević ;
+    :isBrotherOf data:Prince_Dimitri_Karađorđević ;
+    :isChildOf data:Prince_Alexander_of_Serbia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :isSiblingOf data:Prince_Dimitri_Karađorđević ;
+    :isSonOf data:Prince_Alexander_of_Serbia,
+        data:Princess_Maria_Pia_of_Savoy .
+

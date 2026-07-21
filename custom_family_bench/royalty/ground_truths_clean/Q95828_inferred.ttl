@@ -1,0 +1,126 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Charlotte_of_Croÿ a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :hasRelation data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Charlotte_of_Croÿ ;
+    :hasSon data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isAncestorOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isAuntOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isBloodrelationOf data:Princess_Charlotte_of_Croÿ ;
+    :isMotherOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isParentOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isSiblingOf data:Princess_Charlotte_of_Croÿ ;
+    :isSisterOf data:Princess_Charlotte_of_Croÿ .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasRelation data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :isAncestorOf data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isAuntOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Kraft-_Prince_of_Hohenlohe-Langenburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Alice_of_Battenberg,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasBrother data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :hasChild data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :hasMother data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasParent data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasRelation data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isAncestorOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isBloodrelationOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isBrotherOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isChildOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isFatherOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isParentOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isSiblingOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isSonOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isUncleOf data:Philipp-_Prince_of_Hohenlohe-Langenburg .
+
+data:Princess_Margarita_of_Greece_and_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Alice_of_Battenberg ;
+    :hasChild data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSon data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isAncestorOf data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isAuntOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isBloodrelationOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isChildOf data:Princess_Alice_of_Battenberg ;
+    :isDaughterOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isParentOf data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :isSiblingOf data:Princess_Margarita_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Margarita_of_Greece_and_Denmark .
+
+data:Philipp-_Prince_of_Hohenlohe-Langenburg a :Man,
+        :Person ;
+    :hasAncestor data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasBrother data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :hasFather data:Kraft-_Prince_of_Hohenlohe-Langenburg ;
+    :hasMother data:Princess_Charlotte_of_Croÿ ;
+    :hasParent data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Charlotte_of_Croÿ ;
+    :hasRelation data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Philipp-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Charlotte_of_Croÿ,
+        data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isBrotherOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isChildOf data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Charlotte_of_Croÿ ;
+    :isSiblingOf data:Philipp-_Prince_of_Hohenlohe-Langenburg ;
+    :isSonOf data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Charlotte_of_Croÿ .
+

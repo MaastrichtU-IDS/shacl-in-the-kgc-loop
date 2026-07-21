@@ -1,0 +1,120 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Máxima_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Catharina-Amalia-_Princess_of_Orange ;
+    :hasDaughter data:Catharina-Amalia-_Princess_of_Orange ;
+    :hasRelation data:Catharina-Amalia-_Princess_of_Orange,
+        data:Queen_Máxima_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Máxima_of_the_Netherlands ;
+    :isAncestorOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isAuntOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isBloodrelationOf data:Queen_Máxima_of_the_Netherlands ;
+    :isMotherOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isParentOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isSiblingOf data:Queen_Máxima_of_the_Netherlands ;
+    :isSisterOf data:Queen_Máxima_of_the_Netherlands .
+
+data:Juliana_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Beatrix_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Catharina-Amalia-_Princess_of_Orange,
+        data:Juliana_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isAncestorOf data:Beatrix_of_the_Netherlands,
+        data:Catharina-Amalia-_Princess_of_Orange,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAuntOf data:Beatrix_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:Beatrix_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands ;
+    :isSiblingOf data:Juliana_of_the_Netherlands ;
+    :isSisterOf data:Juliana_of_the_Netherlands .
+
+data:Beatrix_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Juliana_of_the_Netherlands ;
+    :hasChild data:William_Alexander_of_the_Netherlands ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Catharina-Amalia-_Princess_of_Orange,
+        data:Juliana_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands ;
+    :hasSon data:William_Alexander_of_the_Netherlands ;
+    :isAncestorOf data:Catharina-Amalia-_Princess_of_Orange,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAuntOf data:William_Alexander_of_the_Netherlands ;
+    :isBloodrelationOf data:Beatrix_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:William_Alexander_of_the_Netherlands ;
+    :isParentOf data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands .
+
+data:William_Alexander_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands ;
+    :hasBrother data:William_Alexander_of_the_Netherlands ;
+    :hasChild data:Catharina-Amalia-_Princess_of_Orange ;
+    :hasDaughter data:Catharina-Amalia-_Princess_of_Orange ;
+    :hasMother data:Beatrix_of_the_Netherlands ;
+    :hasParent data:Beatrix_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Catharina-Amalia-_Princess_of_Orange,
+        data:Juliana_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isAncestorOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isBloodrelationOf data:William_Alexander_of_the_Netherlands ;
+    :isBrotherOf data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Beatrix_of_the_Netherlands ;
+    :isFatherOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isParentOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isSiblingOf data:William_Alexander_of_the_Netherlands ;
+    :isSonOf data:Beatrix_of_the_Netherlands ;
+    :isUncleOf data:Catharina-Amalia-_Princess_of_Orange .
+
+data:Catharina-Amalia-_Princess_of_Orange a :Person,
+        :Woman ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasFather data:William_Alexander_of_the_Netherlands ;
+    :hasMother data:Queen_Máxima_of_the_Netherlands ;
+    :hasParent data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Catharina-Amalia-_Princess_of_Orange,
+        data:Juliana_of_the_Netherlands,
+        data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Catharina-Amalia-_Princess_of_Orange ;
+    :isBloodrelationOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isChildOf data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isDaughterOf data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Catharina-Amalia-_Princess_of_Orange ;
+    :isSisterOf data:Catharina-Amalia-_Princess_of_Orange .
+

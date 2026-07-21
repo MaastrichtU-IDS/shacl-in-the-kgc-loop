@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Lady_Cosima_Windsor a :Person ;
+    :hasParent data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :hasSex data:female .
+
+data:Alexander_Windsor-_Earl_of_Ulster a :Person ;
+    :hasParent data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:male .
+
+data:Birgitte-_Duchess_of_Gloucester a :Person ;
+    :hasSex data:female .
+
+data:Claire_Booth a :Person ;
+    :hasSex data:female .
+
+data:Prince_Richard-_Duke_of_Gloucester a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

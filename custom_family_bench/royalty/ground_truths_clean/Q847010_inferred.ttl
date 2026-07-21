@@ -1,0 +1,102 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Sofía_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Felipe_VI_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isAuntOf data:Felipe_VI_of_Spain ;
+    :isBloodrelationOf data:Queen_Sofía_of_Spain ;
+    :isMotherOf data:Felipe_VI_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Queen_Sofía_of_Spain .
+
+data:Infanta_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Felipe_VI_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isChildOf data:Felipe_VI_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSisterOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+
+data:Leonor-_Princess_of_Asturias a :Person,
+        :Woman ;
+    :hasAncestor data:Felipe_VI_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isChildOf data:Felipe_VI_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSisterOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+
+data:Felipe_VI_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasChild data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasDaughter data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain ;
+    :isChildOf data:Queen_Sofía_of_Spain ;
+    :isFatherOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isParentOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias ;
+    :isSiblingOf data:Felipe_VI_of_Spain ;
+    :isSonOf data:Queen_Sofía_of_Spain ;
+    :isUncleOf data:Infanta_Sofía_of_Spain,
+        data:Leonor-_Princess_of_Asturias .
+

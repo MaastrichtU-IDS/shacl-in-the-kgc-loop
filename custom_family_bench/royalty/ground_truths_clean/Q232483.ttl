@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:Prince_Michael_of_Kent a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:Prince_Paul_of_Yugoslavia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Olga_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Grand_Duchess_Elena_Vladimirovna_of_Russia,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Duchess_Marie_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Elena_Vladimirovna_of_Russia a :Person ;
+    :hasParent data:Duchess_Marie_of_Mecklenburg-Schwerin,
+        data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :hasSex data:female .
+
+data:Grand_Duke_Vladimir_Alexandrovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Nicholas_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:Prince_George-_Duke_of_Kent a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

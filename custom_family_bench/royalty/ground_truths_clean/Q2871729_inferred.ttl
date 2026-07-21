@@ -1,0 +1,265 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:female a :Female .
+
+data:Thomas_Anson-_Viscount_Anson a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Thomas_Anson-_Viscount_Anson ;
+    :hasChild data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasDaughter data:Lady_Elizabeth_Shakerley ;
+    :hasRelation data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSon data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAncestorOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Thomas_Anson-_Viscount_Anson ;
+    :isBrotherOf data:Thomas_Anson-_Viscount_Anson ;
+    :isFatherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isParentOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Thomas_Anson-_Viscount_Anson ;
+    :isUncleOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Thomas_Anson-_6th_Earl_of_Lichfield a :Man,
+        :Person ;
+    :hasAncestor data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasFather data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasParent data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBrotherOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isChildOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isSonOf data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Fenella_Hepburn-Stuart-Forbes-Trefusis a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasDaughter data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasSex data:female ;
+    :hasSister data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isAncestorOf data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAuntOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isBloodrelationOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isMotherOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isParentOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSiblingOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isSisterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis .
+
+data:John_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:John_Bowes-Lyon ;
+    :hasChild data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasDaughter data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasRelation data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasSex data:male ;
+    :isAncestorOf data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:John_Bowes-Lyon ;
+    :isBrotherOf data:John_Bowes-Lyon ;
+    :isFatherOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isParentOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSiblingOf data:John_Bowes-Lyon ;
+    :isUncleOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+
+data:Katherine_Bowes-Lyon a :Person,
+        :Woman ;
+    :hasAncestor data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasFather data:John_Bowes-Lyon ;
+    :hasMother data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isChildOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isDaughterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isSiblingOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+
+data:Lady_Elizabeth_Shakerley a :Person,
+        :Woman ;
+    :hasAncestor data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasFather data:Thomas_Anson-_Viscount_Anson ;
+    :hasMother data:Princess_Anne_of_Denmark ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Elizabeth_Shakerley ;
+    :isAuntOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isChildOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isDaughterOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isSiblingOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSisterOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Patrick_Anson-_5th_Earl_of_Lichfield a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasChild data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasFather data:Thomas_Anson-_Viscount_Anson ;
+    :hasMother data:Princess_Anne_of_Denmark ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSister data:Lady_Elizabeth_Shakerley ;
+    :hasSon data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAncestorOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBrotherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isChildOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isFatherOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isParentOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isSiblingOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSonOf data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :isUncleOf data:Thomas_Anson-_6th_Earl_of_Lichfield .
+
+data:Princess_Anne_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasChild data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasDaughter data:Lady_Elizabeth_Shakerley ;
+    :hasFather data:John_Bowes-Lyon ;
+    :hasMother data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasSex data:female ;
+    :hasSister data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasSon data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAncestorOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isChildOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isDaughterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isMotherOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isParentOf data:Lady_Elizabeth_Shakerley,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Katherine_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+

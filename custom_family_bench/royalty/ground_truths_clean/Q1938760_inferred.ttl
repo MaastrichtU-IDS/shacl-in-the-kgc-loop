@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Alexander-_Prince_of_Orange a :Man,
+        :Person ;
+    :hasAncestor data:William_III_of_the_Netherlands ;
+    :hasBrother data:Prince_Alexander-_Prince_of_Orange ;
+    :hasFather data:William_III_of_the_Netherlands ;
+    :hasParent data:William_III_of_the_Netherlands ;
+    :hasRelation data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSister data:Wilhelmina_of_the_Netherlands ;
+    :isBloodrelationOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isBrotherOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isChildOf data:William_III_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isSonOf data:William_III_of_the_Netherlands .
+
+data:Wilhelmina_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:William_III_of_the_Netherlands ;
+    :hasBrother data:Prince_Alexander-_Prince_of_Orange ;
+    :hasFather data:William_III_of_the_Netherlands ;
+    :hasParent data:William_III_of_the_Netherlands ;
+    :hasRelation data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Wilhelmina_of_the_Netherlands ;
+    :isBloodrelationOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isChildOf data:William_III_of_the_Netherlands ;
+    :isDaughterOf data:William_III_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isSisterOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands .
+
+data:William_III_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:William_III_of_the_Netherlands ;
+    :hasChild data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasDaughter data:Wilhelmina_of_the_Netherlands ;
+    :hasRelation data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Alexander-_Prince_of_Orange ;
+    :isAncestorOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isBloodrelationOf data:William_III_of_the_Netherlands ;
+    :isBrotherOf data:William_III_of_the_Netherlands ;
+    :isFatherOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isParentOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isSiblingOf data:William_III_of_the_Netherlands ;
+    :isUncleOf data:Prince_Alexander-_Prince_of_Orange,
+        data:Wilhelmina_of_the_Netherlands .
+

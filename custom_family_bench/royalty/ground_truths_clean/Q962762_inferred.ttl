@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Felipe_VI_of_Spain a :Man,
+        :Person ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain .
+
+data:Princess_Isabelle_dOrléans_1 a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Isabelle_dOrléans_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans_1 ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans_1 ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans_1 ;
+    :isSisterOf data:Princess_Isabelle_dOrléans_1 .
+
+data:Princess_María_Isabel_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Louise_of_Orléans ;
+    :hasDaughter data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Princess_Louise_of_Orléans,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_María_Isabel_of_Orléans ;
+    :isAncestorOf data:Princess_Louise_of_Orléans ;
+    :isAuntOf data:Princess_Louise_of_Orléans ;
+    :isBloodrelationOf data:Princess_María_Isabel_of_Orléans ;
+    :isMotherOf data:Princess_Louise_of_Orléans ;
+    :isParentOf data:Princess_Louise_of_Orléans ;
+    :isSiblingOf data:Princess_María_Isabel_of_Orléans ;
+    :isSisterOf data:Princess_María_Isabel_of_Orléans .
+
+data:Princess_Louise_of_Orléans a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_María_Isabel_of_Orléans ;
+    :hasMother data:Princess_María_Isabel_of_Orléans ;
+    :hasParent data:Princess_María_Isabel_of_Orléans ;
+    :hasRelation data:Princess_Louise_of_Orléans,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Louise_of_Orléans ;
+    :isBloodrelationOf data:Princess_Louise_of_Orléans ;
+    :isChildOf data:Princess_María_Isabel_of_Orléans ;
+    :isDaughterOf data:Princess_María_Isabel_of_Orléans ;
+    :isSiblingOf data:Princess_Louise_of_Orléans ;
+    :isSisterOf data:Princess_Louise_of_Orléans .
+

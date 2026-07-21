@@ -1,0 +1,133 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Irakli_Bagration_of_Mukhrani a :Man,
+        :Person ;
+    :hasBrother data:Irakli_Bagration_of_Mukhrani ;
+    :hasRelation data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Irakli_Bagration_of_Mukhrani ;
+    :isBrotherOf data:Irakli_Bagration_of_Mukhrani ;
+    :isSiblingOf data:Irakli_Bagration_of_Mukhrani .
+
+data:Prince_Ferdinand_of_Bavaria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Ferdinand_of_Bavaria ;
+    :hasChild data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasDaughter data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasRelation data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isBloodrelationOf data:Prince_Ferdinand_of_Bavaria ;
+    :isBrotherOf data:Prince_Ferdinand_of_Bavaria ;
+    :isFatherOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isParentOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isSiblingOf data:Prince_Ferdinand_of_Bavaria ;
+    :isUncleOf data:Infanta_Maria_de_las_Mercedes_of_Spain .
+
+data:Alfonso_XIII a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XII_of_Spain ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isChildOf data:Alfonso_XII_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSonOf data:Alfonso_XII_of_Spain ;
+    :isUncleOf data:Infanta_Maria_de_las_Mercedes_of_Spain .
+
+data:Alfonso_XII_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XII_of_Spain ;
+    :hasChild data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasDaughter data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Alfonso_XIII ;
+    :isAncestorOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XII_of_Spain ;
+    :isBrotherOf data:Alfonso_XII_of_Spain ;
+    :isFatherOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isParentOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSiblingOf data:Alfonso_XII_of_Spain ;
+    :isUncleOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain .
+
+data:Infanta_Maria_Teresa_Isabel_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XII_of_Spain ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasDaughter data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isAncestorOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isAuntOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isChildOf data:Alfonso_XII_of_Spain ;
+    :isDaughterOf data:Alfonso_XII_of_Spain ;
+    :isMotherOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isParentOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSisterOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain .
+
+data:Infanta_Maria_de_las_Mercedes_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XII_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasFather data:Prince_Ferdinand_of_Bavaria ;
+    :hasMother data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasParent data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isBloodrelationOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isChildOf data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :isDaughterOf data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :isSiblingOf data:Infanta_Maria_de_las_Mercedes_of_Spain ;
+    :isSisterOf data:Infanta_Maria_de_las_Mercedes_of_Spain .
+

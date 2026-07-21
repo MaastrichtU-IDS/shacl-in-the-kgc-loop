@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Katarina_of_Serbia a :Person ;
+    :hasParent data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Margarita_of_Baden ;
+    :hasSex data:female .
+
+data:Prince_Tomislav_of_Yugoslavia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:Princess_Margarita_of_Baden a :Person ;
+    :hasParent data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female .
+
+data:Princess_Theodora_of_Greece_and_Denmark_1 a :Person ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

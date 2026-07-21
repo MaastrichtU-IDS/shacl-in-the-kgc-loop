@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Lady_Mary_Leveson-Gower a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Rosie_Stancer ;
+    :hasDaughter data:Rosie_Stancer ;
+    :hasRelation data:Lady_Mary_Leveson-Gower,
+        data:Rosie_Stancer,
+        data:Sir_Samuel_Clayton ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Mary_Leveson-Gower ;
+    :isAncestorOf data:Rosie_Stancer ;
+    :isAuntOf data:Rosie_Stancer ;
+    :isBloodrelationOf data:Lady_Mary_Leveson-Gower ;
+    :isMotherOf data:Rosie_Stancer ;
+    :isParentOf data:Rosie_Stancer ;
+    :isSiblingOf data:Lady_Mary_Leveson-Gower ;
+    :isSisterOf data:Lady_Mary_Leveson-Gower .
+
+data:Sir_Samuel_Clayton a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Sir_Samuel_Clayton ;
+    :hasChild data:Rosie_Stancer ;
+    :hasDaughter data:Rosie_Stancer ;
+    :hasRelation data:Lady_Mary_Leveson-Gower,
+        data:Rosie_Stancer,
+        data:Sir_Samuel_Clayton ;
+    :hasSex data:male ;
+    :isAncestorOf data:Rosie_Stancer ;
+    :isBloodrelationOf data:Sir_Samuel_Clayton ;
+    :isBrotherOf data:Sir_Samuel_Clayton ;
+    :isFatherOf data:Rosie_Stancer ;
+    :isParentOf data:Rosie_Stancer ;
+    :isSiblingOf data:Sir_Samuel_Clayton ;
+    :isUncleOf data:Rosie_Stancer .
+
+data:Rosie_Stancer a :Person,
+        :Woman ;
+    :hasAncestor data:Lady_Mary_Leveson-Gower,
+        data:Sir_Samuel_Clayton ;
+    :hasFather data:Sir_Samuel_Clayton ;
+    :hasMother data:Lady_Mary_Leveson-Gower ;
+    :hasParent data:Lady_Mary_Leveson-Gower,
+        data:Sir_Samuel_Clayton ;
+    :hasRelation data:Lady_Mary_Leveson-Gower,
+        data:Rosie_Stancer,
+        data:Sir_Samuel_Clayton ;
+    :hasSex data:female ;
+    :hasSister data:Rosie_Stancer ;
+    :isBloodrelationOf data:Rosie_Stancer ;
+    :isChildOf data:Lady_Mary_Leveson-Gower,
+        data:Sir_Samuel_Clayton ;
+    :isDaughterOf data:Lady_Mary_Leveson-Gower,
+        data:Sir_Samuel_Clayton ;
+    :isSiblingOf data:Rosie_Stancer ;
+    :isSisterOf data:Rosie_Stancer .
+

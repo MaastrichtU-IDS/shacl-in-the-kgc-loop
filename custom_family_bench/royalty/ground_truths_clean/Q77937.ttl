@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Person ;
+    :hasSex data:female .
+
+data:Princess_Kira_of_Prussia a :Person ;
+    :hasParent data:Grand_Duchess_Kira_Kirillovna_of_Russia,
+        data:Louis_Ferdinand-_Prince_of_Prussia ;
+    :hasSex data:female .
+
+data:Grand_Duchess_Kira_Kirillovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Louis_Ferdinand-_Prince_of_Prussia a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

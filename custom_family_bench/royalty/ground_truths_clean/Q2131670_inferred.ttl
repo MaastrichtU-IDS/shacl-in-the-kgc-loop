@@ -1,0 +1,139 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederica_of_Hanover a :Person,
+        :Woman ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasFather data:Ernst_August-_Duke_of_Brunswick ;
+    :hasParent data:Ernst_August-_Duke_of_Brunswick ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isChildOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isDaughterOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Ernst_August-_Crown_Prince_of_Hanover a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasChild data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isFatherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isParentOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isUncleOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover .
+
+data:Thyra-_Crown_Princess_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSon data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isAuntOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isBloodrelationOf data:Thyra-_Crown_Princess_of_Hanover ;
+    :isMotherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isParentOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isSiblingOf data:Thyra-_Crown_Princess_of_Hanover ;
+    :isSisterOf data:Thyra-_Crown_Princess_of_Hanover .
+
+data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :hasFather data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasMother data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isChildOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isSonOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isUncleOf data:Frederica_of_Hanover .
+
+data:Ernst_August-_Duke_of_Brunswick a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :hasChild data:Frederica_of_Hanover ;
+    :hasDaughter data:Frederica_of_Hanover ;
+    :hasFather data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasMother data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Frederica_of_Hanover,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :isAncestorOf data:Frederica_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isChildOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isFatherOf data:Frederica_of_Hanover ;
+    :isParentOf data:Frederica_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Georg_Wilhelm-_Hereditary_Prince_of_Hanover ;
+    :isSonOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isUncleOf data:Frederica_of_Hanover .
+

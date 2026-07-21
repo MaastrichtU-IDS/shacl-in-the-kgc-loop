@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasChild data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasRelation data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau,
+        data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasSex data:male ;
+    :hasSon data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isAncestorOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isBloodrelationOf data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isBrotherOf data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isFatherOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isParentOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isSiblingOf data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isUncleOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau .
+
+data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau a :Man,
+        :Person ;
+    :hasAncestor data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasBrother data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasFather data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasParent data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasRelation data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau,
+        data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isBrotherOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isChildOf data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isSiblingOf data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :isSonOf data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau .
+

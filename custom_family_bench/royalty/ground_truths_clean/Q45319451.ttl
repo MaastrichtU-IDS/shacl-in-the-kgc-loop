@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Tatiana_von_Preussen a :Person ;
+    :hasParent data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia ;
+    :hasSex data:female .
+
+data:Alexandra_Blahova a :Person ;
+    :hasSex data:female .
+
+data:Prince_Andreas_of_Prussia a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

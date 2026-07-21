@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Sarah_Troughton a :Person ;
+    :hasParent data:Timothy_Colman ;
+    :hasSex data:female .
+
+data:Timothy_Colman a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Archduke_Leopold_Franz_of_Austria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Archduke_Leopold_Franz_of_Austria ;
+    :hasChild data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasRelation data:Archduke_Leopold_Franz_of_Austria,
+        data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany,
+        data:Laetitia_dArenberg ;
+    :hasSex data:male ;
+    :hasSon data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isAncestorOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isBloodrelationOf data:Archduke_Leopold_Franz_of_Austria ;
+    :isBrotherOf data:Archduke_Leopold_Franz_of_Austria ;
+    :isFatherOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isParentOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isSiblingOf data:Archduke_Leopold_Franz_of_Austria ;
+    :isUncleOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany .
+
+data:Laetitia_dArenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasRelation data:Archduke_Leopold_Franz_of_Austria,
+        data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany,
+        data:Laetitia_dArenberg ;
+    :hasSex data:female ;
+    :hasSister data:Laetitia_dArenberg ;
+    :hasSon data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isAncestorOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isAuntOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isBloodrelationOf data:Laetitia_dArenberg ;
+    :isMotherOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isParentOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isSiblingOf data:Laetitia_dArenberg ;
+    :isSisterOf data:Laetitia_dArenberg .
+
+data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany a :Man,
+        :Person ;
+    :hasAncestor data:Archduke_Leopold_Franz_of_Austria,
+        data:Laetitia_dArenberg ;
+    :hasBrother data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasFather data:Archduke_Leopold_Franz_of_Austria ;
+    :hasMother data:Laetitia_dArenberg ;
+    :hasParent data:Archduke_Leopold_Franz_of_Austria,
+        data:Laetitia_dArenberg ;
+    :hasRelation data:Archduke_Leopold_Franz_of_Austria,
+        data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany,
+        data:Laetitia_dArenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isBrotherOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isChildOf data:Archduke_Leopold_Franz_of_Austria,
+        data:Laetitia_dArenberg ;
+    :isSiblingOf data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isSonOf data:Archduke_Leopold_Franz_of_Austria,
+        data:Laetitia_dArenberg .
+

@@ -1,0 +1,44 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Lady_Louise_Mountbatten-Windsor a :Person ;
+    :hasParent data:Prince_Edward-_Duke_of_Edinburgh,
+        data:Sophie-_Duchess_of_Edinburgh ;
+    :hasSex data:female .
+
+data:Prince_Edward-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Sophie-_Duchess_of_Edinburgh a :Person ;
+    :hasSex data:female .
+
+data:Elizabeth_II a :Person ;
+    :hasParent data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

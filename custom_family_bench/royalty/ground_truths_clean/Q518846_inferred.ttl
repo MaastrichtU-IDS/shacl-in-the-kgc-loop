@@ -1,0 +1,62 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Alfonso-_Prince_of_Asturias ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII ;
+    :hasSex data:male ;
+    :hasSon data:Alfonso-_Prince_of_Asturias ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Alfonso-_Prince_of_Asturias ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Alfonso-_Prince_of_Asturias .
+
+data:Victoria_Eugenie_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alfonso-_Prince_of_Asturias ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :hasSon data:Alfonso-_Prince_of_Asturias ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias ;
+    :isAuntOf data:Alfonso-_Prince_of_Asturias ;
+    :isBloodrelationOf data:Victoria_Eugenie_of_Battenberg ;
+    :isMotherOf data:Alfonso-_Prince_of_Asturias ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias ;
+    :isSiblingOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Victoria_Eugenie_of_Battenberg .
+
+data:Alfonso-_Prince_of_Asturias a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias ;
+    :isBrotherOf data:Alfonso-_Prince_of_Asturias ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias ;
+    :isSonOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg .
+

@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Paul_Ilyinsky a :Person ;
+    :hasParent data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :hasSex data:male .
+
+data:Audrey_Emery a :Person ;
+    :hasSex data:female .
+
+data:Grand_Duke_Dmitri_Pavlovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

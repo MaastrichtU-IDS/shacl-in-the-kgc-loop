@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :hasChild data:Leo_Löwenstein ;
+    :hasRelation data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg,
+        data:Leo_Löwenstein ;
+    :hasSex data:male ;
+    :hasSon data:Leo_Löwenstein ;
+    :isAncestorOf data:Leo_Löwenstein ;
+    :isBloodrelationOf data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :isBrotherOf data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :isFatherOf data:Leo_Löwenstein ;
+    :isParentOf data:Leo_Löwenstein ;
+    :isSiblingOf data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :isUncleOf data:Leo_Löwenstein .
+
+data:Leo_Löwenstein a :Man,
+        :Person ;
+    :hasAncestor data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :hasBrother data:Leo_Löwenstein ;
+    :hasFather data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :hasParent data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :hasRelation data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg,
+        data:Leo_Löwenstein ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Leo_Löwenstein ;
+    :isBrotherOf data:Leo_Löwenstein ;
+    :isChildOf data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg ;
+    :isSiblingOf data:Leo_Löwenstein ;
+    :isSonOf data:Alois-Konstantin-_9th_Prince_of_Löwenstein-Wertheim-Rosenberg .
+

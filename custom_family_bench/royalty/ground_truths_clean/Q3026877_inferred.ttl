@@ -1,0 +1,61 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Prince_August_Wilhelm_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Prince_August_Wilhelm_of_Prussia ;
+    :hasRelation data:Prince_August_Wilhelm_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_August_Wilhelm_of_Prussia ;
+    :isBrotherOf data:Prince_August_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Prince_August_Wilhelm_of_Prussia .
+
+data:Prince_Joachim_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Prince_Joachim_of_Prussia ;
+    :hasRelation data:Prince_Joachim_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Joachim_of_Prussia ;
+    :isBrotherOf data:Prince_Joachim_of_Prussia ;
+    :isSiblingOf data:Prince_Joachim_of_Prussia .
+
+data:Prince_Sigismund_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Prince_Sigismund_of_Prussia ;
+    :hasRelation data:Prince_Sigismund_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Sigismund_of_Prussia ;
+    :isBrotherOf data:Prince_Sigismund_of_Prussia ;
+    :isSiblingOf data:Prince_Sigismund_of_Prussia .
+
+data:Prince_Sigismund_of_Prussia_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Sigismund_of_Prussia_1 ;
+    :hasRelation data:Prince_Sigismund_of_Prussia_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Sigismund_of_Prussia_1 ;
+    :isBrotherOf data:Prince_Sigismund_of_Prussia_1 ;
+    :isSiblingOf data:Prince_Sigismund_of_Prussia_1 .
+
+data:Prince_Waldemar_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Prince_Waldemar_of_Prussia ;
+    :hasRelation data:Prince_Waldemar_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Waldemar_of_Prussia ;
+    :isBrotherOf data:Prince_Waldemar_of_Prussia ;
+    :isSiblingOf data:Prince_Waldemar_of_Prussia .
+
+data:Prince_Waldemar_of_Prussia_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Waldemar_of_Prussia_1 ;
+    :hasRelation data:Prince_Waldemar_of_Prussia_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Waldemar_of_Prussia_1 ;
+    :isBrotherOf data:Prince_Waldemar_of_Prussia_1 ;
+    :isSiblingOf data:Prince_Waldemar_of_Prussia_1 .
+
+data:male a :Male .
+

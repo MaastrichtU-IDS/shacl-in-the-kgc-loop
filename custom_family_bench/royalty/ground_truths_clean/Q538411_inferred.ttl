@@ -1,0 +1,142 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Amélie_of_Orléans a :Person,
+        :Woman ;
+    :hasRelation data:Amélie_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Amélie_of_Orléans ;
+    :isBloodrelationOf data:Amélie_of_Orléans ;
+    :isSiblingOf data:Amélie_of_Orléans ;
+    :isSisterOf data:Amélie_of_Orléans .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Man,
+        :Person ;
+    :hasBrother data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasRelation data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isBrotherOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isSiblingOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo .
+
+data:Isabelle_of_Orléans-Braganza a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Henri_dOrléans_1 ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Isabelle_of_Orléans-Braganza ;
+    :hasSon data:Prince_Henri_dOrléans_1 ;
+    :isAncestorOf data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isAuntOf data:Prince_Henri_dOrléans_1 ;
+    :isBloodrelationOf data:Isabelle_of_Orléans-Braganza ;
+    :isMotherOf data:Prince_Henri_dOrléans_1 ;
+    :isParentOf data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Isabelle_of_Orléans-Braganza ;
+    :isSisterOf data:Isabelle_of_Orléans-Braganza .
+
+data:Princess_Isabelle_dOrléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Henri_dOrléans ;
+    :hasRelation data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Isabelle_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :hasSon data:Prince_Henri_dOrléans ;
+    :isAncestorOf data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isAuntOf data:Prince_Henri_dOrléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isMotherOf data:Prince_Henri_dOrléans ;
+    :isParentOf data:Prince_Henri_dOrléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person,
+        :Woman ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Isabelle_dOrléans ;
+    :hasFather data:Prince_Henri_dOrléans_1 ;
+    :hasParent data:Prince_Henri_dOrléans_1 ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Isabelle_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isChildOf data:Prince_Henri_dOrléans_1 ;
+    :isDaughterOf data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSisterOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+
+data:Prince_Henri_dOrléans a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Isabelle_dOrléans ;
+    :hasBrother data:Prince_Henri_dOrléans ;
+    :hasChild data:Prince_Henri_dOrléans_1 ;
+    :hasMother data:Princess_Isabelle_dOrléans ;
+    :hasParent data:Princess_Isabelle_dOrléans ;
+    :hasRelation data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Isabelle_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Henri_dOrléans_1 ;
+    :isAncestorOf data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Prince_Henri_dOrléans ;
+    :isBrotherOf data:Prince_Henri_dOrléans ;
+    :isChildOf data:Princess_Isabelle_dOrléans ;
+    :isFatherOf data:Prince_Henri_dOrléans_1 ;
+    :isParentOf data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Prince_Henri_dOrléans ;
+    :isSonOf data:Princess_Isabelle_dOrléans ;
+    :isUncleOf data:Prince_Henri_dOrléans_1 .
+
+data:Prince_Henri_dOrléans_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans,
+        data:Princess_Isabelle_dOrléans ;
+    :hasBrother data:Prince_Henri_dOrléans_1 ;
+    :hasChild data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasDaughter data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasFather data:Prince_Henri_dOrléans ;
+    :hasMother data:Isabelle_of_Orléans-Braganza ;
+    :hasParent data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Isabelle_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Prince_Henri_dOrléans_1 ;
+    :isBrotherOf data:Prince_Henri_dOrléans_1 ;
+    :isChildOf data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans ;
+    :isFatherOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isParentOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSiblingOf data:Prince_Henri_dOrléans_1 ;
+    :isSonOf data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans ;
+    :isUncleOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+

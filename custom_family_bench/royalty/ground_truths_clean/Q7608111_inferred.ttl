@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Armin-_Prince_of_Lippe a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Armin-_Prince_of_Lippe ;
+    :hasChild data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :hasRelation data:Armin-_Prince_of_Lippe,
+        data:Stephan-_Hereditary_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasSex data:male ;
+    :hasSon data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isAncestorOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isBloodrelationOf data:Armin-_Prince_of_Lippe ;
+    :isBrotherOf data:Armin-_Prince_of_Lippe ;
+    :isFatherOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isParentOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isSiblingOf data:Armin-_Prince_of_Lippe ;
+    :isUncleOf data:Stephan-_Hereditary_Prince_of_Lippe .
+
+data:Traute_Becker a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :hasRelation data:Armin-_Prince_of_Lippe,
+        data:Stephan-_Hereditary_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasSex data:female ;
+    :hasSister data:Traute_Becker ;
+    :hasSon data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isAncestorOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isAuntOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isBloodrelationOf data:Traute_Becker ;
+    :isMotherOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isParentOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isSiblingOf data:Traute_Becker ;
+    :isSisterOf data:Traute_Becker .
+
+data:Stephan-_Hereditary_Prince_of_Lippe a :Man,
+        :Person ;
+    :hasAncestor data:Armin-_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasBrother data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :hasFather data:Armin-_Prince_of_Lippe ;
+    :hasMother data:Traute_Becker ;
+    :hasParent data:Armin-_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasRelation data:Armin-_Prince_of_Lippe,
+        data:Stephan-_Hereditary_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isBrotherOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isChildOf data:Armin-_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :isSiblingOf data:Stephan-_Hereditary_Prince_of_Lippe ;
+    :isSonOf data:Armin-_Prince_of_Lippe,
+        data:Traute_Becker .
+

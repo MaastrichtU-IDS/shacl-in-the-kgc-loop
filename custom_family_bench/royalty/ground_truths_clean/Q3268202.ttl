@@ -1,0 +1,47 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Amanda_Ellingworth a :Person ;
+    :hasSex data:female .
+
+data:India_Hicks a :Person ;
+    :hasParent data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasSex data:female .
+
+data:Louise_Mountbatten a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg,
+        data:Princess_Victoria_of_Hesse_and_by_Rhine ;
+    :hasSex data:female .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg,
+        data:Princess_Victoria_of_Hesse_and_by_Rhine ;
+    :hasSex data:female .
+
+data:David_Nightingale_Hicks a :Person ;
+    :hasSex data:male .
+
+data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma a :Person ;
+    :hasSex data:female .
+
+data:Lady_Pamela_Hicks a :Person ;
+    :hasParent data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg,
+        data:Princess_Victoria_of_Hesse_and_by_Rhine ;
+    :hasSex data:male .
+
+data:Prince_Louis_of_Battenberg a :Person ;
+    :hasSex data:male .
+
+data:Princess_Victoria_of_Hesse_and_by_Rhine a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

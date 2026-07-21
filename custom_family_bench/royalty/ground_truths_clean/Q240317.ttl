@@ -1,0 +1,72 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Anne-_Princess_Royal a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:female .
+
+data:Charles_III a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:male .
+
+data:Louise_Mountbatten a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:Prince_Christopher_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Prince_Edward-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Prince_George_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Princess_Margarita_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:Princess_Sophie_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:Prince_Andrew_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Prince_Louis_of_Battenberg a :Person ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

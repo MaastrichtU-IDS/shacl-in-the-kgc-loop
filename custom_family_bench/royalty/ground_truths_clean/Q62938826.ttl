@@ -1,0 +1,30 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Archie_of_Sussex a :Person ;
+    :hasParent data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :hasSex data:male .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Elizabeth_II a :Person ;
+    :hasSex data:female .
+
+data:Meghan-_Duchess_of_Sussex a :Person ;
+    :hasSex data:female .
+
+data:Prince_Harry-_Duke_of_Sussex a :Person ;
+    :hasParent data:Charles_III ;
+    :hasSex data:male .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

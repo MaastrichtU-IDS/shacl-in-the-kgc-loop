@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Henrik-_Prince_Consort_of_Denmark a :Man,
+        :Person ;
+    :hasBrother data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasRelation data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isBrotherOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isSiblingOf data:Henrik-_Prince_Consort_of_Denmark .
+
+data:Margrethe_II_of_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Margrethe_II_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Margrethe_II_of_Denmark ;
+    :isBloodrelationOf data:Margrethe_II_of_Denmark ;
+    :isSiblingOf data:Margrethe_II_of_Denmark ;
+    :isSisterOf data:Margrethe_II_of_Denmark .
+
+data:Princess_Marie_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Countess_Athena_of_Monpezat ;
+    :hasDaughter data:Countess_Athena_of_Monpezat ;
+    :hasRelation data:Countess_Athena_of_Monpezat,
+        data:Princess_Marie_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Denmark ;
+    :isAncestorOf data:Countess_Athena_of_Monpezat ;
+    :isAuntOf data:Countess_Athena_of_Monpezat ;
+    :isBloodrelationOf data:Princess_Marie_of_Denmark ;
+    :isMotherOf data:Countess_Athena_of_Monpezat ;
+    :isParentOf data:Countess_Athena_of_Monpezat ;
+    :isSiblingOf data:Princess_Marie_of_Denmark ;
+    :isSisterOf data:Princess_Marie_of_Denmark .
+
+data:Countess_Athena_of_Monpezat a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Marie_of_Denmark ;
+    :hasMother data:Princess_Marie_of_Denmark ;
+    :hasParent data:Princess_Marie_of_Denmark ;
+    :hasRelation data:Countess_Athena_of_Monpezat,
+        data:Princess_Marie_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Athena_of_Monpezat ;
+    :isBloodrelationOf data:Countess_Athena_of_Monpezat ;
+    :isChildOf data:Princess_Marie_of_Denmark ;
+    :isDaughterOf data:Princess_Marie_of_Denmark ;
+    :isSiblingOf data:Countess_Athena_of_Monpezat ;
+    :isSisterOf data:Countess_Athena_of_Monpezat .
+

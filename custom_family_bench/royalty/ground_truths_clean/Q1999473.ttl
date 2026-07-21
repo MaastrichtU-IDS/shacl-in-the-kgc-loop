@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven a :Person ;
+    :hasParent data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:male .
+
+data:Pieter_van_Vollenhoven a :Person ;
+    :hasSex data:male .
+
+data:Princess_Margriet_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,43 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Amanda_Ellingworth a :Person ;
+    :hasParent data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Lady_Pamela_Hicks a :Person ;
+    :hasParent data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Louise_Mountbatten a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:John_Knatchbull-_7th_Baron_Brabourne a :Person ;
+    :hasSex data:male .
+
+data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma a :Person ;
+    :hasParent data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma a :Person ;
+    :hasSex data:female .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:male .
+
+data:Prince_Louis_of_Battenberg a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

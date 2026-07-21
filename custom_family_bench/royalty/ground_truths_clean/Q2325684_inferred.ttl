@@ -1,0 +1,133 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Maria_Luisa-_9th_Princess_of_Koháry a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isBloodrelationOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isSiblingOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isSisterOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry .
+
+data:Karl-_6th_Prince_of_Leiningen a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Karl-_6th_Prince_of_Leiningen ;
+    :hasChild data:Prince_Karl_of_Leiningen ;
+    :hasRelation data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Karl_of_Leiningen ;
+    :isAncestorOf data:Prince_Karl_of_Leiningen ;
+    :isBloodrelationOf data:Karl-_6th_Prince_of_Leiningen ;
+    :isBrotherOf data:Karl-_6th_Prince_of_Leiningen ;
+    :isFatherOf data:Prince_Karl_of_Leiningen ;
+    :isParentOf data:Prince_Karl_of_Leiningen ;
+    :isSiblingOf data:Karl-_6th_Prince_of_Leiningen ;
+    :isUncleOf data:Prince_Karl_of_Leiningen .
+
+data:Grand_Duke_Kirill_Vladimirovich_of_Russia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Grand_Duke_Kirill_Vladimirovich_of_Russia ;
+    :hasChild data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasDaughter data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasRelation data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:male ;
+    :isAncestorOf data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Prince_Karl_of_Leiningen ;
+    :isBloodrelationOf data:Grand_Duke_Kirill_Vladimirovich_of_Russia ;
+    :isBrotherOf data:Grand_Duke_Kirill_Vladimirovich_of_Russia ;
+    :isFatherOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isParentOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isSiblingOf data:Grand_Duke_Kirill_Vladimirovich_of_Russia ;
+    :isUncleOf data:Grand_Duchess_Maria_Kirillovna_of_Russia .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasDaughter data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasRelation data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isAncestorOf data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Prince_Karl_of_Leiningen ;
+    :isAuntOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isBloodrelationOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isMotherOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isParentOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isSiblingOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isSisterOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha .
+
+data:Prince_Karl_of_Leiningen a :Man,
+        :Person ;
+    :hasAncestor data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasBrother data:Prince_Karl_of_Leiningen ;
+    :hasFather data:Karl-_6th_Prince_of_Leiningen ;
+    :hasMother data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasParent data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen ;
+    :hasRelation data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Karl_of_Leiningen ;
+    :isBrotherOf data:Prince_Karl_of_Leiningen ;
+    :isChildOf data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen ;
+    :isSiblingOf data:Prince_Karl_of_Leiningen ;
+    :isSonOf data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen .
+
+data:Grand_Duchess_Maria_Kirillovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasChild data:Prince_Karl_of_Leiningen ;
+    :hasFather data:Grand_Duke_Kirill_Vladimirovich_of_Russia ;
+    :hasMother data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasParent data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasRelation data:Grand_Duchess_Maria_Kirillovna_of_Russia,
+        data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Karl-_6th_Prince_of_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasSon data:Prince_Karl_of_Leiningen ;
+    :isAncestorOf data:Prince_Karl_of_Leiningen ;
+    :isAuntOf data:Prince_Karl_of_Leiningen ;
+    :isBloodrelationOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isChildOf data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isDaughterOf data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isMotherOf data:Prince_Karl_of_Leiningen ;
+    :isParentOf data:Prince_Karl_of_Leiningen ;
+    :isSiblingOf data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Maria_Kirillovna_of_Russia .
+

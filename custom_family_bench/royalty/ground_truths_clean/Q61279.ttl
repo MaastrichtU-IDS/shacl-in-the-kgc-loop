@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Leopold_IV-_Prince_of_Lippe a :Person ;
+    :hasParent data:Karoline_of_Wartensleben ;
+    :hasSex data:male .
+
+data:Karoline_of_Wartensleben a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

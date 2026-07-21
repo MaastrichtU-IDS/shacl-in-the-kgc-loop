@@ -1,0 +1,46 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Angus_Ogilvy a :Person ;
+    :hasSex data:male .
+
+data:Edward_VIII a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:George_VI a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent,
+        data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Alexandra-_Lady_Ogilvy a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent,
+        data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Grand_Duchess_Elena_Vladimirovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Nicholas_of_Greece_and_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Prince_George-_Duke_of_Kent a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Grand_Duchess_Elena_Vladimirovna_of_Russia,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

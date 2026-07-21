@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Eitel_Friedrich_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Karl_Franz_of_Prussia a :Person ;
+    :hasParent data:Prince_Joachim_of_Prussia,
+        data:Princess_Marie_Auguste_of_Anhalt ;
+    :hasSex data:male .
+
+data:Prince_Joachim_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Princess_Marie_Auguste_of_Anhalt a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:Wilhelm_II a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

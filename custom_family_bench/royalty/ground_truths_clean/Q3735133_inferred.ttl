@@ -1,0 +1,82 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_V a :Man,
+        :Person ;
+    :hasBrother data:George_V ;
+    :hasRelation data:George_V ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_V ;
+    :isBrotherOf data:George_V ;
+    :isSiblingOf data:George_V .
+
+data:Sophie_Winkleman a :Person,
+        :Woman ;
+    :hasRelation data:Sophie_Winkleman ;
+    :hasSex data:female ;
+    :hasSister data:Sophie_Winkleman ;
+    :isBloodrelationOf data:Sophie_Winkleman ;
+    :isSiblingOf data:Sophie_Winkleman ;
+    :isSisterOf data:Sophie_Winkleman .
+
+data:Marie_Christine-_Princess_Michael_of_Kent a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lord_Frederick_Windsor ;
+    :hasRelation data:Lord_Frederick_Windsor,
+        data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasSex data:female ;
+    :hasSister data:Marie_Christine-_Princess_Michael_of_Kent ;
+    :hasSon data:Lord_Frederick_Windsor ;
+    :isAncestorOf data:Lord_Frederick_Windsor ;
+    :isAuntOf data:Lord_Frederick_Windsor ;
+    :isBloodrelationOf data:Marie_Christine-_Princess_Michael_of_Kent ;
+    :isMotherOf data:Lord_Frederick_Windsor ;
+    :isParentOf data:Lord_Frederick_Windsor ;
+    :isSiblingOf data:Marie_Christine-_Princess_Michael_of_Kent ;
+    :isSisterOf data:Marie_Christine-_Princess_Michael_of_Kent .
+
+data:Prince_Michael_of_Kent a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Michael_of_Kent ;
+    :hasChild data:Lord_Frederick_Windsor ;
+    :hasRelation data:Lord_Frederick_Windsor,
+        data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasSex data:male ;
+    :hasSon data:Lord_Frederick_Windsor ;
+    :isAncestorOf data:Lord_Frederick_Windsor ;
+    :isBloodrelationOf data:Prince_Michael_of_Kent ;
+    :isBrotherOf data:Prince_Michael_of_Kent ;
+    :isFatherOf data:Lord_Frederick_Windsor ;
+    :isParentOf data:Lord_Frederick_Windsor ;
+    :isSiblingOf data:Prince_Michael_of_Kent ;
+    :isUncleOf data:Lord_Frederick_Windsor .
+
+data:Lord_Frederick_Windsor a :Man,
+        :Person ;
+    :hasAncestor data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasBrother data:Lord_Frederick_Windsor ;
+    :hasFather data:Prince_Michael_of_Kent ;
+    :hasMother data:Marie_Christine-_Princess_Michael_of_Kent ;
+    :hasParent data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasRelation data:Lord_Frederick_Windsor,
+        data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Lord_Frederick_Windsor ;
+    :isBrotherOf data:Lord_Frederick_Windsor ;
+    :isChildOf data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent ;
+    :isSiblingOf data:Lord_Frederick_Windsor ;
+    :isSonOf data:Marie_Christine-_Princess_Michael_of_Kent,
+        data:Prince_Michael_of_Kent .
+

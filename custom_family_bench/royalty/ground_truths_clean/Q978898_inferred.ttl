@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Christine_of_Ligne a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :hasRelation data:Pedro_Luiz_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Christine_of_Ligne ;
+    :hasSon data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isAncestorOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isAuntOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isBloodrelationOf data:Princess_Christine_of_Ligne ;
+    :isMotherOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isParentOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isSiblingOf data:Princess_Christine_of_Ligne ;
+    :isSisterOf data:Princess_Christine_of_Ligne .
+
+data:Pedro_Luiz_de_Orleans_e_Bragança a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Christine_of_Ligne ;
+    :hasBrother data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :hasMother data:Princess_Christine_of_Ligne ;
+    :hasParent data:Princess_Christine_of_Ligne ;
+    :hasRelation data:Pedro_Luiz_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isBrotherOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isChildOf data:Princess_Christine_of_Ligne ;
+    :isSiblingOf data:Pedro_Luiz_de_Orleans_e_Bragança ;
+    :isSonOf data:Princess_Christine_of_Ligne .
+

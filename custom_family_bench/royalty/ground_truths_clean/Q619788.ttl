@@ -1,0 +1,24 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:David_Lascelles-_8th_Earl_of_Harewood a :Person ;
+    :hasParent data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasSex data:male .
+
+data:Gerald_David_Lascelles a :Person ;
+    :hasSex data:male .
+
+data:Margaret_Messenger a :Person ;
+    :hasSex data:female .
+
+data:George_Lascelles-_7th_Earl_of_Harewood a :Person ;
+    :hasSex data:male .
+
+data:Marion_Stein a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

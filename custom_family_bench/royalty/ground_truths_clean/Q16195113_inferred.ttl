@@ -1,0 +1,178 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Allegra_Hicks a :Person,
+        :Woman ;
+    :hasRelation data:Allegra_Hicks ;
+    :hasSex data:female ;
+    :hasSister data:Allegra_Hicks ;
+    :isBloodrelationOf data:Allegra_Hicks ;
+    :isSiblingOf data:Allegra_Hicks ;
+    :isSisterOf data:Allegra_Hicks .
+
+data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Pamela_Hicks ;
+    :hasDaughter data:Lady_Pamela_Hicks ;
+    :hasRelation data:Ashley_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasSex data:female ;
+    :hasSister data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isAncestorOf data:Ashley_Hicks,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isAuntOf data:Lady_Pamela_Hicks ;
+    :isBloodrelationOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isMotherOf data:Lady_Pamela_Hicks ;
+    :isParentOf data:Lady_Pamela_Hicks ;
+    :isSiblingOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isSisterOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Lady_Pamela_Hicks ;
+    :hasDaughter data:Lady_Pamela_Hicks ;
+    :hasRelation data:Ashley_Hicks,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :isAncestorOf data:Ashley_Hicks,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isBloodrelationOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isFatherOf data:Lady_Pamela_Hicks ;
+    :isParentOf data:Lady_Pamela_Hicks ;
+    :isSiblingOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isUncleOf data:Lady_Pamela_Hicks .
+
+data:David_Nightingale_Hicks a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:David_Nightingale_Hicks ;
+    :hasChild data:Ashley_Hicks,
+        data:India_Hicks ;
+    :hasDaughter data:India_Hicks ;
+    :hasRelation data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:India_Hicks ;
+    :hasSex data:male ;
+    :hasSon data:Ashley_Hicks ;
+    :isAncestorOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isBloodrelationOf data:David_Nightingale_Hicks ;
+    :isBrotherOf data:David_Nightingale_Hicks ;
+    :isFatherOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isParentOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isSiblingOf data:David_Nightingale_Hicks ;
+    :isUncleOf data:Ashley_Hicks,
+        data:India_Hicks .
+
+data:Ashley_Hicks a :Man,
+        :Person ;
+    :hasAncestor data:David_Nightingale_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasBrother data:Ashley_Hicks ;
+    :hasFather data:David_Nightingale_Hicks ;
+    :hasMother data:Lady_Pamela_Hicks ;
+    :hasParent data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasRelation data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSister data:India_Hicks ;
+    :isBloodrelationOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isBrotherOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isChildOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isSiblingOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isSonOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks .
+
+data:India_Hicks a :Person,
+        :Woman ;
+    :hasAncestor data:David_Nightingale_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasBrother data:Ashley_Hicks ;
+    :hasFather data:David_Nightingale_Hicks ;
+    :hasMother data:Lady_Pamela_Hicks ;
+    :hasParent data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasRelation data:Ashley_Hicks,
+        data:David_Nightingale_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:India_Hicks ;
+    :isBloodrelationOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isChildOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isDaughterOf data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :isSiblingOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isSisterOf data:Ashley_Hicks,
+        data:India_Hicks .
+
+data:Lady_Pamela_Hicks a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Ashley_Hicks,
+        data:India_Hicks ;
+    :hasDaughter data:India_Hicks ;
+    :hasFather data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasMother data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :hasParent data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasRelation data:Ashley_Hicks,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:India_Hicks,
+        data:Lady_Pamela_Hicks,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Pamela_Hicks ;
+    :hasSon data:Ashley_Hicks ;
+    :isAncestorOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isAuntOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isBloodrelationOf data:Lady_Pamela_Hicks ;
+    :isChildOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isDaughterOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isMotherOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isParentOf data:Ashley_Hicks,
+        data:India_Hicks ;
+    :isSiblingOf data:Lady_Pamela_Hicks ;
+    :isSisterOf data:Lady_Pamela_Hicks .
+

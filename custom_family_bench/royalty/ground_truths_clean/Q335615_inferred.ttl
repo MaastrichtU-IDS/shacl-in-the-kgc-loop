@@ -1,0 +1,80 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Isobel_Weatherall a :Person,
+        :Woman ;
+    :hasRelation data:Isobel_Weatherall ;
+    :hasSex data:female ;
+    :hasSister data:Isobel_Weatherall ;
+    :isBloodrelationOf data:Isobel_Weatherall ;
+    :isSiblingOf data:Isobel_Weatherall ;
+    :isSisterOf data:Isobel_Weatherall .
+
+data:Mary_McCorquodale a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Mary_McCorquodale,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:female ;
+    :hasSister data:Mary_McCorquodale ;
+    :hasSon data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAncestorOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAuntOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBloodrelationOf data:Mary_McCorquodale ;
+    :isMotherOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isParentOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Mary_McCorquodale ;
+    :isSisterOf data:Mary_McCorquodale .
+
+data:Michael_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_Bowes-Lyon ;
+    :hasChild data:Albemarle_Bowes-Lyon ;
+    :hasRelation data:Albemarle_Bowes-Lyon,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :hasSon data:Albemarle_Bowes-Lyon ;
+    :isAncestorOf data:Albemarle_Bowes-Lyon ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon ;
+    :isBrotherOf data:Michael_Bowes-Lyon ;
+    :isFatherOf data:Albemarle_Bowes-Lyon ;
+    :isParentOf data:Albemarle_Bowes-Lyon ;
+    :isSiblingOf data:Michael_Bowes-Lyon ;
+    :isUncleOf data:Albemarle_Bowes-Lyon .
+
+data:Albemarle_Bowes-Lyon a :Man,
+        :Person ;
+    :hasAncestor data:Michael_Bowes-Lyon ;
+    :hasBrother data:Albemarle_Bowes-Lyon ;
+    :hasFather data:Michael_Bowes-Lyon ;
+    :hasParent data:Michael_Bowes-Lyon ;
+    :hasRelation data:Albemarle_Bowes-Lyon,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Albemarle_Bowes-Lyon ;
+    :isBrotherOf data:Albemarle_Bowes-Lyon ;
+    :isChildOf data:Michael_Bowes-Lyon ;
+    :isSiblingOf data:Albemarle_Bowes-Lyon ;
+    :isSonOf data:Michael_Bowes-Lyon .
+
+data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne a :Man,
+        :Person ;
+    :hasAncestor data:Mary_McCorquodale ;
+    :hasBrother data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasMother data:Mary_McCorquodale ;
+    :hasParent data:Mary_McCorquodale ;
+    :hasRelation data:Mary_McCorquodale,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBrotherOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isChildOf data:Mary_McCorquodale ;
+    :isSiblingOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSonOf data:Mary_McCorquodale .
+

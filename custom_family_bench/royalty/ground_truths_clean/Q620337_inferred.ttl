@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Béatrice_of_the_Two_Sicilies a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Jean-Christophe-_Prince_Napoléon ;
+    :hasRelation data:Jean-Christophe-_Prince_Napoléon,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasSon data:Jean-Christophe-_Prince_Napoléon ;
+    :isAncestorOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isAuntOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isBloodrelationOf data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isMotherOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isParentOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isSiblingOf data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isSisterOf data:Princess_Béatrice_of_the_Two_Sicilies .
+
+data:Jean-Christophe-_Prince_Napoléon a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasBrother data:Jean-Christophe-_Prince_Napoléon ;
+    :hasMother data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasParent data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasRelation data:Jean-Christophe-_Prince_Napoléon,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isBrotherOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isChildOf data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isSiblingOf data:Jean-Christophe-_Prince_Napoléon ;
+    :isSonOf data:Princess_Béatrice_of_the_Two_Sicilies .
+

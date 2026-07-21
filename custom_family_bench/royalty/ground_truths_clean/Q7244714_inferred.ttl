@@ -1,0 +1,124 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Camilla-_Duchess_of_Castro a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasDaughter data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro,
+        data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Camilla-_Duchess_of_Castro ;
+    :isAncestorOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isAuntOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isBloodrelationOf data:Princess_Camilla-_Duchess_of_Castro ;
+    :isMotherOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isParentOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isSiblingOf data:Princess_Camilla-_Duchess_of_Castro ;
+    :isSisterOf data:Princess_Camilla-_Duchess_of_Castro .
+
+data:Princess_Béatrice_of_the_Two_Sicilies a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasBrother data:Prince_Carlo-_Duke_of_Castro ;
+    :hasFather data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasParent data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isAuntOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isBloodrelationOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isChildOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isDaughterOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isSiblingOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isSisterOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies .
+
+data:Prince_Ferdinando-_Duke_of_Castro a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasChild data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasDaughter data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies,
+        data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Carlo-_Duke_of_Castro ;
+    :isAncestorOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies,
+        data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isBloodrelationOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isBrotherOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isFatherOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isParentOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isSiblingOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isUncleOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies .
+
+data:Princess_Maria_Carolina-_Duchess_of_Calabria a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro ;
+    :hasFather data:Prince_Carlo-_Duke_of_Castro ;
+    :hasMother data:Princess_Camilla-_Duchess_of_Castro ;
+    :hasParent data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro,
+        data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isBloodrelationOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isChildOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro ;
+    :isDaughterOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro ;
+    :isSiblingOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isSisterOf data:Princess_Maria_Carolina-_Duchess_of_Calabria .
+
+data:Prince_Carlo-_Duke_of_Castro a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasBrother data:Prince_Carlo-_Duke_of_Castro ;
+    :hasChild data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasDaughter data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasFather data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasParent data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies,
+        data:Princess_Camilla-_Duchess_of_Castro,
+        data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isAncestorOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isBloodrelationOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isBrotherOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isChildOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isFatherOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isParentOf data:Princess_Maria_Carolina-_Duchess_of_Calabria ;
+    :isSiblingOf data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :isSonOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isUncleOf data:Princess_Maria_Carolina-_Duchess_of_Calabria .
+

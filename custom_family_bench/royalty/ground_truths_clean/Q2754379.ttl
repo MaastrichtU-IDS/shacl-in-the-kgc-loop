@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 a :Person ;
+    :hasParent data:Princess_Marie_of_Windisch-Graetz ;
+    :hasSex data:male .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:Princess_Marie_of_Windisch-Graetz a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

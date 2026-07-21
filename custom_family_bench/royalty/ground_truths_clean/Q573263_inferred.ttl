@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederik_IX_of_Denmark a :Man,
+        :Person ;
+    :hasBrother data:Frederik_IX_of_Denmark ;
+    :hasRelation data:Frederik_IX_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederik_IX_of_Denmark ;
+    :isBrotherOf data:Frederik_IX_of_Denmark ;
+    :isSiblingOf data:Frederik_IX_of_Denmark .
+
+data:Princess_Caroline-Mathilde_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Count_Christian_of_Rosenborg ;
+    :hasRelation data:Count_Christian_of_Rosenborg,
+        data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasSon data:Count_Christian_of_Rosenborg ;
+    :isAncestorOf data:Count_Christian_of_Rosenborg ;
+    :isAuntOf data:Count_Christian_of_Rosenborg ;
+    :isBloodrelationOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isMotherOf data:Count_Christian_of_Rosenborg ;
+    :isParentOf data:Count_Christian_of_Rosenborg ;
+    :isSiblingOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isSisterOf data:Princess_Caroline-Mathilde_of_Denmark .
+
+data:Count_Christian_of_Rosenborg a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasBrother data:Count_Christian_of_Rosenborg ;
+    :hasMother data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasParent data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasRelation data:Count_Christian_of_Rosenborg,
+        data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Count_Christian_of_Rosenborg ;
+    :isBrotherOf data:Count_Christian_of_Rosenborg ;
+    :isChildOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isSiblingOf data:Count_Christian_of_Rosenborg ;
+    :isSonOf data:Princess_Caroline-Mathilde_of_Denmark .
+

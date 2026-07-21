@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Karoline_of_Wartensleben a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Leopold_IV-_Prince_of_Lippe ;
+    :hasRelation data:Karoline_of_Wartensleben,
+        data:Leopold_IV-_Prince_of_Lippe ;
+    :hasSex data:female ;
+    :hasSister data:Karoline_of_Wartensleben ;
+    :hasSon data:Leopold_IV-_Prince_of_Lippe ;
+    :isAncestorOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isAuntOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isBloodrelationOf data:Karoline_of_Wartensleben ;
+    :isMotherOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isParentOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isSiblingOf data:Karoline_of_Wartensleben ;
+    :isSisterOf data:Karoline_of_Wartensleben .
+
+data:Leopold_IV-_Prince_of_Lippe a :Man,
+        :Person ;
+    :hasAncestor data:Karoline_of_Wartensleben ;
+    :hasBrother data:Leopold_IV-_Prince_of_Lippe ;
+    :hasMother data:Karoline_of_Wartensleben ;
+    :hasParent data:Karoline_of_Wartensleben ;
+    :hasRelation data:Karoline_of_Wartensleben,
+        data:Leopold_IV-_Prince_of_Lippe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isBrotherOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isChildOf data:Karoline_of_Wartensleben ;
+    :isSiblingOf data:Leopold_IV-_Prince_of_Lippe ;
+    :isSonOf data:Karoline_of_Wartensleben .
+

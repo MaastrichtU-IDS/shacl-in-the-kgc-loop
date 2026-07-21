@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Alfonso_XIII a :Person ;
+    :hasSex data:male .
+
+data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

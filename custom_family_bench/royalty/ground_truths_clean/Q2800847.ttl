@@ -1,0 +1,46 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_August_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Sigismund_of_Prussia_1 a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:Princess_Feodora_of_Saxe-Meiningen_1 a :Person ;
+    :hasParent data:Princess_Charlotte_of_Prussia ;
+    :hasSex data:female .
+
+data:Princess_Katherine_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Sophia_of_Prussia ;
+    :hasSex data:female .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Princess_Viktoria_Luise_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:female .
+
+data:Princess_Charlotte_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Sophia_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Wilhelm_II a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

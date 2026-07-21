@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Adam_Karol_Czartoryski a :Person ;
+    :hasParent data:Augustyn_Józef_Czartoryski,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male .
+
+data:Augustyn_Józef_Czartoryski a :Person ;
+    :hasSex data:male .
+
+data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

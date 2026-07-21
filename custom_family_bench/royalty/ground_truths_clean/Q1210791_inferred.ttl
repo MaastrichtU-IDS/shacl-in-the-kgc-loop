@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Marie_Alix-_Duchess_of_Schleswig-Holstein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasRelation data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein,
+        data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasSex data:female ;
+    :hasSister data:Marie_Alix-_Duchess_of_Schleswig-Holstein ;
+    :hasSon data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isAncestorOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isAuntOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isBloodrelationOf data:Marie_Alix-_Duchess_of_Schleswig-Holstein ;
+    :isMotherOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isParentOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isSiblingOf data:Marie_Alix-_Duchess_of_Schleswig-Holstein ;
+    :isSisterOf data:Marie_Alix-_Duchess_of_Schleswig-Holstein .
+
+data:Peter-_Duke_of_Schleswig-Holstein a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Peter-_Duke_of_Schleswig-Holstein ;
+    :hasChild data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasRelation data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein,
+        data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isAncestorOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isBloodrelationOf data:Peter-_Duke_of_Schleswig-Holstein ;
+    :isBrotherOf data:Peter-_Duke_of_Schleswig-Holstein ;
+    :isFatherOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isParentOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isSiblingOf data:Peter-_Duke_of_Schleswig-Holstein ;
+    :isUncleOf data:Prince_Christoph_of_Schleswig-Holstein .
+
+data:Prince_Christoph_of_Schleswig-Holstein a :Man,
+        :Person ;
+    :hasAncestor data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein ;
+    :hasBrother data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasFather data:Peter-_Duke_of_Schleswig-Holstein ;
+    :hasMother data:Marie_Alix-_Duchess_of_Schleswig-Holstein ;
+    :hasParent data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein ;
+    :hasRelation data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein,
+        data:Prince_Christoph_of_Schleswig-Holstein ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isBrotherOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isChildOf data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein ;
+    :isSiblingOf data:Prince_Christoph_of_Schleswig-Holstein ;
+    :isSonOf data:Marie_Alix-_Duchess_of_Schleswig-Holstein,
+        data:Peter-_Duke_of_Schleswig-Holstein .
+

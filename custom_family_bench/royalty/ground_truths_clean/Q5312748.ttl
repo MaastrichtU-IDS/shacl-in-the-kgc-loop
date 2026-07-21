@@ -1,0 +1,13 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Christian_Duke__of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

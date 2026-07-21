@@ -1,0 +1,222 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:George_II_of_Greece a :Man,
+        :Person ;
+    :hasBrother data:George_II_of_Greece ;
+    :hasRelation data:George_II_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_II_of_Greece ;
+    :isBrotherOf data:George_II_of_Greece ;
+    :isSiblingOf data:George_II_of_Greece .
+
+data:Princess_Irene-_Duchess_of_Aosta a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Princess_Irene-_Duchess_of_Aosta ;
+    :isSiblingOf data:Princess_Irene-_Duchess_of_Aosta ;
+    :isSisterOf data:Princess_Irene-_Duchess_of_Aosta .
+
+data:Princess_Katherine_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Katherine_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Katherine_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Katherine_of_Greece_and_Denmark .
+
+data:female a :Female .
+
+data:Pavlos-_Crown_Prince_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasBrother data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isBrotherOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isSonOf data:Constantine_II_of_Greece .
+
+data:Frederica_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isMotherOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Paul_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasChild data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Paul_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Paul_of_Greece ;
+    :isBrotherOf data:Paul_of_Greece ;
+    :isFatherOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Paul_of_Greece ;
+    :isUncleOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain .
+
+data:Princess_Irene_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isDaughterOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain .
+
+data:Queen_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isDaughterOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Pavlos-_Crown_Prince_of_Greece ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Paul_of_Greece,
+        data:Pavlos-_Crown_Prince_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :hasSon data:Pavlos-_Crown_Prince_of_Greece ;
+    :isAncestorOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isBloodrelationOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isBrotherOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isFatherOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isParentOf data:Pavlos-_Crown_Prince_of_Greece ;
+    :isSiblingOf data:Constantine_II_of_Greece,
+        data:Princess_Irene_of_Greece_and_Denmark,
+        data:Queen_Sofía_of_Spain ;
+    :isSonOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isUncleOf data:Pavlos-_Crown_Prince_of_Greece .
+

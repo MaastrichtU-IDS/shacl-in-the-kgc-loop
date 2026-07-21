@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Fergus_Bowes-Lyon a :Man,
+        :Person ;
+    :hasBrother data:Fergus_Bowes-Lyon ;
+    :hasRelation data:Fergus_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Fergus_Bowes-Lyon ;
+    :isBrotherOf data:Fergus_Bowes-Lyon ;
+    :isSiblingOf data:Fergus_Bowes-Lyon .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Dorothy_Osborne a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Timothy_Bowes-Lyon ;
+    :hasRelation data:Dorothy_Osborne,
+        data:Timothy_Bowes-Lyon ;
+    :hasSex data:female ;
+    :hasSister data:Dorothy_Osborne ;
+    :hasSon data:Timothy_Bowes-Lyon ;
+    :isAncestorOf data:Timothy_Bowes-Lyon ;
+    :isAuntOf data:Timothy_Bowes-Lyon ;
+    :isBloodrelationOf data:Dorothy_Osborne ;
+    :isMotherOf data:Timothy_Bowes-Lyon ;
+    :isParentOf data:Timothy_Bowes-Lyon ;
+    :isSiblingOf data:Dorothy_Osborne ;
+    :isSisterOf data:Dorothy_Osborne .
+
+data:Timothy_Bowes-Lyon a :Man,
+        :Person ;
+    :hasAncestor data:Dorothy_Osborne ;
+    :hasBrother data:Timothy_Bowes-Lyon ;
+    :hasMother data:Dorothy_Osborne ;
+    :hasParent data:Dorothy_Osborne ;
+    :hasRelation data:Dorothy_Osborne,
+        data:Timothy_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Timothy_Bowes-Lyon ;
+    :isBrotherOf data:Timothy_Bowes-Lyon ;
+    :isChildOf data:Dorothy_Osborne ;
+    :isSiblingOf data:Timothy_Bowes-Lyon ;
+    :isSonOf data:Dorothy_Osborne .
+

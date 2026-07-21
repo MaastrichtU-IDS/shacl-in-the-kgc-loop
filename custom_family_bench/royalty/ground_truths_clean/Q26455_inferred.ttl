@@ -1,0 +1,96 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Elena_Sanz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Fernand_Sanz ;
+    :hasRelation data:Alfonso_XIII,
+        data:Elena_Sanz,
+        data:Fernand_Sanz ;
+    :hasSex data:female ;
+    :hasSister data:Elena_Sanz ;
+    :hasSon data:Fernand_Sanz ;
+    :isAncestorOf data:Fernand_Sanz ;
+    :isAuntOf data:Fernand_Sanz ;
+    :isBloodrelationOf data:Elena_Sanz ;
+    :isMotherOf data:Fernand_Sanz ;
+    :isParentOf data:Fernand_Sanz ;
+    :isSiblingOf data:Elena_Sanz ;
+    :isSisterOf data:Elena_Sanz .
+
+data:Alfonso_XII_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XII_of_Spain ;
+    :hasChild data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Fernand_Sanz ;
+    :hasSex data:male ;
+    :hasSon data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isAncestorOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isBloodrelationOf data:Alfonso_XII_of_Spain ;
+    :isBrotherOf data:Alfonso_XII_of_Spain ;
+    :isFatherOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isParentOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isSiblingOf data:Alfonso_XII_of_Spain ;
+    :isUncleOf data:Alfonso_XIII,
+        data:Fernand_Sanz .
+
+data:Alfonso_XIII a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XII_of_Spain ;
+    :hasBrother data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz,
+        data:Fernand_Sanz ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isChildOf data:Alfonso_XII_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isSonOf data:Alfonso_XII_of_Spain .
+
+data:Fernand_Sanz a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz ;
+    :hasBrother data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasMother data:Elena_Sanz ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz ;
+    :hasRelation data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz,
+        data:Fernand_Sanz ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isChildOf data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Fernand_Sanz ;
+    :isSonOf data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz .
+

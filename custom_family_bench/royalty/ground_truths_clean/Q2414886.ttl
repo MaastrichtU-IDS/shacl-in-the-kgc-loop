@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Lady_Margarita_Armstrong-Jones a :Person ;
+    :hasParent data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon,
+        data:Serena_Armstrong-Jones-_Countess_of_Snowdon ;
+    :hasSex data:female .
+
+data:Lady_Sarah_Chatto a :Person ;
+    :hasParent data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasSex data:female .
+
+data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon a :Person ;
+    :hasParent data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon,
+        data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasSex data:male .
+
+data:George_VI a :Person ;
+    :hasSex data:male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Serena_Armstrong-Jones-_Countess_of_Snowdon a :Person ;
+    :hasSex data:female .
+
+data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon a :Person ;
+    :hasSex data:male .
+
+data:Princess_Margaret-_Countess_of_Snowdon a :Person ;
+    :hasParent data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

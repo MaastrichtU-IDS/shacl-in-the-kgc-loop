@@ -1,0 +1,107 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Mary_Elphinstone-_Lady_Elphinstone a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :hasRelation data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes,
+        data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:female ;
+    :hasSister data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :hasSon data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isAncestorOf data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isAuntOf data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isBloodrelationOf data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :isMotherOf data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isParentOf data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isSiblingOf data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :isSisterOf data:Mary_Elphinstone-_Lady_Elphinstone .
+
+data:Margaret_Rhodes a :Person,
+        :Woman ;
+    :hasAncestor data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasBrother data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :hasFather data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasParent data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasRelation data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes,
+        data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:female ;
+    :hasSister data:Margaret_Rhodes ;
+    :isBloodrelationOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isChildOf data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isDaughterOf data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isSiblingOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isSisterOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes .
+
+data:Sidney_Elphinstone-_16th_Lord_Elphinstone a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasChild data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :hasDaughter data:Margaret_Rhodes ;
+    :hasRelation data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes,
+        data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:male ;
+    :hasSon data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :isAncestorOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isBloodrelationOf data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isBrotherOf data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isFatherOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isParentOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isSiblingOf data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isUncleOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes .
+
+data:John_Elphinstone-_17th_Lord_Elphinstone a :Man,
+        :Person ;
+    :hasAncestor data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasBrother data:John_Elphinstone-_17th_Lord_Elphinstone ;
+    :hasFather data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasMother data:Mary_Elphinstone-_Lady_Elphinstone ;
+    :hasParent data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasRelation data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes,
+        data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:male ;
+    :hasSister data:Margaret_Rhodes ;
+    :isBloodrelationOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isBrotherOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isChildOf data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :isSiblingOf data:John_Elphinstone-_17th_Lord_Elphinstone,
+        data:Margaret_Rhodes ;
+    :isSonOf data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone .
+

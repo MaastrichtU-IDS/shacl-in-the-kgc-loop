@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Friedrich_Wilhelm_of_Lippe a :Person ;
+    :hasParent data:Prince_Ernst_August_of_Lippe ;
+    :hasSex data:male .
+
+data:Duchess_Marie_of_Mecklenburg-Strelitz a :Person ;
+    :hasSex data:female .
+
+data:Prince_Ernst_August_of_Lippe a :Person ;
+    :hasParent data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

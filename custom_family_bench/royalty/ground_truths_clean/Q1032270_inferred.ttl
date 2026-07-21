@@ -1,0 +1,136 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Georg_von_Habsburg a :Man,
+        :Person ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasBrother data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isBrotherOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isSonOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria .
+
+data:Archduchess_Eleonore_of_Austria a :Person,
+        :Woman ;
+    :hasAncestor data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasBrother data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :hasFather data:Karl_von_Habsburg ;
+    :hasParent data:Karl_von_Habsburg ;
+    :hasRelation data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria,
+        data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Eleonore_of_Austria ;
+    :isBloodrelationOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isChildOf data:Karl_von_Habsburg ;
+    :isDaughterOf data:Karl_von_Habsburg ;
+    :isSiblingOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isSisterOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria .
+
+data:Archduke_Ferdinand_Zvonimir_of_Austria a :Man,
+        :Person ;
+    :hasAncestor data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasBrother data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :hasFather data:Karl_von_Habsburg ;
+    :hasParent data:Karl_von_Habsburg ;
+    :hasRelation data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria,
+        data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :hasSister data:Archduchess_Eleonore_of_Austria ;
+    :isBloodrelationOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isBrotherOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isChildOf data:Karl_von_Habsburg ;
+    :isSiblingOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isSonOf data:Karl_von_Habsburg .
+
+data:Otto_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasChild data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :hasRelation data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria,
+        data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :hasSon data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isAncestorOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria,
+        data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isParentOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isSiblingOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg .
+
+data:Karl_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasBrother data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :hasChild data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :hasDaughter data:Archduchess_Eleonore_of_Austria ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria,
+        data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :hasSon data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isAncestorOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isBloodrelationOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isBrotherOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isParentOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria ;
+    :isSiblingOf data:Georg_von_Habsburg,
+        data:Karl_von_Habsburg ;
+    :isSonOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Archduchess_Eleonore_of_Austria,
+        data:Archduke_Ferdinand_Zvonimir_of_Austria .
+

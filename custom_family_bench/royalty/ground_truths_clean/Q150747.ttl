@@ -1,0 +1,32 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasParent data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Prince_Bernhard_of_Lippe-Biesterfeld a :Person ;
+    :hasSex data:male .
+
+data:Sophie_of_Württemberg a :Person ;
+    :hasSex data:female .
+
+data:Duke_Henry_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:male .
+
+data:Emma_of_Waldeck_and_Pyrmont a :Person ;
+    :hasSex data:female .
+
+data:Wilhelmina_of_the_Netherlands a :Person ;
+    :hasParent data:Emma_of_Waldeck_and_Pyrmont,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:William_III_of_the_Netherlands a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

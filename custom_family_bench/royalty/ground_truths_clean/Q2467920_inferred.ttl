@@ -1,0 +1,103 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alexander_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alexander_of_Greece ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexander_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece ;
+    :isFatherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexander_of_Greece ;
+    :isUncleOf data:Alexandra_of_Yugoslavia .
+
+data:Alexandra_of_Yugoslavia a :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_of_Greece ;
+    :hasFather data:Alexander_of_Greece ;
+    :hasParent data:Alexander_of_Greece ;
+    :hasRelation data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexandra_of_Yugoslavia ;
+    :isChildOf data:Alexander_of_Greece ;
+    :isDaughterOf data:Alexander_of_Greece ;
+    :isSiblingOf data:Alexandra_of_Yugoslavia ;
+    :isSisterOf data:Alexandra_of_Yugoslavia .
+
+data:Prince_Alexander_of_Serbia_1 a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :hasMother data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasParent data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasRelation data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isBrotherOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isChildOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSiblingOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isSonOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Prince_Peter_of_Serbia a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :hasMother data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasParent data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasRelation data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isBrotherOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isChildOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSiblingOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isSonOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Princess_Maria_da_Glória-_Duchess_of_Segorbe a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :hasRelation data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSon data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isAncestorOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isAuntOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isBloodrelationOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isMotherOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isParentOf data:Prince_Alexander_of_Serbia_1,
+        data:Prince_Peter_of_Serbia ;
+    :isSiblingOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSisterOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+

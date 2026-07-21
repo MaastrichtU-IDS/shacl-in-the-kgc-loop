@@ -1,0 +1,161 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Meghan-_Duchess_of_Sussex a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Archie_of_Sussex ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:female ;
+    :hasSister data:Meghan-_Duchess_of_Sussex ;
+    :hasSon data:Prince_Archie_of_Sussex ;
+    :isAncestorOf data:Prince_Archie_of_Sussex ;
+    :isAuntOf data:Prince_Archie_of_Sussex ;
+    :isBloodrelationOf data:Meghan-_Duchess_of_Sussex ;
+    :isMotherOf data:Prince_Archie_of_Sussex ;
+    :isParentOf data:Prince_Archie_of_Sussex ;
+    :isSiblingOf data:Meghan-_Duchess_of_Sussex ;
+    :isSisterOf data:Meghan-_Duchess_of_Sussex .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Charles_III ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :hasSon data:Charles_III ;
+    :isAncestorOf data:Charles_III,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isAuntOf data:Charles_III ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Charles_III ;
+    :isParentOf data:Charles_III ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasChild data:Charles_III ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male ;
+    :hasSon data:Charles_III ;
+    :isAncestorOf data:Charles_III,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isBloodrelationOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBrotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Charles_III ;
+    :isParentOf data:Charles_III ;
+    :isSiblingOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Charles_III .
+
+data:Prince_Harry-_Duke_of_Sussex a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Prince_Harry-_Duke_of_Sussex ;
+    :hasChild data:Prince_Archie_of_Sussex ;
+    :hasFather data:Charles_III ;
+    :hasParent data:Charles_III ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Archie_of_Sussex ;
+    :isAncestorOf data:Prince_Archie_of_Sussex ;
+    :isBloodrelationOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isBrotherOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isChildOf data:Charles_III ;
+    :isFatherOf data:Prince_Archie_of_Sussex ;
+    :isParentOf data:Prince_Archie_of_Sussex ;
+    :isSiblingOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isSonOf data:Charles_III ;
+    :isUncleOf data:Prince_Archie_of_Sussex .
+
+data:Prince_Archie_of_Sussex a :Man,
+        :Person ;
+    :hasAncestor data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Prince_Archie_of_Sussex ;
+    :hasFather data:Prince_Harry-_Duke_of_Sussex ;
+    :hasMother data:Meghan-_Duchess_of_Sussex ;
+    :hasParent data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Archie_of_Sussex ;
+    :isBrotherOf data:Prince_Archie_of_Sussex ;
+    :isChildOf data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isSiblingOf data:Prince_Archie_of_Sussex ;
+    :isSonOf data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex .
+
+data:Charles_III a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Charles_III ;
+    :hasChild data:Prince_Harry-_Duke_of_Sussex ;
+    :hasFather data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Harry-_Duke_of_Sussex ;
+    :isAncestorOf data:Prince_Archie_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isBloodrelationOf data:Charles_III ;
+    :isBrotherOf data:Charles_III ;
+    :isChildOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isParentOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isSiblingOf data:Charles_III ;
+    :isSonOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Prince_Harry-_Duke_of_Sussex .
+

@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Aimone-_6th_Duke_of_Aosta a :Man,
+        :Person ;
+    :hasBrother data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Aimone-_6th_Duke_of_Aosta .
+
+data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta a :Man,
+        :Person ;
+    :hasBrother data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasRelation data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta .
+
+data:Prince_Jean_dOrléans_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Jean_dOrléans_1 ;
+    :hasRelation data:Prince_Jean_dOrléans_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Jean_dOrléans_1 ;
+    :isBrotherOf data:Prince_Jean_dOrléans_1 ;
+    :isSiblingOf data:Prince_Jean_dOrléans_1 .
+

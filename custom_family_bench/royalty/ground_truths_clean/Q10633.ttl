@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:David_Armstrong-Jones-_2nd_Earl_of_Snowdon a :Person ;
+    :hasSex data:male .
+
+data:Katherine_Bowes-Lyon a :Person ;
+    :hasSex data:female .
+
+data:Prince_Edward-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:Prince_Harry-_Duke_of_Sussex a :Person ;
+    :hasParent data:Charles_III ;
+    :hasSex data:male .
+
+data:William-_Prince_of_Wales a :Person ;
+    :hasParent data:Charles_III ;
+    :hasSex data:male .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:George_VI a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:Elizabeth_II a :Person ;
+    :hasParent data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

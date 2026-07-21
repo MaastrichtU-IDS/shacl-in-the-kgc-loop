@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Waldemar_of_Prussia_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Waldemar_of_Prussia_1 ;
+    :hasRelation data:Prince_Waldemar_of_Prussia_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Waldemar_of_Prussia_1 ;
+    :isBrotherOf data:Prince_Waldemar_of_Prussia_1 ;
+    :isSiblingOf data:Prince_Waldemar_of_Prussia_1 .
+
+data:Prince_Henry_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Henry_of_Prussia ;
+    :hasChild data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :hasRelation data:Prince_Henry_of_Prussia,
+        data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isAncestorOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isBloodrelationOf data:Prince_Henry_of_Prussia ;
+    :isBrotherOf data:Prince_Henry_of_Prussia ;
+    :isFatherOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isParentOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isSiblingOf data:Prince_Henry_of_Prussia ;
+    :isUncleOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia .
+
+data:Princess_Irene_of_Hesse_and_by_Rhine a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :hasRelation data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasSon data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isAncestorOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isAuntOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isBloodrelationOf data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :isMotherOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isParentOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isSiblingOf data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :isSisterOf data:Princess_Irene_of_Hesse_and_by_Rhine .
+
+data:Prince_Henry_of_Prussia_1 a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasBrother data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :hasFather data:Prince_Henry_of_Prussia ;
+    :hasMother data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasParent data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasRelation data:Prince_Henry_of_Prussia,
+        data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isBrotherOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isChildOf data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :isSiblingOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isSonOf data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine .
+
+data:Prince_Waldemar_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasBrother data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :hasFather data:Prince_Henry_of_Prussia ;
+    :hasMother data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasParent data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasRelation data:Prince_Henry_of_Prussia,
+        data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isBrotherOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isChildOf data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :isSiblingOf data:Prince_Henry_of_Prussia_1,
+        data:Prince_Waldemar_of_Prussia ;
+    :isSonOf data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine .
+

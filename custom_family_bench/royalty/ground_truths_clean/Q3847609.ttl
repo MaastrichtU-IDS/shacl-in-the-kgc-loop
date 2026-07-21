@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso_XIII a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasSex data:male .
+
+data:Infanta_Maria_de_las_Mercedes_of_Spain a :Person ;
+    :hasParent data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Prince_Ferdinand_of_Bavaria ;
+    :hasSex data:female .
+
+data:Irakli_Bagration_of_Mukhrani a :Person ;
+    :hasSex data:male .
+
+data:Infanta_Maria_Teresa_Isabel_of_Spain a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasSex data:female .
+
+data:Prince_Ferdinand_of_Bavaria a :Person ;
+    :hasSex data:male .
+
+data:Alfonso_XII_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

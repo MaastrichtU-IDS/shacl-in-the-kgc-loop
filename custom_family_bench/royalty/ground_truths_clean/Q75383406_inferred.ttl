@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Charles_Wellesley-_9th_Duke_of_Wellington a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :hasChild data:Lady_Mary_Wellesley ;
+    :hasDaughter data:Lady_Mary_Wellesley ;
+    :hasRelation data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Lady_Mary_Wellesley,
+        data:Princess_Antonia_of_Prussia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Lady_Mary_Wellesley ;
+    :isBloodrelationOf data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :isBrotherOf data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :isFatherOf data:Lady_Mary_Wellesley ;
+    :isParentOf data:Lady_Mary_Wellesley ;
+    :isSiblingOf data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :isUncleOf data:Lady_Mary_Wellesley .
+
+data:Princess_Antonia_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Mary_Wellesley ;
+    :hasDaughter data:Lady_Mary_Wellesley ;
+    :hasRelation data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Lady_Mary_Wellesley,
+        data:Princess_Antonia_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Antonia_of_Prussia ;
+    :isAncestorOf data:Lady_Mary_Wellesley ;
+    :isAuntOf data:Lady_Mary_Wellesley ;
+    :isBloodrelationOf data:Princess_Antonia_of_Prussia ;
+    :isMotherOf data:Lady_Mary_Wellesley ;
+    :isParentOf data:Lady_Mary_Wellesley ;
+    :isSiblingOf data:Princess_Antonia_of_Prussia ;
+    :isSisterOf data:Princess_Antonia_of_Prussia .
+
+data:Lady_Mary_Wellesley a :Person,
+        :Woman ;
+    :hasAncestor data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :hasFather data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :hasMother data:Princess_Antonia_of_Prussia ;
+    :hasParent data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :hasRelation data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Lady_Mary_Wellesley,
+        data:Princess_Antonia_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Mary_Wellesley ;
+    :isBloodrelationOf data:Lady_Mary_Wellesley ;
+    :isChildOf data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :isDaughterOf data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :isSiblingOf data:Lady_Mary_Wellesley ;
+    :isSisterOf data:Lady_Mary_Wellesley .
+

@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Edward_VIII a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Gerald_David_Lascelles a :Person ;
+    :hasParent data:Henry_Lascelles-_6th_Earl_of_Harewood,
+        data:Mary-_Princess_Royal_and_Countess_of_Harewood ;
+    :hasSex data:male .
+
+data:Henry_Lascelles-_6th_Earl_of_Harewood a :Person ;
+    :hasSex data:male .
+
+data:Mary-_Princess_Royal_and_Countess_of_Harewood a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

@@ -1,0 +1,107 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_Lascelles-_7th_Earl_of_Harewood a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :hasChild data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :hasRelation data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :hasSex data:male ;
+    :hasSon data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isAncestorOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isBloodrelationOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isBrotherOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isFatherOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isParentOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isSiblingOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isUncleOf data:James_Lascelles,
+        data:Jeremy_Lascelles .
+
+data:Marion_Stein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :hasRelation data:James_Lascelles,
+        data:Jeremy_Lascelles,
+        data:Marion_Stein ;
+    :hasSex data:female ;
+    :hasSister data:Marion_Stein ;
+    :hasSon data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isAncestorOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isAuntOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isBloodrelationOf data:Marion_Stein ;
+    :isMotherOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isParentOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isSiblingOf data:Marion_Stein ;
+    :isSisterOf data:Marion_Stein .
+
+data:James_Lascelles a :Man,
+        :Person ;
+    :hasAncestor data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasBrother data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :hasFather data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :hasMother data:Marion_Stein ;
+    :hasParent data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasRelation data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:James_Lascelles,
+        data:Jeremy_Lascelles,
+        data:Marion_Stein ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isBrotherOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isChildOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :isSiblingOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isSonOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein .
+
+data:Jeremy_Lascelles a :Man,
+        :Person ;
+    :hasAncestor data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasBrother data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :hasFather data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :hasMother data:Marion_Stein ;
+    :hasParent data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasRelation data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:James_Lascelles,
+        data:Jeremy_Lascelles,
+        data:Marion_Stein ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isBrotherOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isChildOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :isSiblingOf data:James_Lascelles,
+        data:Jeremy_Lascelles ;
+    :isSonOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein .
+

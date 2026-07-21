@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Olga_Constantinovna_of_Russia a :Person,
+        :Woman ;
+    :hasRelation data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Princess_Maria_Pia_of_Savoy a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Pia_of_Savoy ;
+    :isBloodrelationOf data:Princess_Maria_Pia_of_Savoy ;
+    :isSiblingOf data:Princess_Maria_Pia_of_Savoy ;
+    :isSisterOf data:Princess_Maria_Pia_of_Savoy .
+
+data:Princess_Olga_of_Greece_and_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Alexander_of_Serbia ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasSon data:Prince_Alexander_of_Serbia ;
+    :isAncestorOf data:Prince_Alexander_of_Serbia ;
+    :isAuntOf data:Prince_Alexander_of_Serbia ;
+    :isBloodrelationOf data:Princess_Olga_of_Greece_and_Denmark ;
+    :isMotherOf data:Prince_Alexander_of_Serbia ;
+    :isParentOf data:Prince_Alexander_of_Serbia ;
+    :isSiblingOf data:Princess_Olga_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Olga_of_Greece_and_Denmark .
+
+data:Prince_Alexander_of_Serbia a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasBrother data:Prince_Alexander_of_Serbia ;
+    :hasMother data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasParent data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasRelation data:Prince_Alexander_of_Serbia,
+        data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Alexander_of_Serbia ;
+    :isBrotherOf data:Prince_Alexander_of_Serbia ;
+    :isChildOf data:Princess_Olga_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Alexander_of_Serbia ;
+    :isSonOf data:Princess_Olga_of_Greece_and_Denmark .
+

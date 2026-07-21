@@ -1,0 +1,147 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Wilhelm_II a :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasRelation data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isSiblingOf data:Wilhelm_II .
+
+data:male a :Male .
+
+data:Ernst_August-_Duke_of_Brunswick a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick ;
+    :hasChild data:Ernst_August-_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Prince_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isFatherOf data:Ernst_August-_Prince_of_Hanover ;
+    :isParentOf data:Ernst_August-_Prince_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isUncleOf data:Ernst_August-_Prince_of_Hanover .
+
+data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasRelation data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasSon data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isAuntOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isBloodrelationOf data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :isMotherOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isParentOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isSiblingOf data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :isSisterOf data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg .
+
+data:Ernst_August-_Prince_of_Hanover a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover ;
+    :hasChild data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasFather data:Ernst_August-_Duke_of_Brunswick ;
+    :hasParent data:Ernst_August-_Duke_of_Brunswick ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover ;
+    :isChildOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isFatherOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isParentOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover ;
+    :isSonOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isUncleOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover .
+
+data:Ernst_August-_Prince_of_Hanover_1 a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover ;
+    :hasMother data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasParent data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isChildOf data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isSonOf data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg .
+
+data:Prince_Ludwig_Rudolph_of_Hanover a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover ;
+    :hasMother data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasParent data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isChildOf data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Ludwig_Rudolph_of_Hanover ;
+    :isSonOf data:Ernst_August-_Prince_of_Hanover,
+        data:Princess_Ortrud_of_Schleswig-Holstein-Sonderburg-Glücksburg .
+

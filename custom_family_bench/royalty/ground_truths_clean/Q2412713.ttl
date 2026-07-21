@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Infanta_María_Cristina_of_Spain a :Person ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female .
+
+data:Alfonso_XIII a :Person ;
+    :hasSex data:male .
+
+data:Victoria_Eugenie_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

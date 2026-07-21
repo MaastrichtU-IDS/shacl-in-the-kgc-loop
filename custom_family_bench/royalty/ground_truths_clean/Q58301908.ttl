@@ -1,0 +1,20 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven a :Person ;
+    :hasSex data:male .
+
+data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven a :Person ;
+    :hasSex data:female .
+
+data:Tatiana_Mountbatten a :Person ;
+    :hasParent data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :hasSex data:female .
+
+data:George_Mountbatten-_4th_Marquess_of_Milford_Haven a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

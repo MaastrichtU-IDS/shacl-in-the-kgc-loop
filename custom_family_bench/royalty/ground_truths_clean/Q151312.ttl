@@ -1,0 +1,50 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Count_Christian_of_Rosenborg a :Person ;
+    :hasSex data:male .
+
+data:Frederick_Francis_IV a :Person ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:male .
+
+data:Frederik_X_of_Denmark a :Person ;
+    :hasParent data:Margrethe_II_of_Denmark ;
+    :hasSex data:male .
+
+data:Alexandrine_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:female .
+
+data:Christian_X_of_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:Frederik_IX_of_Denmark a :Person ;
+    :hasParent data:Alexandrine_of_Mecklenburg-Schwerin,
+        data:Christian_X_of_Denmark ;
+    :hasSex data:male .
+
+data:Ingrid_of_Sweden a :Person ;
+    :hasSex data:female .
+
+data:Margrethe_II_of_Denmark a :Person ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasSex data:female .
+
+data:Frederick_Francis_III a :Person ;
+    :hasParent data:Frederick_Francis_II ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

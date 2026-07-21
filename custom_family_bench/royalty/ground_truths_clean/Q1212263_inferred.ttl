@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Michael_I_of_Romania a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_I_of_Romania ;
+    :hasChild data:Princess_Maria_of_Romania ;
+    :hasDaughter data:Princess_Maria_of_Romania ;
+    :hasRelation data:Michael_I_of_Romania,
+        data:Princess_Maria_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Maria_of_Romania ;
+    :isBloodrelationOf data:Michael_I_of_Romania ;
+    :isBrotherOf data:Michael_I_of_Romania ;
+    :isFatherOf data:Princess_Maria_of_Romania ;
+    :isParentOf data:Princess_Maria_of_Romania ;
+    :isSiblingOf data:Michael_I_of_Romania ;
+    :isUncleOf data:Princess_Maria_of_Romania .
+
+data:Queen_Anne_of_Romania a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Maria_of_Romania ;
+    :hasDaughter data:Princess_Maria_of_Romania ;
+    :hasRelation data:Michael_I_of_Romania,
+        data:Princess_Maria_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Anne_of_Romania ;
+    :isAncestorOf data:Princess_Maria_of_Romania ;
+    :isAuntOf data:Princess_Maria_of_Romania ;
+    :isBloodrelationOf data:Queen_Anne_of_Romania ;
+    :isMotherOf data:Princess_Maria_of_Romania ;
+    :isParentOf data:Princess_Maria_of_Romania ;
+    :isSiblingOf data:Queen_Anne_of_Romania ;
+    :isSisterOf data:Queen_Anne_of_Romania .
+
+data:Princess_Maria_of_Romania a :Person,
+        :Woman ;
+    :hasAncestor data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Michael_I_of_Romania,
+        data:Princess_Maria_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_of_Romania ;
+    :isBloodrelationOf data:Princess_Maria_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isSiblingOf data:Princess_Maria_of_Romania ;
+    :isSisterOf data:Princess_Maria_of_Romania .
+

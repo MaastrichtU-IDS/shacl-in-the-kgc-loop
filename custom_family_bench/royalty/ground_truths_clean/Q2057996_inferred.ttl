@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Robert-_Archduke_of_Austria-Este a :Man,
+        :Person ;
+    :hasBrother data:Robert-_Archduke_of_Austria-Este ;
+    :hasRelation data:Robert-_Archduke_of_Austria-Este ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Robert-_Archduke_of_Austria-Este ;
+    :isBrotherOf data:Robert-_Archduke_of_Austria-Este ;
+    :isSiblingOf data:Robert-_Archduke_of_Austria-Este .
+
+data:Princess_Astrid-_Archduchess_of_Austria-Este a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Luisa_Maria_of_Belgium ;
+    :hasDaughter data:Princess_Luisa_Maria_of_Belgium ;
+    :hasRelation data:Princess_Astrid-_Archduchess_of_Austria-Este,
+        data:Princess_Luisa_Maria_of_Belgium ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isAncestorOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isAuntOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isBloodrelationOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isMotherOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isParentOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isSiblingOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSisterOf data:Princess_Astrid-_Archduchess_of_Austria-Este .
+
+data:Princess_Luisa_Maria_of_Belgium a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasMother data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasParent data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasRelation data:Princess_Astrid-_Archduchess_of_Austria-Este,
+        data:Princess_Luisa_Maria_of_Belgium ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Luisa_Maria_of_Belgium ;
+    :isBloodrelationOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isChildOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isDaughterOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSiblingOf data:Princess_Luisa_Maria_of_Belgium ;
+    :isSisterOf data:Princess_Luisa_Maria_of_Belgium .
+

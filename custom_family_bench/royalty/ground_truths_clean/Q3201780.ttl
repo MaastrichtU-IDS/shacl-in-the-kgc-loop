@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duke_Friedrich_August_of_Oldenburg a :Person ;
+    :hasParent data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male .
+
+data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:female .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:Nikolaus-_Hereditary_Grand_Duke_of_Oldenburg a :Person ;
+    :hasParent data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin,
+        data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasSex data:male .
+
+data:Princess_Helene_of_Waldeck_and_Pyrmont a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

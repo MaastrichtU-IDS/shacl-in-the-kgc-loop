@@ -1,0 +1,335 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Fenella_Hepburn-Stuart-Forbes-Trefusis a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasDaughter data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasRelation data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isAncestorOf data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isAuntOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isBloodrelationOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isMotherOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isParentOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSiblingOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :isSisterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis .
+
+data:Lady_Elizabeth_Shakerley a :Person,
+        :Woman ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasMother data:Princess_Anne_of_Denmark ;
+    :hasParent data:Princess_Anne_of_Denmark ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Lady_Elizabeth_Shakerley ;
+    :isChildOf data:Princess_Anne_of_Denmark ;
+    :isDaughterOf data:Princess_Anne_of_Denmark ;
+    :isSiblingOf data:Lady_Elizabeth_Shakerley ;
+    :isSisterOf data:Lady_Elizabeth_Shakerley .
+
+data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasDaughter data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :hasSon data:John_Bowes-Lyon ;
+    :isAncestorOf data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isAuntOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :isMotherOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isParentOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :isSisterOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne .
+
+data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasChild data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasDaughter data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:male ;
+    :hasSon data:John_Bowes-Lyon ;
+    :isAncestorOf data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBrotherOf data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isFatherOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isParentOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isUncleOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasBrother data:John_Bowes-Lyon ;
+    :hasFather data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasMother data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :hasParent data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isAuntOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isBloodrelationOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isChildOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isDaughterOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Katherine_Bowes-Lyon a :Person,
+        :Woman ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasFather data:John_Bowes-Lyon ;
+    :hasMother data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isChildOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isDaughterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isSiblingOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+
+data:Nerissa_Bowes-Lyon a :Person,
+        :Woman ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasFather data:John_Bowes-Lyon ;
+    :hasMother data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isChildOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isDaughterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isSiblingOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+
+data:Princess_Anne_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasChild data:Lady_Elizabeth_Shakerley ;
+    :hasDaughter data:Lady_Elizabeth_Shakerley ;
+    :hasFather data:John_Bowes-Lyon ;
+    :hasMother data:Fenella_Hepburn-Stuart-Forbes-Trefusis ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isAncestorOf data:Lady_Elizabeth_Shakerley ;
+    :isAuntOf data:Lady_Elizabeth_Shakerley ;
+    :isBloodrelationOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isChildOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isDaughterOf data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :isMotherOf data:Lady_Elizabeth_Shakerley ;
+    :isParentOf data:Lady_Elizabeth_Shakerley ;
+    :isSiblingOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSisterOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+
+data:John_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasBrother data:John_Bowes-Lyon ;
+    :hasChild data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasDaughter data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :hasFather data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasMother data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :hasParent data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne,
+        data:John_Bowes-Lyon,
+        data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:male ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isAncestorOf data:Katherine_Bowes-Lyon,
+        data:Lady_Elizabeth_Shakerley,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isBloodrelationOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBrotherOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isChildOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isFatherOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isParentOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark ;
+    :isSiblingOf data:John_Bowes-Lyon,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSonOf data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :isUncleOf data:Katherine_Bowes-Lyon,
+        data:Nerissa_Bowes-Lyon,
+        data:Princess_Anne_of_Denmark .
+

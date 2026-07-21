@@ -1,0 +1,66 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasRelation data:Carlos_Morales_y_de_Grecia,
+        data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isAncestorOf data:Carlos_Morales_y_de_Grecia,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isFatherOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isUncleOf data:Princess_Alexia_of_Greece_and_Denmark .
+
+data:Carlos_Morales_y_de_Grecia a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasBrother data:Carlos_Morales_y_de_Grecia ;
+    :hasMother data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasParent data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasRelation data:Carlos_Morales_y_de_Grecia,
+        data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Carlos_Morales_y_de_Grecia ;
+    :isBrotherOf data:Carlos_Morales_y_de_Grecia ;
+    :isChildOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Carlos_Morales_y_de_Grecia ;
+    :isSonOf data:Princess_Alexia_of_Greece_and_Denmark .
+
+data:Princess_Alexia_of_Greece_and_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece ;
+    :hasChild data:Carlos_Morales_y_de_Grecia ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Carlos_Morales_y_de_Grecia,
+        data:Constantine_II_of_Greece,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSon data:Carlos_Morales_y_de_Grecia ;
+    :isAncestorOf data:Carlos_Morales_y_de_Grecia ;
+    :isAuntOf data:Carlos_Morales_y_de_Grecia ;
+    :isBloodrelationOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isMotherOf data:Carlos_Morales_y_de_Grecia ;
+    :isParentOf data:Carlos_Morales_y_de_Grecia ;
+    :isSiblingOf data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Alexia_of_Greece_and_Denmark .
+

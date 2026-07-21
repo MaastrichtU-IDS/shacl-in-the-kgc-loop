@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Sophie_of_Württemberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Maurice_of_the_Netherlands ;
+    :hasRelation data:Prince_Maurice_of_the_Netherlands,
+        data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Sophie_of_Württemberg ;
+    :hasSon data:Prince_Maurice_of_the_Netherlands ;
+    :isAncestorOf data:Prince_Maurice_of_the_Netherlands ;
+    :isAuntOf data:Prince_Maurice_of_the_Netherlands ;
+    :isBloodrelationOf data:Sophie_of_Württemberg ;
+    :isMotherOf data:Prince_Maurice_of_the_Netherlands ;
+    :isParentOf data:Prince_Maurice_of_the_Netherlands ;
+    :isSiblingOf data:Sophie_of_Württemberg ;
+    :isSisterOf data:Sophie_of_Württemberg .
+
+data:William_III_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:William_III_of_the_Netherlands ;
+    :hasChild data:Prince_Maurice_of_the_Netherlands ;
+    :hasRelation data:Prince_Maurice_of_the_Netherlands,
+        data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Maurice_of_the_Netherlands ;
+    :isAncestorOf data:Prince_Maurice_of_the_Netherlands ;
+    :isBloodrelationOf data:William_III_of_the_Netherlands ;
+    :isBrotherOf data:William_III_of_the_Netherlands ;
+    :isFatherOf data:Prince_Maurice_of_the_Netherlands ;
+    :isParentOf data:Prince_Maurice_of_the_Netherlands ;
+    :isSiblingOf data:William_III_of_the_Netherlands ;
+    :isUncleOf data:Prince_Maurice_of_the_Netherlands .
+
+data:Prince_Maurice_of_the_Netherlands a :Man,
+        :Person ;
+    :hasAncestor data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :hasBrother data:Prince_Maurice_of_the_Netherlands ;
+    :hasFather data:William_III_of_the_Netherlands ;
+    :hasMother data:Sophie_of_Württemberg ;
+    :hasParent data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :hasRelation data:Prince_Maurice_of_the_Netherlands,
+        data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Maurice_of_the_Netherlands ;
+    :isBrotherOf data:Prince_Maurice_of_the_Netherlands ;
+    :isChildOf data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Maurice_of_the_Netherlands ;
+    :isSonOf data:Sophie_of_Württemberg,
+        data:William_III_of_the_Netherlands .
+

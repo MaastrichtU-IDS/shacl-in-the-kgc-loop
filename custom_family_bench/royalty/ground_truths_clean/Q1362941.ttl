@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Pedro_Henrique_de_Orléans_e_Bragança a :Person ;
+    :hasParent data:Luís_de_Orléans_e_Bragança,
+        data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :hasSex data:male .
+
+data:Princess_Maria_Elisabeth_of_Bavaria a :Person ;
+    :hasSex data:female .
+
+data:Luís_de_Orléans_e_Bragança a :Person ;
+    :hasSex data:male .
+
+data:Prince_Alfonso-_Count_of_Caserta a :Person ;
+    :hasSex data:male .
+
+data:Princess_Maria_Pia_of_the_Two_Sicilies a :Person ;
+    :hasParent data:Prince_Alfonso-_Count_of_Caserta ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

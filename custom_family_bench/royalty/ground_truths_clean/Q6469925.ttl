@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Amanda_Ellingworth a :Person ;
+    :hasSex data:female .
+
+data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma a :Person ;
+    :hasSex data:female .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

@@ -1,0 +1,102 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Alexandra_of_Yugoslavia a :Person,
+        :Woman ;
+    :hasRelation data:Alexandra_of_Yugoslavia ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexandra_of_Yugoslavia ;
+    :isSisterOf data:Alexandra_of_Yugoslavia .
+
+data:Danica-_Hereditary_Princess_of_Serbia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Stefan_of_Serbia ;
+    :hasRelation data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Prince_Stefan_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Danica-_Hereditary_Princess_of_Serbia ;
+    :hasSon data:Prince_Stefan_of_Serbia ;
+    :isAncestorOf data:Prince_Stefan_of_Serbia ;
+    :isAuntOf data:Prince_Stefan_of_Serbia ;
+    :isBloodrelationOf data:Danica-_Hereditary_Princess_of_Serbia ;
+    :isMotherOf data:Prince_Stefan_of_Serbia ;
+    :isParentOf data:Prince_Stefan_of_Serbia ;
+    :isSiblingOf data:Danica-_Hereditary_Princess_of_Serbia ;
+    :isSisterOf data:Danica-_Hereditary_Princess_of_Serbia .
+
+data:Princess_Maria_da_Glória-_Duchess_of_Segorbe a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasRelation data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Prince_Stefan_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSon data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isAncestorOf data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Prince_Stefan_of_Serbia ;
+    :isAuntOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isBloodrelationOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isMotherOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isParentOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isSiblingOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSisterOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Philip-_Hereditary_Prince_of_Serbia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasChild data:Prince_Stefan_of_Serbia ;
+    :hasMother data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasParent data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasRelation data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Prince_Stefan_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Stefan_of_Serbia ;
+    :isAncestorOf data:Prince_Stefan_of_Serbia ;
+    :isBloodrelationOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isBrotherOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isChildOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isFatherOf data:Prince_Stefan_of_Serbia ;
+    :isParentOf data:Prince_Stefan_of_Serbia ;
+    :isSiblingOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isSonOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isUncleOf data:Prince_Stefan_of_Serbia .
+
+data:Prince_Stefan_of_Serbia a :Man,
+        :Person ;
+    :hasAncestor data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Prince_Stefan_of_Serbia ;
+    :hasFather data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasMother data:Danica-_Hereditary_Princess_of_Serbia ;
+    :hasParent data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasRelation data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Prince_Stefan_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Stefan_of_Serbia ;
+    :isBrotherOf data:Prince_Stefan_of_Serbia ;
+    :isChildOf data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isSiblingOf data:Prince_Stefan_of_Serbia ;
+    :isSonOf data:Danica-_Hereditary_Princess_of_Serbia,
+        data:Philip-_Hereditary_Prince_of_Serbia .
+

@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Infanta_Alicia-_Duchess_of_Calabria a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Inés_de_Borbón-Dos_Sicilias ;
+    :hasDaughter data:Inés_de_Borbón-Dos_Sicilias ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Inés_de_Borbón-Dos_Sicilias ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isAncestorOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isAuntOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isBloodrelationOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isMotherOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isParentOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isSiblingOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isSisterOf data:Infanta_Alicia-_Duchess_of_Calabria .
+
+data:Inés_de_Borbón-Dos_Sicilias a :Person,
+        :Woman ;
+    :hasAncestor data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasMother data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasParent data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Inés_de_Borbón-Dos_Sicilias ;
+    :hasSex data:female ;
+    :hasSister data:Inés_de_Borbón-Dos_Sicilias ;
+    :isBloodrelationOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isChildOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isDaughterOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isSiblingOf data:Inés_de_Borbón-Dos_Sicilias ;
+    :isSisterOf data:Inés_de_Borbón-Dos_Sicilias .
+

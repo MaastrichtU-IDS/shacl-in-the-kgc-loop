@@ -1,0 +1,80 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_François_dOrléans a :Man,
+        :Person ;
+    :hasBrother data:Prince_François_dOrléans ;
+    :hasRelation data:Prince_François_dOrléans ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_François_dOrléans ;
+    :isBrotherOf data:Prince_François_dOrléans ;
+    :isSiblingOf data:Prince_François_dOrléans .
+
+data:Prince_Jean_dOrléans_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Jean_dOrléans_1 ;
+    :hasRelation data:Prince_Jean_dOrléans_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Jean_dOrléans_1 ;
+    :isBrotherOf data:Prince_Jean_dOrléans_1 ;
+    :isSiblingOf data:Prince_Jean_dOrléans_1 .
+
+data:Prince_Philippe-_Count_of_Paris a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philippe-_Count_of_Paris ;
+    :hasChild data:Princess_Isabelle_dOrléans ;
+    :hasDaughter data:Princess_Isabelle_dOrléans ;
+    :hasRelation data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Isabelle_dOrléans ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Prince_Philippe-_Count_of_Paris ;
+    :isBrotherOf data:Prince_Philippe-_Count_of_Paris ;
+    :isFatherOf data:Princess_Isabelle_dOrléans ;
+    :isParentOf data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Prince_Philippe-_Count_of_Paris ;
+    :isUncleOf data:Princess_Isabelle_dOrléans .
+
+data:Princess_María_Isabel_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Isabelle_dOrléans ;
+    :hasDaughter data:Princess_Isabelle_dOrléans ;
+    :hasRelation data:Princess_Isabelle_dOrléans,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_María_Isabel_of_Orléans ;
+    :isAncestorOf data:Princess_Isabelle_dOrléans ;
+    :isAuntOf data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Princess_María_Isabel_of_Orléans ;
+    :isMotherOf data:Princess_Isabelle_dOrléans ;
+    :isParentOf data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Princess_María_Isabel_of_Orléans ;
+    :isSisterOf data:Princess_María_Isabel_of_Orléans .
+
+data:Princess_Isabelle_dOrléans a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasFather data:Prince_Philippe-_Count_of_Paris ;
+    :hasMother data:Princess_María_Isabel_of_Orléans ;
+    :hasParent data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasRelation data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Isabelle_dOrléans,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isChildOf data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_María_Isabel_of_Orléans ;
+    :isDaughterOf data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_María_Isabel_of_Orléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+

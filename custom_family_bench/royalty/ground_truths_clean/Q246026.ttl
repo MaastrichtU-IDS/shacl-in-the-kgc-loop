@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Lady_Elizabeth_Shakerley a :Person ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:female .
+
+data:Leonora_Anson-_Countess_of_Lichfield a :Person ;
+    :hasSex data:female .
+
+data:Patrick_Anson-_5th_Earl_of_Lichfield a :Person ;
+    :hasParent data:Princess_Anne_of_Denmark,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male .
+
+data:Princess_Anne_of_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Thomas_Anson-_Viscount_Anson a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

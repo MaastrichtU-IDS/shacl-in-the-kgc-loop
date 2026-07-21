@@ -1,0 +1,107 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Lady_Paola_Windsor a :Person,
+        :Woman ;
+    :hasRelation data:Lady_Paola_Windsor ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Paola_Windsor ;
+    :isBloodrelationOf data:Lady_Paola_Windsor ;
+    :isSiblingOf data:Lady_Paola_Windsor ;
+    :isSisterOf data:Lady_Paola_Windsor .
+
+data:Prince_Edward-_Duke_of_Kent a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Edward-_Duke_of_Kent ;
+    :hasChild data:Lord_Nicholas_Windsor ;
+    :hasRelation data:Katharine-_Duchess_of_Kent,
+        data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :hasSon data:Lord_Nicholas_Windsor ;
+    :isAncestorOf data:Lord_Nicholas_Windsor ;
+    :isBloodrelationOf data:Prince_Edward-_Duke_of_Kent ;
+    :isBrotherOf data:Prince_Edward-_Duke_of_Kent ;
+    :isFatherOf data:Lord_Nicholas_Windsor ;
+    :isParentOf data:Lord_Nicholas_Windsor ;
+    :isSiblingOf data:Prince_Edward-_Duke_of_Kent ;
+    :isUncleOf data:Lord_Nicholas_Windsor .
+
+data:Katharine-_Duchess_of_Kent a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :hasDaughter data:Lady_Helen_Taylor ;
+    :hasRelation data:Katharine-_Duchess_of_Kent,
+        data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:female ;
+    :hasSister data:Katharine-_Duchess_of_Kent ;
+    :hasSon data:Lord_Nicholas_Windsor ;
+    :isAncestorOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isAuntOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isBloodrelationOf data:Katharine-_Duchess_of_Kent ;
+    :isMotherOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isParentOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isSiblingOf data:Katharine-_Duchess_of_Kent ;
+    :isSisterOf data:Katharine-_Duchess_of_Kent .
+
+data:Lady_Helen_Taylor a :Person,
+        :Woman ;
+    :hasAncestor data:Katharine-_Duchess_of_Kent ;
+    :hasBrother data:Lord_Nicholas_Windsor ;
+    :hasMother data:Katharine-_Duchess_of_Kent ;
+    :hasParent data:Katharine-_Duchess_of_Kent ;
+    :hasRelation data:Katharine-_Duchess_of_Kent,
+        data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Helen_Taylor ;
+    :isBloodrelationOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isChildOf data:Katharine-_Duchess_of_Kent ;
+    :isDaughterOf data:Katharine-_Duchess_of_Kent ;
+    :isSiblingOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isSisterOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor .
+
+data:Lord_Nicholas_Windsor a :Man,
+        :Person ;
+    :hasAncestor data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasBrother data:Lord_Nicholas_Windsor ;
+    :hasFather data:Prince_Edward-_Duke_of_Kent ;
+    :hasMother data:Katharine-_Duchess_of_Kent ;
+    :hasParent data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasRelation data:Katharine-_Duchess_of_Kent,
+        data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male ;
+    :hasSister data:Lady_Helen_Taylor ;
+    :isBloodrelationOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isBrotherOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isChildOf data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent ;
+    :isSiblingOf data:Lady_Helen_Taylor,
+        data:Lord_Nicholas_Windsor ;
+    :isSonOf data:Katharine-_Duchess_of_Kent,
+        data:Prince_Edward-_Duke_of_Kent .
+

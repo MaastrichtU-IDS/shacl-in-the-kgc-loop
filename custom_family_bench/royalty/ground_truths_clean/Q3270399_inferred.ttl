@@ -1,0 +1,124 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Claire_Booth a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Xan_Windsor-_Lord_Culloden ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :hasSex data:female ;
+    :hasSister data:Claire_Booth ;
+    :hasSon data:Xan_Windsor-_Lord_Culloden ;
+    :isAncestorOf data:Xan_Windsor-_Lord_Culloden ;
+    :isAuntOf data:Xan_Windsor-_Lord_Culloden ;
+    :isBloodrelationOf data:Claire_Booth ;
+    :isMotherOf data:Xan_Windsor-_Lord_Culloden ;
+    :isParentOf data:Xan_Windsor-_Lord_Culloden ;
+    :isSiblingOf data:Claire_Booth ;
+    :isSisterOf data:Claire_Booth .
+
+data:Birgitte-_Duchess_of_Gloucester a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :hasSex data:female ;
+    :hasSister data:Birgitte-_Duchess_of_Gloucester ;
+    :hasSon data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isAncestorOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :isAuntOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isBloodrelationOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isMotherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isParentOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSiblingOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isSisterOf data:Birgitte-_Duchess_of_Gloucester .
+
+data:Prince_Richard-_Duke_of_Gloucester a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasChild data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isAncestorOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :isBloodrelationOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isBrotherOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isFatherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isParentOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSiblingOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isUncleOf data:Alexander_Windsor-_Earl_of_Ulster .
+
+data:Xan_Windsor-_Lord_Culloden a :Man,
+        :Person ;
+    :hasAncestor data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasBrother data:Xan_Windsor-_Lord_Culloden ;
+    :hasFather data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasMother data:Claire_Booth ;
+    :hasParent data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Xan_Windsor-_Lord_Culloden ;
+    :isBrotherOf data:Xan_Windsor-_Lord_Culloden ;
+    :isChildOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :isSiblingOf data:Xan_Windsor-_Lord_Culloden ;
+    :isSonOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth .
+
+data:Alexander_Windsor-_Earl_of_Ulster a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasBrother data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasChild data:Xan_Windsor-_Lord_Culloden ;
+    :hasFather data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasMother data:Birgitte-_Duchess_of_Gloucester ;
+    :hasParent data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester,
+        data:Xan_Windsor-_Lord_Culloden ;
+    :hasSex data:male ;
+    :hasSon data:Xan_Windsor-_Lord_Culloden ;
+    :isAncestorOf data:Xan_Windsor-_Lord_Culloden ;
+    :isBloodrelationOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isBrotherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isChildOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isFatherOf data:Xan_Windsor-_Lord_Culloden ;
+    :isParentOf data:Xan_Windsor-_Lord_Culloden ;
+    :isSiblingOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSonOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isUncleOf data:Xan_Windsor-_Lord_Culloden .
+

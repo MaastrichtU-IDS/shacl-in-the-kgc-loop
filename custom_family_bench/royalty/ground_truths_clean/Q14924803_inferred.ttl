@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Beatrix_von_Storch a :Person,
+        :Woman ;
+    :hasRelation data:Beatrix_von_Storch ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_von_Storch ;
+    :isBloodrelationOf data:Beatrix_von_Storch ;
+    :isSiblingOf data:Beatrix_von_Storch ;
+    :isSisterOf data:Beatrix_von_Storch .
+

@@ -1,0 +1,178 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Dominik_Rainer_Radziwiłł a :Man,
+        :Person ;
+    :hasBrother data:Prince_Dominik_Rainer_Radziwiłł ;
+    :hasRelation data:Prince_Dominik_Rainer_Radziwiłł ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Dominik_Rainer_Radziwiłł ;
+    :isBrotherOf data:Prince_Dominik_Rainer_Radziwiłł ;
+    :isSiblingOf data:Prince_Dominik_Rainer_Radziwiłł .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_George_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Prince_George_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_George_of_Greece_and_Denmark .
+
+data:Olga_Constantinovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :hasSon data:Prince_George_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isAuntOf data:Prince_George_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isMotherOf data:Prince_George_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Marie_Bonaparte a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasRelation data:Marie_Bonaparte,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Marie_Bonaparte ;
+    :hasSon data:Prince_Peter_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isAuntOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Marie_Bonaparte ;
+    :isMotherOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isSiblingOf data:Marie_Bonaparte ;
+    :isSisterOf data:Marie_Bonaparte .
+
+data:Prince_Peter_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasBrother data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasFather data:Prince_George_of_Greece_and_Denmark ;
+    :hasMother data:Marie_Bonaparte ;
+    :hasParent data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isChildOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isSonOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark .
+
+data:Princess_Eugénie_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasBrother data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasFather data:Prince_George_of_Greece_and_Denmark ;
+    :hasMother data:Marie_Bonaparte ;
+    :hasParent data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isChildOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isDaughterOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isSisterOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark .
+
+data:Prince_George_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasBrother data:Prince_George_of_Greece_and_Denmark ;
+    :hasChild data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasMother data:Olga_Constantinovna_of_Russia ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasRelation data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Peter_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_George_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_George_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isFatherOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_George_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isUncleOf data:Prince_Peter_of_Greece_and_Denmark,
+        data:Princess_Eugénie_of_Greece_and_Denmark .
+

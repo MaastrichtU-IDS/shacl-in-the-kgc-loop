@@ -1,0 +1,130 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Maximilian_of_Baden a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Maximilian_of_Baden ;
+    :hasChild data:Princess_Marie_Alexandra_of_Baden ;
+    :hasDaughter data:Princess_Marie_Alexandra_of_Baden ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isBloodrelationOf data:Prince_Maximilian_of_Baden ;
+    :isBrotherOf data:Prince_Maximilian_of_Baden ;
+    :isFatherOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isParentOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isSiblingOf data:Prince_Maximilian_of_Baden ;
+    :isUncleOf data:Princess_Marie_Alexandra_of_Baden .
+
+data:Ernst_August-_Duke_of_Brunswick a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick ;
+    :hasFather data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Marie_Louise_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isChildOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isSonOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isUncleOf data:Princess_Marie_Alexandra_of_Baden .
+
+data:Ernst_August-_Crown_Prince_of_Hanover a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasChild data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasDaughter data:Princess_Marie_Louise_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Duke_of_Brunswick ;
+    :isAncestorOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isFatherOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isParentOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isUncleOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover .
+
+data:Princess_Marie_Alexandra_of_Baden a :Person,
+        :Woman ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasFather data:Prince_Maximilian_of_Baden ;
+    :hasMother data:Princess_Marie_Louise_of_Hanover ;
+    :hasParent data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_Alexandra_of_Baden ;
+    :isBloodrelationOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isChildOf data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isDaughterOf data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isSiblingOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isSisterOf data:Princess_Marie_Alexandra_of_Baden .
+
+data:Princess_Marie_Louise_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick ;
+    :hasChild data:Princess_Marie_Alexandra_of_Baden ;
+    :hasDaughter data:Princess_Marie_Alexandra_of_Baden ;
+    :hasFather data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Ernst_August-_Duke_of_Brunswick,
+        data:Prince_Maximilian_of_Baden,
+        data:Princess_Marie_Alexandra_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_Louise_of_Hanover ;
+    :isAncestorOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isAuntOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isChildOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isDaughterOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isMotherOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isParentOf data:Princess_Marie_Alexandra_of_Baden ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :isSisterOf data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Marie_Louise_of_Hanover .
+

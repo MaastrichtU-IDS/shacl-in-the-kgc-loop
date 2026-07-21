@@ -1,0 +1,58 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Anne-_Princess_Royal a :Person ;
+    :hasParent data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:female .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Georg_Donatus-_Hereditary_Grand_Duke_of_Hesse a :Person ;
+    :hasSex data:male .
+
+data:Louis-_Prince_of_Hesse_and_by_Rhine a :Person ;
+    :hasSex data:male .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasSex data:male .
+
+data:Louise_Mountbatten a :Person ;
+    :hasSex data:female .
+
+data:Prince_Christopher_of_Greece_and_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Prince_George_of_Greece_and_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Prince_Nicholas_of_Greece_and_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Princess_Cecilie_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:Princess_Margaret-_Hereditary_Grand_Duchess_of_Hesse_and_by_Rhine a :Person ;
+    :hasSex data:female .
+
+data:Prince_Andrew_of_Greece_and_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

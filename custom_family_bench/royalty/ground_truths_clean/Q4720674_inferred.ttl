@@ -1,0 +1,94 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Nicholas_Knatchbull ;
+    :hasRelation data:Nicholas_Knatchbull,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSon data:Nicholas_Knatchbull ;
+    :isAncestorOf data:Nicholas_Knatchbull ;
+    :isBloodrelationOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isFatherOf data:Nicholas_Knatchbull ;
+    :isParentOf data:Nicholas_Knatchbull ;
+    :isSiblingOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isUncleOf data:Nicholas_Knatchbull .
+
+data:Alexandra_Hooper a :Person,
+        :Woman ;
+    :hasAncestor data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull ;
+    :hasMother data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasParent data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_Hooper ;
+    :isBloodrelationOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isChildOf data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :isDaughterOf data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isSisterOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull .
+
+data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :hasDaughter data:Alexandra_Hooper ;
+    :hasRelation data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSon data:Nicholas_Knatchbull ;
+    :isAncestorOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isAuntOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isBloodrelationOf data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :isMotherOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isParentOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isSiblingOf data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :isSisterOf data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma .
+
+data:Nicholas_Knatchbull a :Man,
+        :Person ;
+    :hasAncestor data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull ;
+    :hasFather data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasMother data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasParent data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSister data:Alexandra_Hooper ;
+    :isBloodrelationOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isBrotherOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isChildOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Alexandra_Hooper,
+        data:Nicholas_Knatchbull ;
+    :isSonOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma .
+

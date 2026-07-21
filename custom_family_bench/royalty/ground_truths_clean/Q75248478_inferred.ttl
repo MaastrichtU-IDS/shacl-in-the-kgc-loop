@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Elizabeth_Cator a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Albemarle_Bowes-Lyon ;
+    :hasRelation data:Albemarle_Bowes-Lyon,
+        data:Elizabeth_Cator ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_Cator ;
+    :hasSon data:Albemarle_Bowes-Lyon ;
+    :isAncestorOf data:Albemarle_Bowes-Lyon ;
+    :isAuntOf data:Albemarle_Bowes-Lyon ;
+    :isBloodrelationOf data:Elizabeth_Cator ;
+    :isMotherOf data:Albemarle_Bowes-Lyon ;
+    :isParentOf data:Albemarle_Bowes-Lyon ;
+    :isSiblingOf data:Elizabeth_Cator ;
+    :isSisterOf data:Elizabeth_Cator .
+
+data:Michael_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_Bowes-Lyon ;
+    :hasChild data:Albemarle_Bowes-Lyon ;
+    :hasRelation data:Albemarle_Bowes-Lyon,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :hasSon data:Albemarle_Bowes-Lyon ;
+    :isAncestorOf data:Albemarle_Bowes-Lyon ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon ;
+    :isBrotherOf data:Michael_Bowes-Lyon ;
+    :isFatherOf data:Albemarle_Bowes-Lyon ;
+    :isParentOf data:Albemarle_Bowes-Lyon ;
+    :isSiblingOf data:Michael_Bowes-Lyon ;
+    :isUncleOf data:Albemarle_Bowes-Lyon .
+
+data:Albemarle_Bowes-Lyon a :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :hasBrother data:Albemarle_Bowes-Lyon ;
+    :hasFather data:Michael_Bowes-Lyon ;
+    :hasMother data:Elizabeth_Cator ;
+    :hasParent data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :hasRelation data:Albemarle_Bowes-Lyon,
+        data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Albemarle_Bowes-Lyon ;
+    :isBrotherOf data:Albemarle_Bowes-Lyon ;
+    :isChildOf data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :isSiblingOf data:Albemarle_Bowes-Lyon ;
+    :isSonOf data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon .
+

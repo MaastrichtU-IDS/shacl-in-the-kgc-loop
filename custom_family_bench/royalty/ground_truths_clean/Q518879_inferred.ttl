@@ -1,0 +1,107 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Alfonso_XII_of_Spain a :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XII_of_Spain ;
+    :hasRelation data:Alfonso_XII_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso_XII_of_Spain ;
+    :isBrotherOf data:Alfonso_XII_of_Spain ;
+    :isSiblingOf data:Alfonso_XII_of_Spain .
+
+data:Felipe_VI_of_Spain a :Man,
+        :Person ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain .
+
+data:Maria_Christina_of_Austria a :Person,
+        :Woman ;
+    :hasRelation data:Maria_Christina_of_Austria ;
+    :hasSex data:female ;
+    :hasSister data:Maria_Christina_of_Austria ;
+    :isBloodrelationOf data:Maria_Christina_of_Austria ;
+    :isSiblingOf data:Maria_Christina_of_Austria ;
+    :isSisterOf data:Maria_Christina_of_Austria .
+
+data:Prince_Pedro-_Duke_of_Calabria a :Man,
+        :Person ;
+    :hasBrother data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasRelation data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isBrotherOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isSiblingOf data:Prince_Pedro-_Duke_of_Calabria .
+
+data:male a :Male .
+
+data:Prince_Philippe-_Count_of_Paris a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philippe-_Count_of_Paris ;
+    :hasChild data:Princess_Louise_of_Orléans ;
+    :hasDaughter data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Louise_of_Orléans ;
+    :isBloodrelationOf data:Prince_Philippe-_Count_of_Paris ;
+    :isBrotherOf data:Prince_Philippe-_Count_of_Paris ;
+    :isFatherOf data:Princess_Louise_of_Orléans ;
+    :isParentOf data:Princess_Louise_of_Orléans ;
+    :isSiblingOf data:Prince_Philippe-_Count_of_Paris ;
+    :isUncleOf data:Princess_Louise_of_Orléans .
+
+data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Carlos_of_the_Two_Sicilies ;
+    :hasRelation data:Prince_Carlos_of_the_Two_Sicilies,
+        data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasSon data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isAncestorOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isAuntOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isBloodrelationOf data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :isMotherOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isParentOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isSiblingOf data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :isSisterOf data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies .
+
+data:Prince_Carlos_of_the_Two_Sicilies a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasBrother data:Prince_Carlos_of_the_Two_Sicilies ;
+    :hasMother data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasParent data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasRelation data:Prince_Carlos_of_the_Two_Sicilies,
+        data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isBrotherOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isChildOf data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies ;
+    :isSiblingOf data:Prince_Carlos_of_the_Two_Sicilies ;
+    :isSonOf data:Princess_Maria_Antonietta_of_Bourbon-Two_Sicilies .
+
+data:Princess_Louise_of_Orléans a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Philippe-_Count_of_Paris ;
+    :hasFather data:Prince_Philippe-_Count_of_Paris ;
+    :hasParent data:Prince_Philippe-_Count_of_Paris ;
+    :hasRelation data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Louise_of_Orléans ;
+    :isBloodrelationOf data:Princess_Louise_of_Orléans ;
+    :isChildOf data:Prince_Philippe-_Count_of_Paris ;
+    :isDaughterOf data:Prince_Philippe-_Count_of_Paris ;
+    :isSiblingOf data:Princess_Louise_of_Orléans ;
+    :isSisterOf data:Princess_Louise_of_Orléans .
+

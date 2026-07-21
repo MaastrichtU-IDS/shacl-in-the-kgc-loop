@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Louis_Ferdinand_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasChild data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :hasRelation data:Prince_Georg_Friedrich-_Prince_of_Prussia,
+        data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isAncestorOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isBloodrelationOf data:Prince_Louis_Ferdinand_of_Prussia ;
+    :isBrotherOf data:Prince_Louis_Ferdinand_of_Prussia ;
+    :isFatherOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isParentOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isSiblingOf data:Prince_Louis_Ferdinand_of_Prussia ;
+    :isUncleOf data:Prince_Georg_Friedrich-_Prince_of_Prussia .
+
+data:Prince_Georg_Friedrich-_Prince_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasBrother data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :hasFather data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasParent data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasRelation data:Prince_Georg_Friedrich-_Prince_of_Prussia,
+        data:Prince_Louis_Ferdinand_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isBrotherOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isChildOf data:Prince_Louis_Ferdinand_of_Prussia ;
+    :isSiblingOf data:Prince_Georg_Friedrich-_Prince_of_Prussia ;
+    :isSonOf data:Prince_Louis_Ferdinand_of_Prussia .
+

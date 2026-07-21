@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Philipp-_Prince_of_Hohenlohe-Langenburg a :Person ;
+    :hasParent data:Kraft-_Prince_of_Hohenlohe-Langenburg,
+        data:Princess_Charlotte_of_Croÿ ;
+    :hasSex data:male .
+
+data:Kraft-_Prince_of_Hohenlohe-Langenburg a :Person ;
+    :hasParent data:Princess_Margarita_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:Princess_Charlotte_of_Croÿ a :Person ;
+    :hasSex data:female .
+
+data:Princess_Margarita_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

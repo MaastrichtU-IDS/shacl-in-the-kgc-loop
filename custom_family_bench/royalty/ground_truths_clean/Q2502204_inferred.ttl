@@ -1,0 +1,91 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_I_of_Greece a :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasRelation data:George_I_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isSiblingOf data:George_I_of_Greece .
+
+data:Olga_Constantinovna_of_Russia a :Person,
+        :Woman ;
+    :hasRelation data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Prince_Jean_dOrléans_1 a :Man,
+        :Person ;
+    :hasBrother data:Prince_Jean_dOrléans_1 ;
+    :hasRelation data:Prince_Jean_dOrléans_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Jean_dOrléans_1 ;
+    :isBrotherOf data:Prince_Jean_dOrléans_1 ;
+    :isSiblingOf data:Prince_Jean_dOrléans_1 .
+
+data:Marina_Karella a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasDaughter data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasRelation data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Marina_Karella ;
+    :isAncestorOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isAuntOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Marina_Karella ;
+    :isMotherOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isParentOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSiblingOf data:Marina_Karella ;
+    :isSisterOf data:Marina_Karella .
+
+data:Prince_Michael_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasChild data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasDaughter data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasRelation data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isFatherOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isParentOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSiblingOf data:Prince_Michael_of_Greece_and_Denmark ;
+    :isUncleOf data:Princess_Olga-_Duchess_of_Aosta .
+
+data:Princess_Olga-_Duchess_of_Aosta a :Person,
+        :Woman ;
+    :hasAncestor data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasFather data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasMother data:Marina_Karella ;
+    :hasParent data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :hasRelation data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark,
+        data:Princess_Olga-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Olga-_Duchess_of_Aosta ;
+    :isBloodrelationOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isChildOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isDaughterOf data:Marina_Karella,
+        data:Prince_Michael_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Olga-_Duchess_of_Aosta ;
+    :isSisterOf data:Princess_Olga-_Duchess_of_Aosta .
+

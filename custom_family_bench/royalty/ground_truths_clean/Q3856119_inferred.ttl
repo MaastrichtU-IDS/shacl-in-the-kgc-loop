@@ -1,0 +1,89 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Fergus_Bowes-Lyon a :Man,
+        :Person ;
+    :hasBrother data:Fergus_Bowes-Lyon ;
+    :hasRelation data:Fergus_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Fergus_Bowes-Lyon ;
+    :isBrotherOf data:Fergus_Bowes-Lyon ;
+    :isSiblingOf data:Fergus_Bowes-Lyon .
+
+data:Mary_McCorquodale a :Person,
+        :Woman ;
+    :hasRelation data:Mary_McCorquodale ;
+    :hasSex data:female ;
+    :hasSister data:Mary_McCorquodale ;
+    :isBloodrelationOf data:Mary_McCorquodale ;
+    :isSiblingOf data:Mary_McCorquodale ;
+    :isSisterOf data:Mary_McCorquodale .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person,
+        :Woman ;
+    :hasRelation data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Elizabeth_Cator a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Elizabeth_Cator,
+        data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_Cator ;
+    :hasSon data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAncestorOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAuntOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBloodrelationOf data:Elizabeth_Cator ;
+    :isMotherOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isParentOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Elizabeth_Cator ;
+    :isSisterOf data:Elizabeth_Cator .
+
+data:Michael_Bowes-Lyon a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_Bowes-Lyon ;
+    :hasChild data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :hasSon data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAncestorOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon ;
+    :isBrotherOf data:Michael_Bowes-Lyon ;
+    :isFatherOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isParentOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Michael_Bowes-Lyon ;
+    :isUncleOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne .
+
+data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne a :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :hasBrother data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasFather data:Michael_Bowes-Lyon ;
+    :hasMother data:Elizabeth_Cator ;
+    :hasParent data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :hasRelation data:Elizabeth_Cator,
+        data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne,
+        data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBrotherOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isChildOf data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon ;
+    :isSiblingOf data:Fergus_Bowes-Lyon-_17th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSonOf data:Elizabeth_Cator,
+        data:Michael_Bowes-Lyon .
+

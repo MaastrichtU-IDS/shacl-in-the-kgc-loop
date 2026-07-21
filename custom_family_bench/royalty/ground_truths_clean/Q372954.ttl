@@ -1,0 +1,37 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Audrey_Emery a :Person ;
+    :hasSex data:female .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:Grand_Duke_Dmitri_Pavlovich_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Paul_Alexandrovich_of_Russia,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Lennart_Bernadotte a :Person ;
+    :hasSex data:male .
+
+data:Grand_Duke_Paul_Alexandrovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Alexandra_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

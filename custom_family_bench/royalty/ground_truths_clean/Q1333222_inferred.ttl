@@ -1,0 +1,120 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Alfonso_XIII a :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isSiblingOf data:Alfonso_XIII .
+
+data:Infante_Alfonso_of_Spain a :Man,
+        :Person ;
+    :hasBrother data:Infante_Alfonso_of_Spain ;
+    :hasRelation data:Infante_Alfonso_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Alfonso_of_Spain ;
+    :isBrotherOf data:Infante_Alfonso_of_Spain ;
+    :isSiblingOf data:Infante_Alfonso_of_Spain .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Man,
+        :Person ;
+    :hasBrother data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasRelation data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isBrotherOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isSiblingOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo .
+
+data:male a :Male .
+
+data:Infanta_Alicia-_Duchess_of_Calabria a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria,
+        data:Infante_Carlos-_Duke_of_Calabria,
+        data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasSon data:Infante_Carlos-_Duke_of_Calabria ;
+    :isAncestorOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isAuntOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBloodrelationOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isMotherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isParentOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isSiblingOf data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :isSisterOf data:Infanta_Alicia-_Duchess_of_Calabria .
+
+data:María_de_las_Mercedes-_Princess_of_Asturias a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infante_Alfonso-_Duke_of_Calabria ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria,
+        data:Infante_Carlos-_Duke_of_Calabria,
+        data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:female ;
+    :hasSister data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSon data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isAncestorOf data:Infante_Alfonso-_Duke_of_Calabria,
+        data:Infante_Carlos-_Duke_of_Calabria ;
+    :isAuntOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isBloodrelationOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isMotherOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isParentOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isSiblingOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isSisterOf data:María_de_las_Mercedes-_Princess_of_Asturias .
+
+data:Infante_Alfonso-_Duke_of_Calabria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasBrother data:Infante_Alfonso-_Duke_of_Calabria ;
+    :hasChild data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasMother data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasParent data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria,
+        data:Infante_Carlos-_Duke_of_Calabria,
+        data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Carlos-_Duke_of_Calabria ;
+    :isAncestorOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBloodrelationOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isBrotherOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isChildOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isFatherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isParentOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isSiblingOf data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isSonOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isUncleOf data:Infante_Carlos-_Duke_of_Calabria .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Man,
+        :Person ;
+    :hasAncestor data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria,
+        data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasBrother data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasFather data:Infante_Alfonso-_Duke_of_Calabria ;
+    :hasMother data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasParent data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria ;
+    :hasRelation data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria,
+        data:Infante_Carlos-_Duke_of_Calabria,
+        data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBrotherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isChildOf data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria ;
+    :isSiblingOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isSonOf data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria .
+

@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duchess_Diane-_Duchess_of_Württemberg a :Person ;
+    :hasParent data:Isabelle_of_Orléans-Braganza ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Isabelle_of_Orléans-Braganza a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

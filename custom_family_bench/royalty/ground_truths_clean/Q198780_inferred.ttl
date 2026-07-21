@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Luís_de_Orléans_e_Bragança a :Man,
+        :Person ;
+    :hasBrother data:Luís_de_Orléans_e_Bragança ;
+    :hasRelation data:Luís_de_Orléans_e_Bragança ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Luís_de_Orléans_e_Bragança ;
+    :isBrotherOf data:Luís_de_Orléans_e_Bragança ;
+    :isSiblingOf data:Luís_de_Orléans_e_Bragança .
+
+data:Princess_Maria_Elisabeth_of_Bavaria a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Bertrand_de_Orléans_e_Bragança ;
+    :hasRelation data:Bertrand_de_Orléans_e_Bragança,
+        data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasSon data:Bertrand_de_Orléans_e_Bragança ;
+    :isAncestorOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isAuntOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isBloodrelationOf data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :isMotherOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isParentOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isSiblingOf data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :isSisterOf data:Princess_Maria_Elisabeth_of_Bavaria .
+
+data:Bertrand_de_Orléans_e_Bragança a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasBrother data:Bertrand_de_Orléans_e_Bragança ;
+    :hasMother data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasParent data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasRelation data:Bertrand_de_Orléans_e_Bragança,
+        data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isBrotherOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isChildOf data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :isSiblingOf data:Bertrand_de_Orléans_e_Bragança ;
+    :isSonOf data:Princess_Maria_Elisabeth_of_Bavaria .
+

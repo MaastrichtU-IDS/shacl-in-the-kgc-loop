@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin a :Person,
+        :Woman ;
+    :hasRelation data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin ;
+    :isSisterOf data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin .
+
+data:Frederick_Francis_II a :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasRelation data:Frederick_Francis_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isSiblingOf data:Frederick_Francis_II .
+
+data:Princess_Marie_of_Schwarzburg-Rudolstadt a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isBloodrelationOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isSiblingOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isSisterOf data:Princess_Marie_of_Schwarzburg-Rudolstadt .
+

@@ -1,0 +1,111 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Constantine_Alexios_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasBrother data:Prince_Constantine_Alexios_of_Greece_and_Denmark ;
+    :hasRelation data:Prince_Constantine_Alexios_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Constantine_Alexios_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Constantine_Alexios_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Constantine_Alexios_of_Greece_and_Denmark .
+
+data:Frederica_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :hasSon data:Constantine_II_of_Greece ;
+    :isAncestorOf data:Constantine_II_of_Greece,
+        data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isAuntOf data:Constantine_II_of_Greece ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isMotherOf data:Constantine_II_of_Greece ;
+    :isParentOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Prince_Nikolaos_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover ;
+    :hasBrother data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSonOf data:Constantine_II_of_Greece .
+
+data:Princess_Alexia_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover ;
+    :hasBrother data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :hasFather data:Constantine_II_of_Greece ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isChildOf data:Constantine_II_of_Greece ;
+    :isDaughterOf data:Constantine_II_of_Greece ;
+    :isSiblingOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSisterOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark .
+
+data:Constantine_II_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Frederica_of_Hanover ;
+    :hasBrother data:Constantine_II_of_Greece ;
+    :hasChild data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover ;
+    :hasRelation data:Constantine_II_of_Greece,
+        data:Frederica_of_Hanover,
+        data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Nikolaos_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_II_of_Greece ;
+    :isBrotherOf data:Constantine_II_of_Greece ;
+    :isChildOf data:Frederica_of_Hanover ;
+    :isFatherOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_II_of_Greece ;
+    :isSonOf data:Frederica_of_Hanover ;
+    :isUncleOf data:Prince_Nikolaos_of_Greece_and_Denmark,
+        data:Princess_Alexia_of_Greece_and_Denmark .
+

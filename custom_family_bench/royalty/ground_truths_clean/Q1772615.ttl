@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Countess_Eloise_of_Orange-Nassau a :Person ;
+    :hasParent data:Princess_Laurentien_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Princess_Laurentien_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

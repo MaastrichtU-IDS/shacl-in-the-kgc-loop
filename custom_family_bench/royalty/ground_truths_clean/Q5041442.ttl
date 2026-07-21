@@ -1,0 +1,20 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Carlo_Alessandro-_3rd_Duke_of_Castel_Duino a :Person ;
+    :hasParent data:Princess_Eugénie_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Eugénie_of_Greece_and_Denmark a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

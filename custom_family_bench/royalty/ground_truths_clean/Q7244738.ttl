@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duchess_Diane-_Duchess_of_Württemberg a :Person ;
+    :hasSex data:female .
+
+data:Duke_Carl-_Duke_of_Württemberg a :Person ;
+    :hasParent data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasSex data:male .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person ;
+    :hasParent data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasSex data:female .
+
+data:Duchess_Marie_Thérèse_of_Württemberg a :Person ;
+    :hasParent data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasSex data:female .
+
+data:Philipp_Albrecht-_Duke_of_Württemberg a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

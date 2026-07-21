@@ -1,0 +1,147 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Isabelle_dOrléans a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+
+data:Isabelle_of_Orléans-Braganza a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Henri_dOrléans_1 ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Eudes_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Isabelle_of_Orléans-Braganza ;
+    :hasSon data:Prince_Henri_dOrléans_1 ;
+    :isAncestorOf data:Prince_Eudes_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isAuntOf data:Prince_Henri_dOrléans_1 ;
+    :isBloodrelationOf data:Isabelle_of_Orléans-Braganza ;
+    :isMotherOf data:Prince_Henri_dOrléans_1 ;
+    :isParentOf data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Isabelle_of_Orléans-Braganza ;
+    :isSisterOf data:Isabelle_of_Orléans-Braganza .
+
+data:Duchess_Marie_Thérèse_of_Württemberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasDaughter data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasSon data:Prince_Eudes_dOrléans ;
+    :isAncestorOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isAuntOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isMotherOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isParentOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSiblingOf data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isSisterOf data:Duchess_Marie_Thérèse_of_Württemberg .
+
+data:Prince_Henri_dOrléans_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza ;
+    :hasBrother data:Prince_Henri_dOrléans_1 ;
+    :hasChild data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasDaughter data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasMother data:Isabelle_of_Orléans-Braganza ;
+    :hasParent data:Isabelle_of_Orléans-Braganza ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Eudes_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Eudes_dOrléans ;
+    :isAncestorOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Prince_Henri_dOrléans_1 ;
+    :isBrotherOf data:Prince_Henri_dOrléans_1 ;
+    :isChildOf data:Isabelle_of_Orléans-Braganza ;
+    :isFatherOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isParentOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSiblingOf data:Prince_Henri_dOrléans_1 ;
+    :isSonOf data:Isabelle_of_Orléans-Braganza ;
+    :isUncleOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+
+data:Prince_Eudes_dOrléans a :Man,
+        :Person ;
+    :hasAncestor data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans_1 ;
+    :hasBrother data:Prince_Eudes_dOrléans ;
+    :hasFather data:Prince_Henri_dOrléans_1 ;
+    :hasMother data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasParent data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Eudes_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBrotherOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isChildOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSonOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person,
+        :Woman ;
+    :hasAncestor data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans_1 ;
+    :hasBrother data:Prince_Eudes_dOrléans ;
+    :hasFather data:Prince_Henri_dOrléans_1 ;
+    :hasMother data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasParent data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Eudes_dOrléans,
+        data:Prince_Henri_dOrléans_1,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isChildOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 ;
+    :isDaughterOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Prince_Henri_dOrléans_1 ;
+    :isSiblingOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSisterOf data:Prince_Eudes_dOrléans,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+

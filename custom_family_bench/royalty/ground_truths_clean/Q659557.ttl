@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Georg-_Prince_of_Saxe-Meiningen a :Person ;
+    :hasParent data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasSex data:male .
+
+data:Countess_Adelaide_of_Lippe-Biesterfeld a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

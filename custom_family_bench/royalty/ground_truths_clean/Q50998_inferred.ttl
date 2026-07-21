@@ -1,0 +1,134 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Countess_Adelaide_of_Lippe-Biesterfeld a :Person,
+        :Woman ;
+    :hasRelation data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isBloodrelationOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSisterOf data:Countess_Adelaide_of_Lippe-Biesterfeld .
+
+data:Frederica_of_Hanover a :Person,
+        :Woman ;
+    :hasRelation data:Frederica_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Prince_Wilhelm_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Prince_Wilhelm_of_Prussia ;
+    :hasRelation data:Prince_Wilhelm_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Wilhelm_of_Prussia ;
+    :isBrotherOf data:Prince_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Prince_Wilhelm_of_Prussia .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasSon data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isAncestorOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isAuntOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isBloodrelationOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isMotherOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isParentOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isSisterOf data:Augusta_Victoria_of_Schleswig-Holstein .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :hasRelation data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isAncestorOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isParentOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia .
+
+data:Prince_Adalbert_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasBrother data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasMother data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isBrotherOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isChildOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isSiblingOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isSonOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II .
+
+data:Prince_August_Wilhelm_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasBrother data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasMother data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isBrotherOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isChildOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isSiblingOf data:Prince_Adalbert_of_Prussia,
+        data:Prince_August_Wilhelm_of_Prussia ;
+    :isSonOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II .
+

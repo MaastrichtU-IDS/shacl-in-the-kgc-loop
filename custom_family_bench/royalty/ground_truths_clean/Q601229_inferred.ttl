@@ -1,0 +1,133 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Tatiana_Radziwiłł a :Person,
+        :Woman ;
+    :hasRelation data:Tatiana_Radziwiłł ;
+    :hasSex data:female ;
+    :hasSister data:Tatiana_Radziwiłł ;
+    :isBloodrelationOf data:Tatiana_Radziwiłł ;
+    :isSiblingOf data:Tatiana_Radziwiłł ;
+    :isSisterOf data:Tatiana_Radziwiłł .
+
+data:Marie_Bonaparte a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasRelation data:Marie_Bonaparte,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Marie_Bonaparte ;
+    :hasSon data:Prince_Peter_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isAuntOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Marie_Bonaparte ;
+    :isMotherOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isSiblingOf data:Marie_Bonaparte ;
+    :isSisterOf data:Marie_Bonaparte .
+
+data:Constantine_I_of_Greece a :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece ;
+    :hasBrother data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasParent data:George_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isBrotherOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece ;
+    :isSiblingOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_Peter_of_Greece_and_Denmark .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isAncestorOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isParentOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark .
+
+data:Prince_George_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece ;
+    :hasBrother data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasChild data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasFather data:George_I_of_Greece ;
+    :hasParent data:George_I_of_Greece ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Peter_of_Greece_and_Denmark ;
+    :isAncestorOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isBrotherOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece ;
+    :isFatherOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isParentOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isSiblingOf data:Constantine_I_of_Greece,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSonOf data:George_I_of_Greece ;
+    :isUncleOf data:Prince_Peter_of_Greece_and_Denmark .
+
+data:Prince_Peter_of_Greece_and_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasBrother data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasFather data:Prince_George_of_Greece_and_Denmark ;
+    :hasMother data:Marie_Bonaparte ;
+    :hasParent data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasRelation data:Constantine_I_of_Greece,
+        data:George_I_of_Greece,
+        data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark,
+        data:Prince_Peter_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isChildOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :isSiblingOf data:Prince_Peter_of_Greece_and_Denmark ;
+    :isSonOf data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark .
+

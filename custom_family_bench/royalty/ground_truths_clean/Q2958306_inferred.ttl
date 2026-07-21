@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Michel_dOrléans a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Michel_dOrléans ;
+    :hasChild data:Prince_Charles-Philippe_dOrléans ;
+    :hasRelation data:Prince_Charles-Philippe_dOrléans,
+        data:Prince_Michel_dOrléans ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Charles-Philippe_dOrléans ;
+    :isAncestorOf data:Prince_Charles-Philippe_dOrléans ;
+    :isBloodrelationOf data:Prince_Michel_dOrléans ;
+    :isBrotherOf data:Prince_Michel_dOrléans ;
+    :isFatherOf data:Prince_Charles-Philippe_dOrléans ;
+    :isParentOf data:Prince_Charles-Philippe_dOrléans ;
+    :isSiblingOf data:Prince_Michel_dOrléans ;
+    :isUncleOf data:Prince_Charles-Philippe_dOrléans .
+
+data:Prince_Charles-Philippe_dOrléans a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Michel_dOrléans ;
+    :hasBrother data:Prince_Charles-Philippe_dOrléans ;
+    :hasFather data:Prince_Michel_dOrléans ;
+    :hasParent data:Prince_Michel_dOrléans ;
+    :hasRelation data:Prince_Charles-Philippe_dOrléans,
+        data:Prince_Michel_dOrléans ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Charles-Philippe_dOrléans ;
+    :isBrotherOf data:Prince_Charles-Philippe_dOrléans ;
+    :isChildOf data:Prince_Michel_dOrléans ;
+    :isSiblingOf data:Prince_Charles-Philippe_dOrléans ;
+    :isSonOf data:Prince_Michel_dOrléans .
+

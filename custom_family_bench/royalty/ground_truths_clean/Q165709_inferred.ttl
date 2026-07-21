@@ -1,0 +1,371 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Sarah_Ferguson a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Eugenie_of_York ;
+    :hasDaughter data:Princess_Eugenie_of_York ;
+    :hasRelation data:August_Brooksbank,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson ;
+    :hasSex data:female ;
+    :hasSister data:Sarah_Ferguson ;
+    :isAncestorOf data:August_Brooksbank,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isAuntOf data:Princess_Eugenie_of_York ;
+    :isBloodrelationOf data:Sarah_Ferguson ;
+    :isMotherOf data:Princess_Eugenie_of_York ;
+    :isParentOf data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:Sarah_Ferguson ;
+    :isSisterOf data:Sarah_Ferguson .
+
+data:Jack_Brooksbank a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Jack_Brooksbank ;
+    :hasChild data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :hasRelation data:August_Brooksbank,
+        data:Ernest_Brooksbank,
+        data:Jack_Brooksbank ;
+    :hasSex data:male ;
+    :hasSon data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isAncestorOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isBloodrelationOf data:Jack_Brooksbank ;
+    :isBrotherOf data:Jack_Brooksbank ;
+    :isFatherOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isParentOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isSiblingOf data:Jack_Brooksbank ;
+    :isUncleOf data:August_Brooksbank,
+        data:Ernest_Brooksbank .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Ernest_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :hasSon data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Ernest_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Eugenie_of_York ;
+    :isAuntOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isParentOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Elizabeth_II ;
+    :hasDaughter data:Elizabeth_II ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isAuntOf data:Elizabeth_II ;
+    :isBloodrelationOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isMotherOf data:Elizabeth_II ;
+    :isParentOf data:Elizabeth_II ;
+    :isSiblingOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isSisterOf data:Queen_Elizabeth-_The_Queen_Mother .
+
+data:Charles_III a :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasBrother data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :hasFather data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isBrotherOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isChildOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isSiblingOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isSonOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Princess_Eugenie_of_York .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasChild data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :hasMother data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasParent data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :hasSon data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isAuntOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isChildOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isDaughterOf data:Queen_Elizabeth-_The_Queen_Mother ;
+    :isMotherOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isParentOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Alice_of_Battenberg ;
+    :hasBrother data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasChild data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Ernest_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York ;
+    :hasSex data:male ;
+    :hasSon data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isBloodrelationOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBrotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isChildOf data:Princess_Alice_of_Battenberg ;
+    :isFatherOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isParentOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isSiblingOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isSonOf data:Princess_Alice_of_Battenberg ;
+    :isUncleOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III .
+
+data:August_Brooksbank a :Man,
+        :Person ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Jack_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasBrother data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :hasFather data:Jack_Brooksbank ;
+    :hasMother data:Princess_Eugenie_of_York ;
+    :hasParent data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Jack_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isBrotherOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isChildOf data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isSonOf data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York .
+
+data:Ernest_Brooksbank a :Man,
+        :Person ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Jack_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasBrother data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :hasFather data:Jack_Brooksbank ;
+    :hasMother data:Princess_Eugenie_of_York ;
+    :hasParent data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Jack_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isBrotherOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isChildOf data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isSonOf data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York .
+
+data:Andrew_Mountbatten-Windsor a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasBrother data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :hasChild data:Princess_Eugenie_of_York ;
+    :hasDaughter data:Princess_Eugenie_of_York ;
+    :hasFather data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Charles_III,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:male ;
+    :isAncestorOf data:August_Brooksbank,
+        data:Ernest_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :isBloodrelationOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isBrotherOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isChildOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Princess_Eugenie_of_York ;
+    :isParentOf data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:Andrew_Mountbatten-Windsor,
+        data:Charles_III ;
+    :isSonOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Princess_Eugenie_of_York .
+
+data:Princess_Eugenie_of_York a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasChild data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :hasFather data:Andrew_Mountbatten-Windsor ;
+    :hasMother data:Sarah_Ferguson ;
+    :hasParent data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:August_Brooksbank,
+        data:Elizabeth_II,
+        data:Ernest_Brooksbank,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Eugenie_of_York,
+        data:Queen_Elizabeth-_The_Queen_Mother,
+        data:Sarah_Ferguson ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Eugenie_of_York ;
+    :hasSon data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isAncestorOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isAuntOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isBloodrelationOf data:Princess_Eugenie_of_York ;
+    :isChildOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isDaughterOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isMotherOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isParentOf data:August_Brooksbank,
+        data:Ernest_Brooksbank ;
+    :isSiblingOf data:Princess_Eugenie_of_York ;
+    :isSisterOf data:Princess_Eugenie_of_York .
+

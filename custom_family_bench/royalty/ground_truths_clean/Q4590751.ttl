@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Nikola_of_Yugoslavia a :Person ;
+    :hasParent data:Prince_Paul_of_Yugoslavia,
+        data:Princess_Olga_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Elizabeth_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Grand_Duchess_Elena_Vladimirovna_of_Russia,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Paul_of_Yugoslavia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Olga_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Grand_Duchess_Elena_Vladimirovna_of_Russia,
+        data:Prince_Nicholas_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Grand_Duchess_Elena_Vladimirovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Nicholas_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

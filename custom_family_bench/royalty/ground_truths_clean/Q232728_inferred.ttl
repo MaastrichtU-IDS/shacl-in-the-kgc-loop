@@ -1,0 +1,89 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alexander_of_Greece a :Man,
+        :Person ;
+    :hasBrother data:Alexander_of_Greece ;
+    :hasRelation data:Alexander_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alexander_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece ;
+    :isSiblingOf data:Alexander_of_Greece .
+
+data:George_II_of_Greece a :Man,
+        :Person ;
+    :hasBrother data:George_II_of_Greece ;
+    :hasRelation data:George_II_of_Greece ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_II_of_Greece ;
+    :isBrotherOf data:George_II_of_Greece ;
+    :isSiblingOf data:George_II_of_Greece .
+
+data:Grand_Duke_Paul_Alexandrovich_of_Russia a :Man,
+        :Person ;
+    :hasBrother data:Grand_Duke_Paul_Alexandrovich_of_Russia ;
+    :hasRelation data:Grand_Duke_Paul_Alexandrovich_of_Russia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Grand_Duke_Paul_Alexandrovich_of_Russia ;
+    :isBrotherOf data:Grand_Duke_Paul_Alexandrovich_of_Russia ;
+    :isSiblingOf data:Grand_Duke_Paul_Alexandrovich_of_Russia .
+
+data:George_I_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_I_of_Greece ;
+    :hasChild data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasRelation data:George_I_of_Greece,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:George_I_of_Greece ;
+    :isBrotherOf data:George_I_of_Greece ;
+    :isFatherOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isSiblingOf data:George_I_of_Greece ;
+    :isUncleOf data:Princess_Alexandra_of_Greece_and_Denmark .
+
+data:Olga_Constantinovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasDaughter data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasRelation data:Olga_Constantinovna_of_Russia,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Olga_Constantinovna_of_Russia ;
+    :isAncestorOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isAuntOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Olga_Constantinovna_of_Russia ;
+    :isMotherOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isParentOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isSiblingOf data:Olga_Constantinovna_of_Russia ;
+    :isSisterOf data:Olga_Constantinovna_of_Russia .
+
+data:Princess_Alexandra_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasFather data:George_I_of_Greece ;
+    :hasMother data:Olga_Constantinovna_of_Russia ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasRelation data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isChildOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isDaughterOf data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :isSiblingOf data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Alexandra_of_Greece_and_Denmark .
+

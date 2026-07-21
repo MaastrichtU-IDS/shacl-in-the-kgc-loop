@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este a :Person ;
+    :hasParent data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSex data:male .
+
+data:Princess_Astrid-_Archduchess_of_Austria-Este a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

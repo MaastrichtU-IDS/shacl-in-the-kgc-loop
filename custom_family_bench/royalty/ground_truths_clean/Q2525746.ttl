@@ -1,0 +1,32 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alexandrine_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_III ;
+    :hasSex data:female .
+
+data:Duchess_Elisabeth_Alexandrine_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:female .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Frederick_Francis_III a :Person ;
+    :hasParent data:Frederick_Francis_II ;
+    :hasSex data:male .
+
+data:Princess_Marie_of_Schwarzburg-Rudolstadt a :Person ;
+    :hasSex data:female .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

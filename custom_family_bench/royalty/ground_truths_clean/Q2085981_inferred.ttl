@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Ernest_II-_Count_of_Lippe-Biesterfeld a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasChild data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasDaughter data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasRelation data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasSex data:male ;
+    :isAncestorOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isBloodrelationOf data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :isBrotherOf data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :isFatherOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isParentOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :isUncleOf data:Countess_Adelaide_of_Lippe-Biesterfeld .
+
+data:Countess_Adelaide_of_Lippe-Biesterfeld a :Person,
+        :Woman ;
+    :hasAncestor data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasFather data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasParent data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasRelation data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isBloodrelationOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isChildOf data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSisterOf data:Countess_Adelaide_of_Lippe-Biesterfeld .
+

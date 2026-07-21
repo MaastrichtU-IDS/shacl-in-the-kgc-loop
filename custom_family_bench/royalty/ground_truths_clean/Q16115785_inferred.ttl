@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Irakli_Bagration_of_Mukhrani a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Irakli_Bagration_of_Mukhrani ;
+    :hasChild data:Mariam_de_Bagration ;
+    :hasDaughter data:Mariam_de_Bagration ;
+    :hasRelation data:Irakli_Bagration_of_Mukhrani,
+        data:Mariam_de_Bagration ;
+    :hasSex data:male ;
+    :isAncestorOf data:Mariam_de_Bagration ;
+    :isBloodrelationOf data:Irakli_Bagration_of_Mukhrani ;
+    :isBrotherOf data:Irakli_Bagration_of_Mukhrani ;
+    :isFatherOf data:Mariam_de_Bagration ;
+    :isParentOf data:Mariam_de_Bagration ;
+    :isSiblingOf data:Irakli_Bagration_of_Mukhrani ;
+    :isUncleOf data:Mariam_de_Bagration .
+
+data:Mariam_de_Bagration a :Person,
+        :Woman ;
+    :hasAncestor data:Irakli_Bagration_of_Mukhrani ;
+    :hasFather data:Irakli_Bagration_of_Mukhrani ;
+    :hasParent data:Irakli_Bagration_of_Mukhrani ;
+    :hasRelation data:Irakli_Bagration_of_Mukhrani,
+        data:Mariam_de_Bagration ;
+    :hasSex data:female ;
+    :hasSister data:Mariam_de_Bagration ;
+    :isBloodrelationOf data:Mariam_de_Bagration ;
+    :isChildOf data:Irakli_Bagration_of_Mukhrani ;
+    :isDaughterOf data:Irakli_Bagration_of_Mukhrani ;
+    :isSiblingOf data:Mariam_de_Bagration ;
+    :isSisterOf data:Mariam_de_Bagration .
+

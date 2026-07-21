@@ -1,0 +1,43 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Georg_Wilhelm_of_Hanover a :Person ;
+    :hasParent data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Viktoria_Luise_of_Prussia ;
+    :hasSex data:male .
+
+data:Queen_Sofía_of_Spain a :Person ;
+    :hasParent data:Frederica_of_Hanover ;
+    :hasSex data:female .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Person ;
+    :hasSex data:female .
+
+data:Frederica_of_Hanover a :Person ;
+    :hasParent data:Ernst_August-_Duke_of_Brunswick,
+        data:Princess_Viktoria_Luise_of_Prussia ;
+    :hasSex data:female .
+
+data:Frederick_III-_German_Emperor a :Person ;
+    :hasSex data:male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:Wilhelm_II a :Person ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:Ernst_August-_Duke_of_Brunswick a :Person ;
+    :hasSex data:male .
+
+data:Princess_Viktoria_Luise_of_Prussia a :Person ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

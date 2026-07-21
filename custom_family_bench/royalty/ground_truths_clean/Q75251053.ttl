@@ -1,0 +1,45 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Katherine_Bowes-Lyon a :Person ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasSex data:female .
+
+data:Lady_Elizabeth_Shakerley a :Person ;
+    :hasParent data:Princess_Anne_of_Denmark ;
+    :hasSex data:female .
+
+data:Nerissa_Bowes-Lyon a :Person ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasSex data:female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasParent data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:female .
+
+data:Princess_Anne_of_Denmark a :Person ;
+    :hasParent data:Fenella_Hepburn-Stuart-Forbes-Trefusis,
+        data:John_Bowes-Lyon ;
+    :hasSex data:female .
+
+data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne a :Person ;
+    :hasSex data:female .
+
+data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:Fenella_Hepburn-Stuart-Forbes-Trefusis a :Person ;
+    :hasSex data:female .
+
+data:John_Bowes-Lyon a :Person ;
+    :hasParent data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne,
+        data:Claude_Bowes-Lyon-_14th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:male .
+
+data:female a :Female .
+

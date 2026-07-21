@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Samuel_Chatto a :Person ;
+    :hasParent data:Daniel_Chatto,
+        data:Lady_Sarah_Chatto ;
+    :hasSex data:male .
+
+data:Daniel_Chatto a :Person ;
+    :hasSex data:male .
+
+data:Lady_Sarah_Chatto a :Person ;
+    :hasParent data:Princess_Margaret-_Countess_of_Snowdon ;
+    :hasSex data:female .
+
+data:Princess_Margaret-_Countess_of_Snowdon a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

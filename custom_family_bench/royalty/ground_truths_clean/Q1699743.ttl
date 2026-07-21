@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:John_Dalrymple-_14th_Earl_of_Stair a :Person ;
+    :hasParent data:Davina_Bowes-Lyon ;
+    :hasSex data:male .
+
+data:Davina_Bowes-Lyon a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

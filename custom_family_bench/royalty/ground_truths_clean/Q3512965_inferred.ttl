@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Duke_Johann_of_Oldenburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Duke_Johann_of_Oldenburg ;
+    :hasChild data:Eilika_Duchess_of_Oldenburg ;
+    :hasDaughter data:Eilika_Duchess_of_Oldenburg ;
+    :hasRelation data:Duke_Johann_of_Oldenburg,
+        data:Eilika_Duchess_of_Oldenburg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Eilika_Duchess_of_Oldenburg ;
+    :isBloodrelationOf data:Duke_Johann_of_Oldenburg ;
+    :isBrotherOf data:Duke_Johann_of_Oldenburg ;
+    :isFatherOf data:Eilika_Duchess_of_Oldenburg ;
+    :isParentOf data:Eilika_Duchess_of_Oldenburg ;
+    :isSiblingOf data:Duke_Johann_of_Oldenburg ;
+    :isUncleOf data:Eilika_Duchess_of_Oldenburg .
+
+data:Eilika_Duchess_of_Oldenburg a :Person,
+        :Woman ;
+    :hasAncestor data:Duke_Johann_of_Oldenburg ;
+    :hasFather data:Duke_Johann_of_Oldenburg ;
+    :hasParent data:Duke_Johann_of_Oldenburg ;
+    :hasRelation data:Duke_Johann_of_Oldenburg,
+        data:Eilika_Duchess_of_Oldenburg ;
+    :hasSex data:female ;
+    :hasSister data:Eilika_Duchess_of_Oldenburg ;
+    :isBloodrelationOf data:Eilika_Duchess_of_Oldenburg ;
+    :isChildOf data:Duke_Johann_of_Oldenburg ;
+    :isDaughterOf data:Duke_Johann_of_Oldenburg ;
+    :isSiblingOf data:Eilika_Duchess_of_Oldenburg ;
+    :isSisterOf data:Eilika_Duchess_of_Oldenburg .
+

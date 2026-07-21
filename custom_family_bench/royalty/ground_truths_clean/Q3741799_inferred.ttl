@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Julia_Ogilvy a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Flora_Vesterberg ;
+    :hasDaughter data:Flora_Vesterberg ;
+    :hasRelation data:Flora_Vesterberg,
+        data:Julia_Ogilvy ;
+    :hasSex data:female ;
+    :hasSister data:Julia_Ogilvy ;
+    :isAncestorOf data:Flora_Vesterberg ;
+    :isAuntOf data:Flora_Vesterberg ;
+    :isBloodrelationOf data:Julia_Ogilvy ;
+    :isMotherOf data:Flora_Vesterberg ;
+    :isParentOf data:Flora_Vesterberg ;
+    :isSiblingOf data:Julia_Ogilvy ;
+    :isSisterOf data:Julia_Ogilvy .
+
+data:Flora_Vesterberg a :Person,
+        :Woman ;
+    :hasAncestor data:Julia_Ogilvy ;
+    :hasMother data:Julia_Ogilvy ;
+    :hasParent data:Julia_Ogilvy ;
+    :hasRelation data:Flora_Vesterberg,
+        data:Julia_Ogilvy ;
+    :hasSex data:female ;
+    :hasSister data:Flora_Vesterberg ;
+    :isBloodrelationOf data:Flora_Vesterberg ;
+    :isChildOf data:Julia_Ogilvy ;
+    :isDaughterOf data:Julia_Ogilvy ;
+    :isSiblingOf data:Flora_Vesterberg ;
+    :isSisterOf data:Flora_Vesterberg .
+

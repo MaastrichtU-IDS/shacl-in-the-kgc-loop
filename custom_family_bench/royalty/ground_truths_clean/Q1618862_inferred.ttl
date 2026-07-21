@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Hilmar_Bussche-Haddenhausen a :Man,
+        :Person ;
+    :hasBrother data:Hilmar_Bussche-Haddenhausen ;
+    :hasRelation data:Hilmar_Bussche-Haddenhausen ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Hilmar_Bussche-Haddenhausen ;
+    :isBrotherOf data:Hilmar_Bussche-Haddenhausen ;
+    :isSiblingOf data:Hilmar_Bussche-Haddenhausen .
+

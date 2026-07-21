@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:Princess_Johanna_of_Hesse_and_by_Rhine a :Person ;
+    :hasParent data:Georg_Donatus-_Hereditary_Grand_Duke_of_Hesse,
+        data:Princess_Cecilie_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Georg_Donatus-_Hereditary_Grand_Duke_of_Hesse a :Person ;
+    :hasSex data:male .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Princess_Cecilie_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female .
+
+data:Prince_Andrew_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

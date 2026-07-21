@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:John_Elphinstone-_17th_Lord_Elphinstone a :Person ;
+    :hasParent data:Mary_Elphinstone-_Lady_Elphinstone,
+        data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:male .
+
+data:Margaret_Rhodes a :Person ;
+    :hasParent data:Sidney_Elphinstone-_16th_Lord_Elphinstone ;
+    :hasSex data:female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Mary_Elphinstone-_Lady_Elphinstone a :Person ;
+    :hasSex data:female .
+
+data:Sidney_Elphinstone-_16th_Lord_Elphinstone a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

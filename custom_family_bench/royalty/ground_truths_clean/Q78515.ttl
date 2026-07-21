@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Baroness_Francesca_Thyssen-Bornemisza a :Person ;
+    :hasSex data:female .
+
+data:Karl_von_Habsburg a :Person ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasSex data:male .
+
+data:Otto_von_Habsburg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,84 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Prince_Aimone-_4th_Duke_of_Aosta a :Man,
+        :Person ;
+    :hasBrother data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Aimone-_4th_Duke_of_Aosta .
+
+data:Princess_Isabelle_dOrléans a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+
+data:Isabelle_of_Orléans-Braganza a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Claude_dOrléans ;
+    :hasDaughter data:Princess_Claude_dOrléans ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Princess_Claude_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Isabelle_of_Orléans-Braganza ;
+    :isAncestorOf data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Princess_Claude_dOrléans ;
+    :isAuntOf data:Princess_Claude_dOrléans ;
+    :isBloodrelationOf data:Isabelle_of_Orléans-Braganza ;
+    :isMotherOf data:Princess_Claude_dOrléans ;
+    :isParentOf data:Princess_Claude_dOrléans ;
+    :isSiblingOf data:Isabelle_of_Orléans-Braganza ;
+    :isSisterOf data:Isabelle_of_Orléans-Braganza .
+
+data:Prince_Aimone-_6th_Duke_of_Aosta a :Man,
+        :Person ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza,
+        data:Princess_Claude_dOrléans ;
+    :hasBrother data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasMother data:Princess_Claude_dOrléans ;
+    :hasParent data:Princess_Claude_dOrléans ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Princess_Claude_dOrléans ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isChildOf data:Princess_Claude_dOrléans ;
+    :isSiblingOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isSonOf data:Princess_Claude_dOrléans .
+
+data:Princess_Claude_dOrléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza ;
+    :hasChild data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasMother data:Isabelle_of_Orléans-Braganza ;
+    :hasParent data:Isabelle_of_Orléans-Braganza ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Princess_Claude_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Claude_dOrléans ;
+    :hasSon data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isAncestorOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isAuntOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isBloodrelationOf data:Princess_Claude_dOrléans ;
+    :isChildOf data:Isabelle_of_Orléans-Braganza ;
+    :isDaughterOf data:Isabelle_of_Orléans-Braganza ;
+    :isMotherOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isParentOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isSiblingOf data:Princess_Claude_dOrléans ;
+    :isSisterOf data:Princess_Claude_dOrléans .
+

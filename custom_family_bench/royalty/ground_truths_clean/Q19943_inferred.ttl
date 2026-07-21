@@ -1,0 +1,451 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Iñaki_Urdangarin a :Man,
+        :Person ;
+    :hasBrother data:Iñaki_Urdangarin ;
+    :hasRelation data:Iñaki_Urdangarin ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Iñaki_Urdangarin ;
+    :isBrotherOf data:Iñaki_Urdangarin ;
+    :isSiblingOf data:Iñaki_Urdangarin .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Frederica_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Frederica_of_Hanover ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isAuntOf data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Frederica_of_Hanover ;
+    :isMotherOf data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Frederica_of_Hanover ;
+    :isSisterOf data:Frederica_of_Hanover .
+
+data:Paul_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul_of_Greece ;
+    :hasChild data:Queen_Sofía_of_Spain ;
+    :hasDaughter data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isBloodrelationOf data:Paul_of_Greece ;
+    :isBrotherOf data:Paul_of_Greece ;
+    :isFatherOf data:Queen_Sofía_of_Spain ;
+    :isParentOf data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Paul_of_Greece ;
+    :isUncleOf data:Queen_Sofía_of_Spain .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Juan-_Count_of_Barcelona .
+
+data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasDaughter data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasSon data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isAuntOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isMotherOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isSisterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona .
+
+data:Infanta_Sofía_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasFather data:Felipe_VI_of_Spain ;
+    :hasParent data:Felipe_VI_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Infanta_Sofía_of_Spain ;
+    :isChildOf data:Felipe_VI_of_Spain ;
+    :isDaughterOf data:Felipe_VI_of_Spain ;
+    :isSiblingOf data:Infanta_Sofía_of_Spain ;
+    :isSisterOf data:Infanta_Sofía_of_Spain .
+
+data:Infanta_Pilar-_Duchess_of_Badajoz a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz ;
+    :isAuntOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBloodrelationOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isDaughterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSisterOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain .
+
+data:Infanta_Margarita-_Duchess_of_Soria a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz ;
+    :isAuntOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBloodrelationOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isDaughterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSisterOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain .
+
+data:Queen_Sofía_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_Cristina_of_Spain ;
+    :hasFather data:Paul_of_Greece ;
+    :hasMother data:Frederica_of_Hanover ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain ;
+    :isAuntOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBloodrelationOf data:Queen_Sofía_of_Spain ;
+    :isChildOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isDaughterOf data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :isMotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSiblingOf data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Queen_Sofía_of_Spain .
+
+data:Infante_Juan-_Count_of_Barcelona a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Juan-_Count_of_Barcelona ;
+    :hasChild data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasDaughter data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII ;
+    :isFatherOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII ;
+    :isUncleOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain .
+
+data:Infanta_Cristina_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Frederica_of_Hanover,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Cristina_of_Spain ;
+    :isAuntOf data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isDaughterOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSisterOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain .
+
+data:Felipe_VI_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Frederica_of_Hanover,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasChild data:Infanta_Sofía_of_Spain ;
+    :hasDaughter data:Infanta_Sofía_of_Spain ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Frederica_of_Hanover,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Paul_of_Greece,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Cristina_of_Spain ;
+    :isAncestorOf data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isBrotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isFatherOf data:Infanta_Sofía_of_Spain ;
+    :isParentOf data:Infanta_Sofía_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSonOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isUncleOf data:Infanta_Sofía_of_Spain .
+
+data:Juan_Carlos_I_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_Cristina_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Infanta_Sofía_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain,
+        data:Infanta_Sofía_of_Spain ;
+    :isBloodrelationOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isFatherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain ;
+    :isSiblingOf data:Infanta_Margarita-_Duchess_of_Soria,
+        data:Infanta_Pilar-_Duchess_of_Badajoz,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isUncleOf data:Felipe_VI_of_Spain,
+        data:Infanta_Cristina_of_Spain .
+

@@ -1,0 +1,33 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Grand_Duke_George_Mikhailovich_of_Russia a :Person ;
+    :hasParent data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasSex data:male .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Person ;
+    :hasSex data:female .
+
+data:Grand_Duchess_Maria_Vladimirovna_of_Russia a :Person ;
+    :hasParent data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasSex data:female .
+
+data:Prince_Franz_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasSex data:male .
+
+data:Prince_Karl_Franz_of_Prussia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Henriette_of_Schönaich-Carolath a :Person ;
+    :hasSex data:female .
+
+data:Princess_Leonida_Bagration_of_Mukhrani a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

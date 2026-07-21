@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Luís_de_Orléans_e_Bragança a :Man,
+        :Person ;
+    :hasBrother data:Luís_de_Orléans_e_Bragança ;
+    :hasRelation data:Luís_de_Orléans_e_Bragança ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Luís_de_Orléans_e_Bragança ;
+    :isBrotherOf data:Luís_de_Orléans_e_Bragança ;
+    :isSiblingOf data:Luís_de_Orléans_e_Bragança .
+
+data:Prince_Alfonso-_Count_of_Caserta a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Alfonso-_Count_of_Caserta ;
+    :hasChild data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :hasDaughter data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :hasRelation data:Prince_Alfonso-_Count_of_Caserta,
+        data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isBloodrelationOf data:Prince_Alfonso-_Count_of_Caserta ;
+    :isBrotherOf data:Prince_Alfonso-_Count_of_Caserta ;
+    :isFatherOf data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isParentOf data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isSiblingOf data:Prince_Alfonso-_Count_of_Caserta ;
+    :isUncleOf data:Princess_Maria_Pia_of_the_Two_Sicilies .
+
+data:Princess_Maria_Pia_of_the_Two_Sicilies a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Alfonso-_Count_of_Caserta ;
+    :hasFather data:Prince_Alfonso-_Count_of_Caserta ;
+    :hasParent data:Prince_Alfonso-_Count_of_Caserta ;
+    :hasRelation data:Prince_Alfonso-_Count_of_Caserta,
+        data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isBloodrelationOf data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isChildOf data:Prince_Alfonso-_Count_of_Caserta ;
+    :isDaughterOf data:Prince_Alfonso-_Count_of_Caserta ;
+    :isSiblingOf data:Princess_Maria_Pia_of_the_Two_Sicilies ;
+    :isSisterOf data:Princess_Maria_Pia_of_the_Two_Sicilies .
+

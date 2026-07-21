@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Rafael_de_Orléans-Bragança a :Person ;
+    :hasParent data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :hasSex data:male .
+
+data:Antônio_de_Orleans_e_Bragança a :Person ;
+    :hasSex data:male .
+
+data:Princess_Christine_of_Ligne a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

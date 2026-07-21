@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Gaston_dOrléans a :Person ;
+    :hasParent data:Prince_Jean_dOrléans ;
+    :hasSex data:male .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person ;
+    :hasParent data:Prince_Henri_dOrléans_1 ;
+    :hasSex data:female .
+
+data:Prince_Henri_dOrléans a :Person ;
+    :hasSex data:male .
+
+data:Prince_Jean_dOrléans a :Person ;
+    :hasParent data:Prince_Henri_dOrléans_1 ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Prince_Henri_dOrléans_1 a :Person ;
+    :hasParent data:Prince_Henri_dOrléans ;
+    :hasSex data:male .
+
+data:male a :Male .
+

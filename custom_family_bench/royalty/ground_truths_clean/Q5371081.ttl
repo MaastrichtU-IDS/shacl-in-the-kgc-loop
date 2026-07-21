@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duchess_Eilika_of_Oldenburg a :Person ;
+    :hasSex data:female .
+
+data:Emich-_7th_Prince_of_Leiningen a :Person ;
+    :hasParent data:Grand_Duchess_Maria_Kirillovna_of_Russia ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Maria_Kirillovna_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Kirill_Vladimirovich_of_Russia,
+        data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female .
+
+data:Grand_Duke_Kirill_Vladimirovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

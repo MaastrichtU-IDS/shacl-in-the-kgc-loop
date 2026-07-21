@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_Gilman a :Man,
+        :Person ;
+    :hasBrother data:George_Gilman ;
+    :hasRelation data:George_Gilman ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Gilman ;
+    :isBrotherOf data:George_Gilman ;
+    :isSiblingOf data:George_Gilman .
+
+data:Birgitte-_Duchess_of_Gloucester a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Rose_Windsor ;
+    :hasDaughter data:Lady_Rose_Windsor ;
+    :hasRelation data:Birgitte-_Duchess_of_Gloucester,
+        data:Lady_Rose_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:female ;
+    :hasSister data:Birgitte-_Duchess_of_Gloucester ;
+    :isAncestorOf data:Lady_Rose_Windsor ;
+    :isAuntOf data:Lady_Rose_Windsor ;
+    :isBloodrelationOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isMotherOf data:Lady_Rose_Windsor ;
+    :isParentOf data:Lady_Rose_Windsor ;
+    :isSiblingOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isSisterOf data:Birgitte-_Duchess_of_Gloucester .
+
+data:Prince_Richard-_Duke_of_Gloucester a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasChild data:Lady_Rose_Windsor ;
+    :hasDaughter data:Lady_Rose_Windsor ;
+    :hasRelation data:Birgitte-_Duchess_of_Gloucester,
+        data:Lady_Rose_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:male ;
+    :isAncestorOf data:Lady_Rose_Windsor ;
+    :isBloodrelationOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isBrotherOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isFatherOf data:Lady_Rose_Windsor ;
+    :isParentOf data:Lady_Rose_Windsor ;
+    :isSiblingOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isUncleOf data:Lady_Rose_Windsor .
+
+data:Lady_Rose_Windsor a :Person,
+        :Woman ;
+    :hasAncestor data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasFather data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasMother data:Birgitte-_Duchess_of_Gloucester ;
+    :hasParent data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasRelation data:Birgitte-_Duchess_of_Gloucester,
+        data:Lady_Rose_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Rose_Windsor ;
+    :isBloodrelationOf data:Lady_Rose_Windsor ;
+    :isChildOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isDaughterOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isSiblingOf data:Lady_Rose_Windsor ;
+    :isSisterOf data:Lady_Rose_Windsor .
+

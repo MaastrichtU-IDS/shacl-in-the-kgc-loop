@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Amélie_of_Orléans a :Person,
+        :Woman ;
+    :hasRelation data:Amélie_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Amélie_of_Orléans ;
+    :isBloodrelationOf data:Amélie_of_Orléans ;
+    :isSiblingOf data:Amélie_of_Orléans ;
+    :isSisterOf data:Amélie_of_Orléans .
+
+data:Prince_Philippe-_Duke_of_Orléans a :Man,
+        :Person ;
+    :hasBrother data:Prince_Philippe-_Duke_of_Orléans ;
+    :hasRelation data:Prince_Philippe-_Duke_of_Orléans ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Philippe-_Duke_of_Orléans ;
+    :isBrotherOf data:Prince_Philippe-_Duke_of_Orléans ;
+    :isSiblingOf data:Prince_Philippe-_Duke_of_Orléans .
+
+data:Princess_Isabelle_dOrléans a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+

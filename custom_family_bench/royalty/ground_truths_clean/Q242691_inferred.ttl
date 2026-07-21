@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Christian_X_of_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Christian_X_of_Denmark ;
+    :hasChild data:Frederik_IX_of_Denmark ;
+    :hasRelation data:Christian_X_of_Denmark,
+        data:Frederik_IX_of_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Frederik_IX_of_Denmark ;
+    :isAncestorOf data:Frederik_IX_of_Denmark ;
+    :isBloodrelationOf data:Christian_X_of_Denmark ;
+    :isBrotherOf data:Christian_X_of_Denmark ;
+    :isFatherOf data:Frederik_IX_of_Denmark ;
+    :isParentOf data:Frederik_IX_of_Denmark ;
+    :isSiblingOf data:Christian_X_of_Denmark ;
+    :isUncleOf data:Frederik_IX_of_Denmark .
+
+data:Princess_Caroline-Mathilde_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Elisabeth_of_Denmark ;
+    :hasDaughter data:Princess_Elisabeth_of_Denmark ;
+    :hasRelation data:Princess_Caroline-Mathilde_of_Denmark,
+        data:Princess_Elisabeth_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isAncestorOf data:Princess_Elisabeth_of_Denmark ;
+    :isAuntOf data:Princess_Elisabeth_of_Denmark ;
+    :isBloodrelationOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isMotherOf data:Princess_Elisabeth_of_Denmark ;
+    :isParentOf data:Princess_Elisabeth_of_Denmark ;
+    :isSiblingOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isSisterOf data:Princess_Caroline-Mathilde_of_Denmark .
+
+data:Frederik_IX_of_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:Christian_X_of_Denmark ;
+    :hasBrother data:Frederik_IX_of_Denmark ;
+    :hasFather data:Christian_X_of_Denmark ;
+    :hasParent data:Christian_X_of_Denmark ;
+    :hasRelation data:Christian_X_of_Denmark,
+        data:Frederik_IX_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederik_IX_of_Denmark ;
+    :isBrotherOf data:Frederik_IX_of_Denmark ;
+    :isChildOf data:Christian_X_of_Denmark ;
+    :isSiblingOf data:Frederik_IX_of_Denmark ;
+    :isSonOf data:Christian_X_of_Denmark .
+
+data:Princess_Elisabeth_of_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasMother data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasParent data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasRelation data:Princess_Caroline-Mathilde_of_Denmark,
+        data:Princess_Elisabeth_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Elisabeth_of_Denmark ;
+    :isBloodrelationOf data:Princess_Elisabeth_of_Denmark ;
+    :isChildOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isDaughterOf data:Princess_Caroline-Mathilde_of_Denmark ;
+    :isSiblingOf data:Princess_Elisabeth_of_Denmark ;
+    :isSisterOf data:Princess_Elisabeth_of_Denmark .
+

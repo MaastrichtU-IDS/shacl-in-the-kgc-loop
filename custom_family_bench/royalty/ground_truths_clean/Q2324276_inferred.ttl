@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Chantal-_Duchess_of_Castro a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Chantal-_Duchess_of_Castro ;
+    :isBloodrelationOf data:Princess_Chantal-_Duchess_of_Castro ;
+    :isSiblingOf data:Princess_Chantal-_Duchess_of_Castro ;
+    :isSisterOf data:Princess_Chantal-_Duchess_of_Castro .
+
+data:Countess_Maria_Carolina_Zamoyska a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasRelation data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Maria_Carolina_Zamoyska ;
+    :hasSon data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isAncestorOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isAuntOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isBloodrelationOf data:Countess_Maria_Carolina_Zamoyska ;
+    :isMotherOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isParentOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isSiblingOf data:Countess_Maria_Carolina_Zamoyska ;
+    :isSisterOf data:Countess_Maria_Carolina_Zamoyska .
+
+data:Prince_Ranieri-_Duke_of_Castro a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasChild data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasRelation data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isAncestorOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isBloodrelationOf data:Prince_Ranieri-_Duke_of_Castro ;
+    :isBrotherOf data:Prince_Ranieri-_Duke_of_Castro ;
+    :isFatherOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isParentOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isSiblingOf data:Prince_Ranieri-_Duke_of_Castro ;
+    :isUncleOf data:Prince_Ferdinando-_Duke_of_Castro .
+
+data:Prince_Ferdinando-_Duke_of_Castro a :Man,
+        :Person ;
+    :hasAncestor data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasBrother data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasFather data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasMother data:Countess_Maria_Carolina_Zamoyska ;
+    :hasParent data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasRelation data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isBrotherOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isChildOf data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ranieri-_Duke_of_Castro ;
+    :isSiblingOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isSonOf data:Countess_Maria_Carolina_Zamoyska,
+        data:Prince_Ranieri-_Duke_of_Castro .
+

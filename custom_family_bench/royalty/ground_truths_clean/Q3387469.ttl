@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Person ;
+    :hasParent data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasSex data:male .
+
+data:María_de_las_Mercedes-_Princess_of_Asturias a :Person ;
+    :hasSex data:female .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Person ;
+    :hasSex data:male .
+
+data:Prince_Pedro-_Duke_of_Calabria a :Person ;
+    :hasParent data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasSex data:male .
+
+data:Sofía_Landaluce_y_Melgarejo a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

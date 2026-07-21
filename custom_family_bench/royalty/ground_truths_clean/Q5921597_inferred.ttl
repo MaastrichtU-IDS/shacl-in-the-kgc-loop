@@ -1,0 +1,234 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Autumn_Phillips a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Isla_Phillips ;
+    :hasDaughter data:Isla_Phillips ;
+    :hasRelation data:Autumn_Phillips,
+        data:Isla_Phillips,
+        data:Peter_Phillips ;
+    :hasSex data:female ;
+    :hasSister data:Autumn_Phillips ;
+    :isAncestorOf data:Isla_Phillips ;
+    :isAuntOf data:Isla_Phillips ;
+    :isBloodrelationOf data:Autumn_Phillips ;
+    :isMotherOf data:Isla_Phillips ;
+    :isParentOf data:Isla_Phillips ;
+    :isSiblingOf data:Autumn_Phillips ;
+    :isSisterOf data:Autumn_Phillips .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Anne-_Princess_Royal ;
+    :hasDaughter data:Anne-_Princess_Royal ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :isAncestorOf data:Anne-_Princess_Royal,
+        data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isAuntOf data:Anne-_Princess_Royal ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Anne-_Princess_Royal ;
+    :isParentOf data:Anne-_Princess_Royal ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasChild data:Anne-_Princess_Royal ;
+    :hasDaughter data:Anne-_Princess_Royal ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :isAncestorOf data:Anne-_Princess_Royal,
+        data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isBloodrelationOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBrotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Anne-_Princess_Royal ;
+    :isParentOf data:Anne-_Princess_Royal ;
+    :isSiblingOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Anne-_Princess_Royal .
+
+data:Mark_Phillips a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Mark_Phillips ;
+    :hasChild data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :hasDaughter data:Zara_Tindall ;
+    :hasRelation data:Isla_Phillips,
+        data:Mark_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :hasSon data:Peter_Phillips ;
+    :isAncestorOf data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isBloodrelationOf data:Mark_Phillips ;
+    :isBrotherOf data:Mark_Phillips ;
+    :isFatherOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isParentOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isSiblingOf data:Mark_Phillips ;
+    :isUncleOf data:Peter_Phillips,
+        data:Zara_Tindall .
+
+data:Isla_Phillips a :Person,
+        :Woman ;
+    :hasAncestor data:Anne-_Princess_Royal,
+        data:Autumn_Phillips,
+        data:Elizabeth_II,
+        data:Mark_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasFather data:Peter_Phillips ;
+    :hasMother data:Autumn_Phillips ;
+    :hasParent data:Autumn_Phillips,
+        data:Peter_Phillips ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Autumn_Phillips,
+        data:Elizabeth_II,
+        data:Isla_Phillips,
+        data:Mark_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:female ;
+    :hasSister data:Isla_Phillips ;
+    :isBloodrelationOf data:Isla_Phillips ;
+    :isChildOf data:Autumn_Phillips,
+        data:Peter_Phillips ;
+    :isDaughterOf data:Autumn_Phillips,
+        data:Peter_Phillips ;
+    :isSiblingOf data:Isla_Phillips ;
+    :isSisterOf data:Isla_Phillips .
+
+data:Zara_Tindall a :Person,
+        :Woman ;
+    :hasAncestor data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Mark_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Peter_Phillips ;
+    :hasFather data:Mark_Phillips ;
+    :hasMother data:Anne-_Princess_Royal ;
+    :hasParent data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Mark_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Zara_Tindall ;
+    :isAuntOf data:Isla_Phillips ;
+    :isBloodrelationOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isChildOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isDaughterOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isSiblingOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isSisterOf data:Peter_Phillips,
+        data:Zara_Tindall .
+
+data:Anne-_Princess_Royal a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasChild data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :hasDaughter data:Zara_Tindall ;
+    :hasFather data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Zara_Tindall ;
+    :hasSex data:female ;
+    :hasSister data:Anne-_Princess_Royal ;
+    :hasSon data:Peter_Phillips ;
+    :isAncestorOf data:Isla_Phillips,
+        data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isAuntOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isBloodrelationOf data:Anne-_Princess_Royal ;
+    :isChildOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isDaughterOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isMotherOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isParentOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isSiblingOf data:Anne-_Princess_Royal ;
+    :isSisterOf data:Anne-_Princess_Royal .
+
+data:Peter_Phillips a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Anne-_Princess_Royal,
+        data:Elizabeth_II,
+        data:Mark_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Peter_Phillips ;
+    :hasChild data:Isla_Phillips ;
+    :hasDaughter data:Isla_Phillips ;
+    :hasFather data:Mark_Phillips ;
+    :hasMother data:Anne-_Princess_Royal ;
+    :hasParent data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :hasRelation data:Anne-_Princess_Royal,
+        data:Autumn_Phillips,
+        data:Elizabeth_II,
+        data:Isla_Phillips,
+        data:Mark_Phillips,
+        data:Peter_Phillips,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Zara_Tindall ;
+    :hasSex data:male ;
+    :hasSister data:Zara_Tindall ;
+    :isAncestorOf data:Isla_Phillips ;
+    :isBloodrelationOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isBrotherOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isChildOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isFatherOf data:Isla_Phillips ;
+    :isParentOf data:Isla_Phillips ;
+    :isSiblingOf data:Peter_Phillips,
+        data:Zara_Tindall ;
+    :isSonOf data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :isUncleOf data:Isla_Phillips .
+

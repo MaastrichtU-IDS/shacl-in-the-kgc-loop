@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Henry_of_Prussia_1 a :Person ;
+    :hasParent data:Prince_Henry_of_Prussia,
+        data:Princess_Irene_of_Hesse_and_by_Rhine ;
+    :hasSex data:male .
+
+data:Frederick_III-_German_Emperor a :Person ;
+    :hasSex data:male .
+
+data:Prince_Henry_of_Prussia a :Person ;
+    :hasParent data:Frederick_III-_German_Emperor ;
+    :hasSex data:male .
+
+data:Princess_Irene_of_Hesse_and_by_Rhine a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

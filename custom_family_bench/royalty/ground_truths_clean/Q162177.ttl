@@ -1,0 +1,67 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alexander_of_Greece a :Person ;
+    :hasParent data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :hasSex data:male .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasParent data:Paul_of_Greece ;
+    :hasSex data:male .
+
+data:George_II_of_Greece a :Person ;
+    :hasParent data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :hasSex data:male .
+
+data:Michael_I_of_Romania a :Person ;
+    :hasParent data:Carol_II_of_Romania,
+        data:Helen_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasSex data:female .
+
+data:Princess_Maria_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:female .
+
+data:Queen_Anne_of_Romania a :Person ;
+    :hasSex data:female .
+
+data:Wilhelm_II a :Person ;
+    :hasSex data:male .
+
+data:Carol_II_of_Romania a :Person ;
+    :hasSex data:male .
+
+data:Helen_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :hasSex data:female .
+
+data:Paul_of_Greece a :Person ;
+    :hasParent data:Constantine_I_of_Greece,
+        data:Sophia_of_Prussia ;
+    :hasSex data:male .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:Sophia_of_Prussia a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

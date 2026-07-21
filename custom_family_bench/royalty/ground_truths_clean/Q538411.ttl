@@ -1,0 +1,32 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Amélie_of_Orléans a :Person ;
+    :hasSex data:female .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Person ;
+    :hasSex data:male .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person ;
+    :hasParent data:Prince_Henri_dOrléans_1 ;
+    :hasSex data:female .
+
+data:Isabelle_of_Orléans-Braganza a :Person ;
+    :hasSex data:female .
+
+data:Prince_Henri_dOrléans a :Person ;
+    :hasParent data:Princess_Isabelle_dOrléans ;
+    :hasSex data:male .
+
+data:Prince_Henri_dOrléans_1 a :Person ;
+    :hasParent data:Isabelle_of_Orléans-Braganza,
+        data:Prince_Henri_dOrléans ;
+    :hasSex data:male .
+
+data:Princess_Isabelle_dOrléans a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

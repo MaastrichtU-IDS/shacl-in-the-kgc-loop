@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Timothy_Colman a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Timothy_Colman ;
+    :hasChild data:Sarah_Troughton ;
+    :hasDaughter data:Sarah_Troughton ;
+    :hasRelation data:Sarah_Troughton,
+        data:Timothy_Colman ;
+    :hasSex data:male ;
+    :isAncestorOf data:Sarah_Troughton ;
+    :isBloodrelationOf data:Timothy_Colman ;
+    :isBrotherOf data:Timothy_Colman ;
+    :isFatherOf data:Sarah_Troughton ;
+    :isParentOf data:Sarah_Troughton ;
+    :isSiblingOf data:Timothy_Colman ;
+    :isUncleOf data:Sarah_Troughton .
+
+data:Sarah_Troughton a :Person,
+        :Woman ;
+    :hasAncestor data:Timothy_Colman ;
+    :hasFather data:Timothy_Colman ;
+    :hasParent data:Timothy_Colman ;
+    :hasRelation data:Sarah_Troughton,
+        data:Timothy_Colman ;
+    :hasSex data:female ;
+    :hasSister data:Sarah_Troughton ;
+    :isBloodrelationOf data:Sarah_Troughton ;
+    :isChildOf data:Timothy_Colman ;
+    :isDaughterOf data:Timothy_Colman ;
+    :isSiblingOf data:Sarah_Troughton ;
+    :isSisterOf data:Sarah_Troughton .
+

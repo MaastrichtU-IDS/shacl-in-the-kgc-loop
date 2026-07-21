@@ -1,0 +1,91 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Grand_Duke_Vladimir_Alexandrovich_of_Russia a :Man,
+        :Person ;
+    :hasBrother data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :hasRelation data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :isBrotherOf data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :isSiblingOf data:Grand_Duke_Vladimir_Alexandrovich_of_Russia .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marina_of_Greece_and_Denmark ;
+    :isBloodrelationOf data:Princess_Marina_of_Greece_and_Denmark ;
+    :isSiblingOf data:Princess_Marina_of_Greece_and_Denmark ;
+    :isSisterOf data:Princess_Marina_of_Greece_and_Denmark .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isBloodrelationOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isSiblingOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isSisterOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha .
+
+data:Frederick_Francis_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasChild data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :hasDaughter data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male ;
+    :isAncestorOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isFatherOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Frederick_Francis_II ;
+    :isUncleOf data:Duchess_Marie_of_Mecklenburg-Schwerin .
+
+data:Princess_Augusta_Reuss_of_Köstritz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :hasDaughter data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isAncestorOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isAuntOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isMotherOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isSisterOf data:Princess_Augusta_Reuss_of_Köstritz .
+
+data:Duchess_Marie_of_Mecklenburg-Schwerin a :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isDaughterOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isSiblingOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isSisterOf data:Duchess_Marie_of_Mecklenburg-Schwerin .
+

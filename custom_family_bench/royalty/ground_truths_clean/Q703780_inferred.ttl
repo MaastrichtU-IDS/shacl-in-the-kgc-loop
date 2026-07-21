@@ -1,0 +1,204 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Emmanuelle_de_Dampierre a :Person,
+        :Woman ;
+    :hasRelation data:Emmanuelle_de_Dampierre ;
+    :hasSex data:female ;
+    :hasSister data:Emmanuelle_de_Dampierre ;
+    :isBloodrelationOf data:Emmanuelle_de_Dampierre ;
+    :isSiblingOf data:Emmanuelle_de_Dampierre ;
+    :isSisterOf data:Emmanuelle_de_Dampierre .
+
+data:male a :Male .
+
+data:Juan_Carlos_I_of_Spain a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasParent data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infante_Juan-_Count_of_Barcelona .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona .
+
+data:Victoria_Eugenie_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :hasSon data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :isAuntOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isBloodrelationOf data:Victoria_Eugenie_of_Battenberg ;
+    :isMotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Victoria_Eugenie_of_Battenberg .
+
+data:Alfonso-_Prince_of_Asturias a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isUncleOf data:Juan_Carlos_I_of_Spain .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isUncleOf data:Juan_Carlos_I_of_Spain .
+
+data:Infante_Juan-_Count_of_Barcelona a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasChild data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSon data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isFatherOf data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isUncleOf data:Juan_Carlos_I_of_Spain .
+

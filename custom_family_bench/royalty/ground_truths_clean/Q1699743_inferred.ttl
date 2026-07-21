@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Davina_Bowes-Lyon a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :hasRelation data:Davina_Bowes-Lyon,
+        data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :hasSex data:female ;
+    :hasSister data:Davina_Bowes-Lyon ;
+    :hasSon data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isAncestorOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isAuntOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isBloodrelationOf data:Davina_Bowes-Lyon ;
+    :isMotherOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isParentOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isSiblingOf data:Davina_Bowes-Lyon ;
+    :isSisterOf data:Davina_Bowes-Lyon .
+
+data:John_Dalrymple-_14th_Earl_of_Stair a :Man,
+        :Person ;
+    :hasAncestor data:Davina_Bowes-Lyon ;
+    :hasBrother data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :hasMother data:Davina_Bowes-Lyon ;
+    :hasParent data:Davina_Bowes-Lyon ;
+    :hasRelation data:Davina_Bowes-Lyon,
+        data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isBrotherOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isChildOf data:Davina_Bowes-Lyon ;
+    :isSiblingOf data:John_Dalrymple-_14th_Earl_of_Stair ;
+    :isSonOf data:Davina_Bowes-Lyon .
+

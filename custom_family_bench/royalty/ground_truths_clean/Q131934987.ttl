@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Q131934987 a :Person ;
+    :hasParent data:Edoardo_Mapelli_Mozzi ;
+    :hasSex data:female .
+
+data:Sienna_Mapelli_Mozzi a :Person ;
+    :hasParent data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :hasSex data:female .
+
+data:Princess_Beatrice_of_York a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Edoardo_Mapelli_Mozzi a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+

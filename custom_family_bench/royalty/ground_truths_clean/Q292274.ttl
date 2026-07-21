@@ -1,0 +1,44 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Benedikte_of_Denmark a :Person ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasSex data:female .
+
+data:Princess_Theodora_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Constantine_II_of_Greece,
+        data:Queen_Anne-Marie_of_Greece ;
+    :hasSex data:female .
+
+data:Queen_Sofía_of_Spain a :Person ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasSex data:female .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasParent data:Frederica_of_Hanover,
+        data:Paul_of_Greece ;
+    :hasSex data:male .
+
+data:Queen_Anne-Marie_of_Greece a :Person ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasSex data:female .
+
+data:Frederica_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:Frederik_IX_of_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Ingrid_of_Sweden a :Person ;
+    :hasSex data:female .
+
+data:Paul_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

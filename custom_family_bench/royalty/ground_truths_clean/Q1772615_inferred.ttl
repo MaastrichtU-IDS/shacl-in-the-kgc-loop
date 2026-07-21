@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Beatrix_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasRelation data:Beatrix_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands ;
+    :isBloodrelationOf data:Beatrix_of_the_Netherlands ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands .
+
+data:Princess_Laurentien_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Countess_Eloise_of_Orange-Nassau ;
+    :hasDaughter data:Countess_Eloise_of_Orange-Nassau ;
+    :hasRelation data:Countess_Eloise_of_Orange-Nassau,
+        data:Princess_Laurentien_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Laurentien_of_the_Netherlands ;
+    :isAncestorOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isAuntOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isBloodrelationOf data:Princess_Laurentien_of_the_Netherlands ;
+    :isMotherOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isParentOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isSiblingOf data:Princess_Laurentien_of_the_Netherlands ;
+    :isSisterOf data:Princess_Laurentien_of_the_Netherlands .
+
+data:Countess_Eloise_of_Orange-Nassau a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Laurentien_of_the_Netherlands ;
+    :hasMother data:Princess_Laurentien_of_the_Netherlands ;
+    :hasParent data:Princess_Laurentien_of_the_Netherlands ;
+    :hasRelation data:Countess_Eloise_of_Orange-Nassau,
+        data:Princess_Laurentien_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Eloise_of_Orange-Nassau ;
+    :isBloodrelationOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isChildOf data:Princess_Laurentien_of_the_Netherlands ;
+    :isDaughterOf data:Princess_Laurentien_of_the_Netherlands ;
+    :isSiblingOf data:Countess_Eloise_of_Orange-Nassau ;
+    :isSisterOf data:Countess_Eloise_of_Orange-Nassau .
+

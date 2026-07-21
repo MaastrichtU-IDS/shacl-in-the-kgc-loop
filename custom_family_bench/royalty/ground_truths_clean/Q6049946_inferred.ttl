@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasChild data:Olimpia_Torlonia ;
+    :hasDaughter data:Olimpia_Torlonia ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Olimpia_Torlonia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Olimpia_Torlonia ;
+    :isBloodrelationOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isBrotherOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isFatherOf data:Olimpia_Torlonia ;
+    :isParentOf data:Olimpia_Torlonia ;
+    :isSiblingOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isUncleOf data:Olimpia_Torlonia .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infanta_Beatriz_of_Spain ;
+    :hasDaughter data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infanta_Beatriz_of_Spain ;
+    :isParentOf data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infanta_Beatriz_of_Spain .
+
+data:Victoria_Eugenie_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infanta_Beatriz_of_Spain ;
+    :hasDaughter data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :isAncestorOf data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia ;
+    :isAuntOf data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Victoria_Eugenie_of_Battenberg ;
+    :isMotherOf data:Infanta_Beatriz_of_Spain ;
+    :isParentOf data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Victoria_Eugenie_of_Battenberg .
+
+data:Olimpia_Torlonia a :Person,
+        :Woman ;
+    :hasAncestor data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasFather data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasMother data:Infanta_Beatriz_of_Spain ;
+    :hasParent data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Olimpia_Torlonia ;
+    :isBloodrelationOf data:Olimpia_Torlonia ;
+    :isChildOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :isDaughterOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Olimpia_Torlonia ;
+    :isSisterOf data:Olimpia_Torlonia .
+
+data:Infanta_Beatriz_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasChild data:Olimpia_Torlonia ;
+    :hasDaughter data:Olimpia_Torlonia ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Olimpia_Torlonia,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Beatriz_of_Spain ;
+    :isAncestorOf data:Olimpia_Torlonia ;
+    :isAuntOf data:Olimpia_Torlonia ;
+    :isBloodrelationOf data:Infanta_Beatriz_of_Spain ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isDaughterOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isMotherOf data:Olimpia_Torlonia ;
+    :isParentOf data:Olimpia_Torlonia ;
+    :isSiblingOf data:Infanta_Beatriz_of_Spain ;
+    :isSisterOf data:Infanta_Beatriz_of_Spain .
+

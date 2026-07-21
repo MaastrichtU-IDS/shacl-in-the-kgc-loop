@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Baroness_Elisabeth_of_Wangenheim-Winterstein a :Person ;
+    :hasSex data:female .
+
+data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach a :Person ;
+    :hasParent data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasSex data:male .
+
+data:Princess_Feodora_of_Saxe-Meiningen a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Audrey_Emery a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Paul_Ilyinsky ;
+    :hasRelation data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia,
+        data:Paul_Ilyinsky ;
+    :hasSex data:female ;
+    :hasSister data:Audrey_Emery ;
+    :hasSon data:Paul_Ilyinsky ;
+    :isAncestorOf data:Paul_Ilyinsky ;
+    :isAuntOf data:Paul_Ilyinsky ;
+    :isBloodrelationOf data:Audrey_Emery ;
+    :isMotherOf data:Paul_Ilyinsky ;
+    :isParentOf data:Paul_Ilyinsky ;
+    :isSiblingOf data:Audrey_Emery ;
+    :isSisterOf data:Audrey_Emery .
+
+data:Grand_Duke_Dmitri_Pavlovich_of_Russia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :hasChild data:Paul_Ilyinsky ;
+    :hasRelation data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia,
+        data:Paul_Ilyinsky ;
+    :hasSex data:male ;
+    :hasSon data:Paul_Ilyinsky ;
+    :isAncestorOf data:Paul_Ilyinsky ;
+    :isBloodrelationOf data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :isBrotherOf data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :isFatherOf data:Paul_Ilyinsky ;
+    :isParentOf data:Paul_Ilyinsky ;
+    :isSiblingOf data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :isUncleOf data:Paul_Ilyinsky .
+
+data:Paul_Ilyinsky a :Man,
+        :Person ;
+    :hasAncestor data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :hasBrother data:Paul_Ilyinsky ;
+    :hasFather data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :hasMother data:Audrey_Emery ;
+    :hasParent data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :hasRelation data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia,
+        data:Paul_Ilyinsky ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Paul_Ilyinsky ;
+    :isBrotherOf data:Paul_Ilyinsky ;
+    :isChildOf data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia ;
+    :isSiblingOf data:Paul_Ilyinsky ;
+    :isSonOf data:Audrey_Emery,
+        data:Grand_Duke_Dmitri_Pavlovich_of_Russia .
+

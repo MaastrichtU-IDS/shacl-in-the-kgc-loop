@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Grand_Duchess_Elena_Vladimirovna_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :hasSex data:female .
+
+data:Grand_Duke_Andrei_Vladimirovich_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Vladimir_Alexandrovich_of_Russia ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Grand_Duke_Vladimir_Alexandrovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

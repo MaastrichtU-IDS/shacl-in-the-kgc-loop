@@ -1,0 +1,24 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Albemarle_Bowes-Lyon a :Person ;
+    :hasParent data:Michael_Bowes-Lyon ;
+    :hasSex data:male .
+
+data:Isobel_Weatherall a :Person ;
+    :hasSex data:female .
+
+data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne a :Person ;
+    :hasParent data:Mary_McCorquodale ;
+    :hasSex data:male .
+
+data:Mary_McCorquodale a :Person ;
+    :hasSex data:female .
+
+data:Michael_Bowes-Lyon a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

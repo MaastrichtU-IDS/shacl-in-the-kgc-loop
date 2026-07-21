@@ -1,0 +1,182 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:Alexandra_Manley-_Countess_of_Frederiksborg a :Person,
+        :Woman ;
+    :hasRelation data:Alexandra_Manley-_Countess_of_Frederiksborg ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_Manley-_Countess_of_Frederiksborg ;
+    :isBloodrelationOf data:Alexandra_Manley-_Countess_of_Frederiksborg ;
+    :isSiblingOf data:Alexandra_Manley-_Countess_of_Frederiksborg ;
+    :isSisterOf data:Alexandra_Manley-_Countess_of_Frederiksborg .
+
+data:Princess_Marie_of_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Marie_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Denmark ;
+    :isBloodrelationOf data:Princess_Marie_of_Denmark ;
+    :isSiblingOf data:Princess_Marie_of_Denmark ;
+    :isSisterOf data:Princess_Marie_of_Denmark .
+
+data:female a :Female .
+
+data:Henrik-_Prince_Consort_of_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasChild data:Prince_Joachim_of_Denmark ;
+    :hasRelation data:Henrik-_Prince_Consort_of_Denmark,
+        data:Prince_Joachim_of_Denmark ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Joachim_of_Denmark ;
+    :isAncestorOf data:Prince_Joachim_of_Denmark ;
+    :isBloodrelationOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isBrotherOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isFatherOf data:Prince_Joachim_of_Denmark ;
+    :isParentOf data:Prince_Joachim_of_Denmark ;
+    :isSiblingOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isUncleOf data:Prince_Joachim_of_Denmark .
+
+data:Frederik_IX_of_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederik_IX_of_Denmark ;
+    :hasChild data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasDaughter data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasRelation data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasSex data:male ;
+    :isAncestorOf data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isBloodrelationOf data:Frederik_IX_of_Denmark ;
+    :isBrotherOf data:Frederik_IX_of_Denmark ;
+    :isFatherOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isParentOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isSiblingOf data:Frederik_IX_of_Denmark ;
+    :isUncleOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark .
+
+data:Ingrid_of_Sweden a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasDaughter data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasRelation data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Ingrid_of_Sweden ;
+    :isAncestorOf data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isAuntOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isBloodrelationOf data:Ingrid_of_Sweden ;
+    :isMotherOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isParentOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isSiblingOf data:Ingrid_of_Sweden ;
+    :isSisterOf data:Ingrid_of_Sweden .
+
+data:Prince_Joachim_of_Denmark a :Man,
+        :Person ;
+    :hasAncestor data:Frederik_IX_of_Denmark,
+        data:Henrik-_Prince_Consort_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark ;
+    :hasBrother data:Prince_Joachim_of_Denmark ;
+    :hasFather data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasMother data:Margrethe_II_of_Denmark ;
+    :hasParent data:Henrik-_Prince_Consort_of_Denmark,
+        data:Margrethe_II_of_Denmark ;
+    :hasRelation data:Frederik_IX_of_Denmark,
+        data:Henrik-_Prince_Consort_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Joachim_of_Denmark ;
+    :isBrotherOf data:Prince_Joachim_of_Denmark ;
+    :isChildOf data:Henrik-_Prince_Consort_of_Denmark,
+        data:Margrethe_II_of_Denmark ;
+    :isSiblingOf data:Prince_Joachim_of_Denmark ;
+    :isSonOf data:Henrik-_Prince_Consort_of_Denmark,
+        data:Margrethe_II_of_Denmark .
+
+data:Princess_Benedikte_of_Denmark a :Person,
+        :Woman ;
+    :hasAncestor data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasFather data:Frederik_IX_of_Denmark ;
+    :hasMother data:Ingrid_of_Sweden ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasRelation data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isAuntOf data:Prince_Joachim_of_Denmark ;
+    :isBloodrelationOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isChildOf data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :isDaughterOf data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :isSiblingOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isSisterOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark .
+
+data:Margrethe_II_of_Denmark a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasChild data:Prince_Joachim_of_Denmark ;
+    :hasFather data:Frederik_IX_of_Denmark ;
+    :hasMother data:Ingrid_of_Sweden ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasRelation data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden,
+        data:Margrethe_II_of_Denmark,
+        data:Prince_Joachim_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :hasSon data:Prince_Joachim_of_Denmark ;
+    :isAncestorOf data:Prince_Joachim_of_Denmark ;
+    :isAuntOf data:Prince_Joachim_of_Denmark ;
+    :isBloodrelationOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isChildOf data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :isDaughterOf data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :isMotherOf data:Prince_Joachim_of_Denmark ;
+    :isParentOf data:Prince_Joachim_of_Denmark ;
+    :isSiblingOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark ;
+    :isSisterOf data:Margrethe_II_of_Denmark,
+        data:Princess_Benedikte_of_Denmark .
+

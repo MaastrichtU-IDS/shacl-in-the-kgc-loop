@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Grand_Duchess_Maria_Vladimirovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Prince_Franz_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Prince_Karl_Franz_of_Prussia ;
+    :hasSex data:male .
+
+data:Prince_Joachim_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Karl_Franz_of_Prussia a :Person ;
+    :hasParent data:Prince_Joachim_of_Prussia ;
+    :hasSex data:male .
+
+data:Wilhelm_II a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,23 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Aschwin_of_Lippe-Biesterfeld a :Person ;
+    :hasParent data:Armgard_of_Sierstorpff-Cramm,
+        data:Prince_Bernhard_of_Lippe ;
+    :hasSex data:male .
+
+data:Prince_Bernhard_of_Lippe-Biesterfeld a :Person ;
+    :hasParent data:Armgard_of_Sierstorpff-Cramm,
+        data:Prince_Bernhard_of_Lippe ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Armgard_of_Sierstorpff-Cramm a :Person ;
+    :hasSex data:female .
+
+data:Prince_Bernhard_of_Lippe a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

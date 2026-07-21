@@ -1,0 +1,20 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Fergus_Bowes-Lyon a :Person ;
+    :hasSex data:male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Timothy_Bowes-Lyon a :Person ;
+    :hasParent data:Dorothy_Osborne ;
+    :hasSex data:male .
+
+data:Dorothy_Osborne a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,62 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Pieter_van_Vollenhoven a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Pieter_van_Vollenhoven ;
+    :hasChild data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :hasRelation data:Pieter_van_Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isAncestorOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isBloodrelationOf data:Pieter_van_Vollenhoven ;
+    :isBrotherOf data:Pieter_van_Vollenhoven ;
+    :isFatherOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isParentOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isSiblingOf data:Pieter_van_Vollenhoven ;
+    :isUncleOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven .
+
+data:Princess_Margriet_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :hasRelation data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margriet_of_the_Netherlands ;
+    :hasSon data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isAncestorOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isAuntOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isBloodrelationOf data:Princess_Margriet_of_the_Netherlands ;
+    :isMotherOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isParentOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isSiblingOf data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Princess_Margriet_of_the_Netherlands .
+
+data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven a :Man,
+        :Person ;
+    :hasAncestor data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasBrother data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :hasFather data:Pieter_van_Vollenhoven ;
+    :hasMother data:Princess_Margriet_of_the_Netherlands ;
+    :hasParent data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasRelation data:Pieter_van_Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isBrotherOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isChildOf data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isSonOf data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands .
+

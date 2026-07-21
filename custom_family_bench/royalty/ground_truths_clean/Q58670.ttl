@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Bernhard_III-_Duke_of_Saxe-Meiningen a :Person ;
+    :hasSex data:male .
+
+data:Prince_August_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Princess_Charlotte_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:female .
+
+data:Wilhelm_II a :Person ;
+    :hasParent data:Victoria-_Princess_Royal ;
+    :hasSex data:male .
+
+data:Victoria-_Princess_Royal a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

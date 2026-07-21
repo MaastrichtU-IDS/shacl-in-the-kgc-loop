@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Bertrand_de_Orléans_e_Bragança a :Person ;
+    :hasParent data:Princess_Maria_Elisabeth_of_Bavaria ;
+    :hasSex data:male .
+
+data:Luís_de_Orléans_e_Bragança a :Person ;
+    :hasSex data:male .
+
+data:Princess_Maria_Elisabeth_of_Bavaria a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

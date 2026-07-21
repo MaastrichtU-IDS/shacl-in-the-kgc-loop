@@ -1,0 +1,151 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:Isabelle_of_Orléans-Braganza a :Person,
+        :Woman ;
+    :hasRelation data:Isabelle_of_Orléans-Braganza ;
+    :hasSex data:female ;
+    :hasSister data:Isabelle_of_Orléans-Braganza ;
+    :isBloodrelationOf data:Isabelle_of_Orléans-Braganza ;
+    :isSiblingOf data:Isabelle_of_Orléans-Braganza ;
+    :isSisterOf data:Isabelle_of_Orléans-Braganza .
+
+data:Prince_Philippe-_Count_of_Paris a :Man,
+        :Person ;
+    :hasBrother data:Prince_Philippe-_Count_of_Paris ;
+    :hasRelation data:Prince_Philippe-_Count_of_Paris ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Philippe-_Count_of_Paris ;
+    :isBrotherOf data:Prince_Philippe-_Count_of_Paris ;
+    :isSiblingOf data:Prince_Philippe-_Count_of_Paris .
+
+data:Victoria-_Princess_Royal a :Person,
+        :Woman ;
+    :hasRelation data:Victoria-_Princess_Royal ;
+    :hasSex data:female ;
+    :hasSister data:Victoria-_Princess_Royal ;
+    :isBloodrelationOf data:Victoria-_Princess_Royal ;
+    :isSiblingOf data:Victoria-_Princess_Royal ;
+    :isSisterOf data:Victoria-_Princess_Royal .
+
+data:male a :Male .
+
+data:Princess_Irene-_Duchess_of_Aosta a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSon data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isAncestorOf data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isAuntOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isBloodrelationOf data:Princess_Irene-_Duchess_of_Aosta ;
+    :isMotherOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isParentOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isSiblingOf data:Princess_Irene-_Duchess_of_Aosta ;
+    :isSisterOf data:Princess_Irene-_Duchess_of_Aosta .
+
+data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasChild data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isAncestorOf data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isBloodrelationOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isFatherOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isParentOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isUncleOf data:Prince_Aimone-_4th_Duke_of_Aosta .
+
+data:Prince_Aimone-_6th_Duke_of_Aosta a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasBrother data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasFather data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasParent data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isChildOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isSonOf data:Prince_Amedeo-_5th_Duke_of_Aosta .
+
+data:Prince_Aimone-_4th_Duke_of_Aosta a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasBrother data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :hasChild data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasFather data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasParent data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isAncestorOf data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isBloodrelationOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isChildOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isFatherOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isParentOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :isSonOf data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta ;
+    :isUncleOf data:Prince_Amedeo-_5th_Duke_of_Aosta .
+
+data:Prince_Amedeo-_5th_Duke_of_Aosta a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasBrother data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :hasChild data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :hasFather data:Prince_Aimone-_4th_Duke_of_Aosta ;
+    :hasMother data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasParent data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasRelation data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Prince_Aimone-_6th_Duke_of_Aosta,
+        data:Prince_Amedeo-_5th_Duke_of_Aosta,
+        data:Prince_Emanuele_Filiberto-_2nd_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isAncestorOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isBloodrelationOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isBrotherOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isChildOf data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :isFatherOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isParentOf data:Prince_Aimone-_6th_Duke_of_Aosta ;
+    :isSiblingOf data:Prince_Amedeo-_5th_Duke_of_Aosta ;
+    :isSonOf data:Prince_Aimone-_4th_Duke_of_Aosta,
+        data:Princess_Irene-_Duchess_of_Aosta ;
+    :isUncleOf data:Prince_Aimone-_6th_Duke_of_Aosta .
+

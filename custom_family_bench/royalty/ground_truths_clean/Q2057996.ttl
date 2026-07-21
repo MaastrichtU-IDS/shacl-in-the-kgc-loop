@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Luisa_Maria_of_Belgium a :Person ;
+    :hasParent data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSex data:female .
+
+data:Robert-_Archduke_of_Austria-Este a :Person ;
+    :hasSex data:male .
+
+data:Princess_Astrid-_Archduchess_of_Austria-Este a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

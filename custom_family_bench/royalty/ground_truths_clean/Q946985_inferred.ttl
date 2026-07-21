@@ -1,0 +1,93 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Emmanuelle_de_Dampierre a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Gonzalo_de_Bourbon ;
+    :hasRelation data:Alfonso_XIII,
+        data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Prince_Gonzalo_de_Bourbon ;
+    :hasSex data:female ;
+    :hasSister data:Emmanuelle_de_Dampierre ;
+    :hasSon data:Prince_Gonzalo_de_Bourbon ;
+    :isAncestorOf data:Prince_Gonzalo_de_Bourbon ;
+    :isAuntOf data:Prince_Gonzalo_de_Bourbon ;
+    :isBloodrelationOf data:Emmanuelle_de_Dampierre ;
+    :isMotherOf data:Prince_Gonzalo_de_Bourbon ;
+    :isParentOf data:Prince_Gonzalo_de_Bourbon ;
+    :isSiblingOf data:Emmanuelle_de_Dampierre ;
+    :isSisterOf data:Emmanuelle_de_Dampierre .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasRelation data:Alfonso_XIII,
+        data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Prince_Gonzalo_de_Bourbon ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Jaime-_Duke_of_Segovia ;
+    :isAncestorOf data:Infante_Jaime-_Duke_of_Segovia,
+        data:Prince_Gonzalo_de_Bourbon ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isParentOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Jaime-_Duke_of_Segovia .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasChild data:Prince_Gonzalo_de_Bourbon ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Prince_Gonzalo_de_Bourbon ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Gonzalo_de_Bourbon ;
+    :isAncestorOf data:Prince_Gonzalo_de_Bourbon ;
+    :isBloodrelationOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isBrotherOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isChildOf data:Alfonso_XIII ;
+    :isFatherOf data:Prince_Gonzalo_de_Bourbon ;
+    :isParentOf data:Prince_Gonzalo_de_Bourbon ;
+    :isSiblingOf data:Infante_Jaime-_Duke_of_Segovia ;
+    :isSonOf data:Alfonso_XIII ;
+    :isUncleOf data:Prince_Gonzalo_de_Bourbon .
+
+data:Prince_Gonzalo_de_Bourbon a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasBrother data:Prince_Gonzalo_de_Bourbon ;
+    :hasFather data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasMother data:Emmanuelle_de_Dampierre ;
+    :hasParent data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasRelation data:Alfonso_XIII,
+        data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia,
+        data:Prince_Gonzalo_de_Bourbon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Gonzalo_de_Bourbon ;
+    :isBrotherOf data:Prince_Gonzalo_de_Bourbon ;
+    :isChildOf data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :isSiblingOf data:Prince_Gonzalo_de_Bourbon ;
+    :isSonOf data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia .
+

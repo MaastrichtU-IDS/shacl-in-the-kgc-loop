@@ -1,0 +1,52 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasParent data:Paul_of_Greece ;
+    :hasSex data:male .
+
+data:Infanta_Cristina_of_Spain a :Person ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:female .
+
+data:Infanta_Sofía_of_Spain a :Person ;
+    :hasParent data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :hasSex data:female .
+
+data:Leonor-_Princess_of_Asturias a :Person ;
+    :hasParent data:Felipe_VI_of_Spain,
+        data:Queen_Letizia_of_Spain ;
+    :hasSex data:female .
+
+data:Alfonso_XIII a :Person ;
+    :hasSex data:male .
+
+data:Infante_Juan-_Count_of_Barcelona a :Person ;
+    :hasParent data:Alfonso_XIII ;
+    :hasSex data:male .
+
+data:Felipe_VI_of_Spain a :Person ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male .
+
+data:Juan_Carlos_I_of_Spain a :Person ;
+    :hasParent data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:male .
+
+data:Paul_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Queen_Letizia_of_Spain a :Person ;
+    :hasSex data:female .
+
+data:Queen_Sofía_of_Spain a :Person ;
+    :hasParent data:Paul_of_Greece ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

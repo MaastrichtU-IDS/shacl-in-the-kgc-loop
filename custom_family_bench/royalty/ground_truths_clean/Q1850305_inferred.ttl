@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Camilla-_Duchess_of_Castro a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Camilla-_Duchess_of_Castro ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Camilla-_Duchess_of_Castro ;
+    :isBloodrelationOf data:Princess_Camilla-_Duchess_of_Castro ;
+    :isSiblingOf data:Princess_Camilla-_Duchess_of_Castro ;
+    :isSisterOf data:Princess_Camilla-_Duchess_of_Castro .
+
+data:Prince_Ferdinando-_Duke_of_Castro a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasChild data:Prince_Carlo-_Duke_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Carlo-_Duke_of_Castro ;
+    :isAncestorOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isBloodrelationOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isBrotherOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isFatherOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isParentOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isSiblingOf data:Prince_Ferdinando-_Duke_of_Castro ;
+    :isUncleOf data:Prince_Carlo-_Duke_of_Castro .
+
+data:Princess_Chantal-_Duchess_of_Castro a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Carlo-_Duke_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSon data:Prince_Carlo-_Duke_of_Castro ;
+    :isAncestorOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isAuntOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isBloodrelationOf data:Princess_Chantal-_Duchess_of_Castro ;
+    :isMotherOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isParentOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isSiblingOf data:Princess_Chantal-_Duchess_of_Castro ;
+    :isSisterOf data:Princess_Chantal-_Duchess_of_Castro .
+
+data:Prince_Carlo-_Duke_of_Castro a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasBrother data:Prince_Carlo-_Duke_of_Castro ;
+    :hasFather data:Prince_Ferdinando-_Duke_of_Castro ;
+    :hasMother data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasParent data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasRelation data:Prince_Carlo-_Duke_of_Castro,
+        data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isBrotherOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isChildOf data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro ;
+    :isSiblingOf data:Prince_Carlo-_Duke_of_Castro ;
+    :isSonOf data:Prince_Ferdinando-_Duke_of_Castro,
+        data:Princess_Chantal-_Duchess_of_Castro .
+

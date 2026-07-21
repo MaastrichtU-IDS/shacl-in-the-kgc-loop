@@ -1,0 +1,80 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Danica-_Hereditary_Princess_of_Serbia a :Person,
+        :Woman ;
+    :hasRelation data:Danica-_Hereditary_Princess_of_Serbia ;
+    :hasSex data:female ;
+    :hasSister data:Danica-_Hereditary_Princess_of_Serbia ;
+    :isBloodrelationOf data:Danica-_Hereditary_Princess_of_Serbia ;
+    :isSiblingOf data:Danica-_Hereditary_Princess_of_Serbia ;
+    :isSisterOf data:Danica-_Hereditary_Princess_of_Serbia .
+
+data:Alexander_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alexander_of_Greece ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexander_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece ;
+    :isFatherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexander_of_Greece ;
+    :isUncleOf data:Alexandra_of_Yugoslavia .
+
+data:Princess_Maria_da_Glória-_Duchess_of_Segorbe a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasRelation data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSon data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isAncestorOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isAuntOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isBloodrelationOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isMotherOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isParentOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isSiblingOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSisterOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Alexandra_of_Yugoslavia a :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_of_Greece ;
+    :hasFather data:Alexander_of_Greece ;
+    :hasParent data:Alexander_of_Greece ;
+    :hasRelation data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexandra_of_Yugoslavia ;
+    :isChildOf data:Alexander_of_Greece ;
+    :isDaughterOf data:Alexander_of_Greece ;
+    :isSiblingOf data:Alexandra_of_Yugoslavia ;
+    :isSisterOf data:Alexandra_of_Yugoslavia .
+
+data:Philip-_Hereditary_Prince_of_Serbia a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasBrother data:Philip-_Hereditary_Prince_of_Serbia ;
+    :hasMother data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasParent data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasRelation data:Philip-_Hereditary_Prince_of_Serbia,
+        data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isBrotherOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isChildOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSiblingOf data:Philip-_Hereditary_Prince_of_Serbia ;
+    :isSonOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+

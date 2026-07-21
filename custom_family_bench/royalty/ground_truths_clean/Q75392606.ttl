@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Inés_de_Borbón-Dos_Sicilias a :Person ;
+    :hasParent data:Infanta_Alicia-_Duchess_of_Calabria ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Infanta_Alicia-_Duchess_of_Calabria a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

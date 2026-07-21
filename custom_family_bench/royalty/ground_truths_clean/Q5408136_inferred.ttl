@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alfonso_XII_of_Spain a :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XII_of_Spain ;
+    :hasRelation data:Alfonso_XII_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alfonso_XII_of_Spain ;
+    :isBrotherOf data:Alfonso_XII_of_Spain ;
+    :isSiblingOf data:Alfonso_XII_of_Spain .
+
+data:Irakli_Bagration_of_Mukhrani a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Irakli_Bagration_of_Mukhrani ;
+    :hasChild data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:male ;
+    :hasSon data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isAncestorOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isBloodrelationOf data:Irakli_Bagration_of_Mukhrani ;
+    :isBrotherOf data:Irakli_Bagration_of_Mukhrani ;
+    :isFatherOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isParentOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSiblingOf data:Irakli_Bagration_of_Mukhrani ;
+    :isUncleOf data:Bagrat_de_Bagration_y_de_Baviera .
+
+data:Bagrat_de_Bagration_y_de_Baviera a :Man,
+        :Person ;
+    :hasAncestor data:Irakli_Bagration_of_Mukhrani ;
+    :hasBrother data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasFather data:Irakli_Bagration_of_Mukhrani ;
+    :hasParent data:Irakli_Bagration_of_Mukhrani ;
+    :hasRelation data:Bagrat_de_Bagration_y_de_Baviera,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isBrotherOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isChildOf data:Irakli_Bagration_of_Mukhrani ;
+    :isSiblingOf data:Bagrat_de_Bagration_y_de_Baviera ;
+    :isSonOf data:Irakli_Bagration_of_Mukhrani .
+

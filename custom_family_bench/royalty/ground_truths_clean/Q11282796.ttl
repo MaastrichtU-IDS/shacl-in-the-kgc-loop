@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Achileas-Andreas_of_Denmark a :Person ;
+    :hasParent data:Marie-Chantal-_Crown_Princess_of_Greece ;
+    :hasSex data:male .
+
+data:Princess_Theodora_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Constantine_II_of_Greece ;
+    :hasSex data:female .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Marie-Chantal-_Crown_Princess_of_Greece a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

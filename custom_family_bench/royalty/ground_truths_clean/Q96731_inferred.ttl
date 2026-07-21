@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasDaughter data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Princess_Alice_of_Battenberg,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :isAncestorOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isAuntOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isParentOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Princess_Valerie-_Margravine_of_Baden a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Bernhard-_Margrave_of_Baden ;
+    :hasRelation data:Prince_Bernhard-_Margrave_of_Baden,
+        data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasSon data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isAncestorOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isAuntOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isBloodrelationOf data:Princess_Valerie-_Margravine_of_Baden ;
+    :isMotherOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isParentOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isSiblingOf data:Princess_Valerie-_Margravine_of_Baden ;
+    :isSisterOf data:Princess_Valerie-_Margravine_of_Baden .
+
+data:Prince_Bernhard-_Margrave_of_Baden a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasBrother data:Prince_Bernhard-_Margrave_of_Baden ;
+    :hasMother data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasParent data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasRelation data:Prince_Bernhard-_Margrave_of_Baden,
+        data:Princess_Valerie-_Margravine_of_Baden ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isBrotherOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isChildOf data:Princess_Valerie-_Margravine_of_Baden ;
+    :isSiblingOf data:Prince_Bernhard-_Margrave_of_Baden ;
+    :isSonOf data:Princess_Valerie-_Margravine_of_Baden .
+
+data:Princess_Theodora_of_Greece_and_Denmark_1 a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Alice_of_Battenberg ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Princess_Alice_of_Battenberg,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isBloodrelationOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isChildOf data:Princess_Alice_of_Battenberg ;
+    :isDaughterOf data:Princess_Alice_of_Battenberg ;
+    :isSiblingOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSisterOf data:Princess_Theodora_of_Greece_and_Denmark_1 .
+

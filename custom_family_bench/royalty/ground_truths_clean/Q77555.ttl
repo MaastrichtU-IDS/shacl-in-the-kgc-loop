@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Archduchess_Walburga-_Countess_Douglas a :Person ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasSex data:female .
+
+data:Otto_von_Habsburg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

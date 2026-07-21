@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Otto_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasChild data:Georg_von_Habsburg ;
+    :hasRelation data:Georg_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :hasSon data:Georg_von_Habsburg ;
+    :isAncestorOf data:Georg_von_Habsburg ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Georg_von_Habsburg ;
+    :isParentOf data:Georg_von_Habsburg ;
+    :isSiblingOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Georg_von_Habsburg .
+
+data:Georg_von_Habsburg a :Man,
+        :Person ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasBrother data:Georg_von_Habsburg ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Georg_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Georg_von_Habsburg ;
+    :isBrotherOf data:Georg_von_Habsburg ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Georg_von_Habsburg ;
+    :isSonOf data:Otto_von_Habsburg .
+

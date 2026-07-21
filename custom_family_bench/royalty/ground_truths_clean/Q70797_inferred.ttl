@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :hasChild data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :hasRelation data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont,
+        data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :hasSon data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isAncestorOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isBloodrelationOf data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :isBrotherOf data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :isFatherOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isParentOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isSiblingOf data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :isUncleOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont .
+
+data:Wittekind-_Prince_of_Waldeck_and_Pyrmont a :Man,
+        :Person ;
+    :hasAncestor data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :hasBrother data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :hasFather data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :hasParent data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :hasRelation data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont,
+        data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isBrotherOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isChildOf data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont ;
+    :isSiblingOf data:Wittekind-_Prince_of_Waldeck_and_Pyrmont ;
+    :isSonOf data:Josias-_Hereditary_Prince_of_Waldeck_and_Pyrmont .
+

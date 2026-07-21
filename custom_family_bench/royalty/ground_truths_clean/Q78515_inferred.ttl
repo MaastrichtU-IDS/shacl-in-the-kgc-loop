@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Baroness_Francesca_Thyssen-Bornemisza a :Person,
+        :Woman ;
+    :hasRelation data:Baroness_Francesca_Thyssen-Bornemisza ;
+    :hasSex data:female ;
+    :hasSister data:Baroness_Francesca_Thyssen-Bornemisza ;
+    :isBloodrelationOf data:Baroness_Francesca_Thyssen-Bornemisza ;
+    :isSiblingOf data:Baroness_Francesca_Thyssen-Bornemisza ;
+    :isSisterOf data:Baroness_Francesca_Thyssen-Bornemisza .
+
+data:Otto_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasChild data:Karl_von_Habsburg ;
+    :hasRelation data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :hasSon data:Karl_von_Habsburg ;
+    :isAncestorOf data:Karl_von_Habsburg ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Karl_von_Habsburg ;
+    :isParentOf data:Karl_von_Habsburg ;
+    :isSiblingOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Karl_von_Habsburg .
+
+data:Karl_von_Habsburg a :Man,
+        :Person ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasBrother data:Karl_von_Habsburg ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Karl_von_Habsburg,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Karl_von_Habsburg ;
+    :isBrotherOf data:Karl_von_Habsburg ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Karl_von_Habsburg ;
+    :isSonOf data:Otto_von_Habsburg .
+

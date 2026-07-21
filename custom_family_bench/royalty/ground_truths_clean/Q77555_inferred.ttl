@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Otto_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasChild data:Archduchess_Walburga-_Countess_Douglas ;
+    :hasDaughter data:Archduchess_Walburga-_Countess_Douglas ;
+    :hasRelation data:Archduchess_Walburga-_Countess_Douglas,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Archduchess_Walburga-_Countess_Douglas ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Archduchess_Walburga-_Countess_Douglas ;
+    :isParentOf data:Archduchess_Walburga-_Countess_Douglas ;
+    :isSiblingOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Archduchess_Walburga-_Countess_Douglas .
+
+data:Archduchess_Walburga-_Countess_Douglas a :Person,
+        :Woman ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Archduchess_Walburga-_Countess_Douglas,
+        data:Otto_von_Habsburg ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Walburga-_Countess_Douglas ;
+    :isBloodrelationOf data:Archduchess_Walburga-_Countess_Douglas ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isDaughterOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Archduchess_Walburga-_Countess_Douglas ;
+    :isSisterOf data:Archduchess_Walburga-_Countess_Douglas .
+

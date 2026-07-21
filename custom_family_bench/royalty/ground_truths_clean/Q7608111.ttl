@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Stephan-_Hereditary_Prince_of_Lippe a :Person ;
+    :hasParent data:Armin-_Prince_of_Lippe,
+        data:Traute_Becker ;
+    :hasSex data:male .
+
+data:Armin-_Prince_of_Lippe a :Person ;
+    :hasSex data:male .
+
+data:Traute_Becker a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

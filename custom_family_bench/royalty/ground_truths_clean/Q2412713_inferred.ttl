@@ -1,0 +1,62 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infanta_María_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_María_Cristina_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_Cristina_of_Spain ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_María_Cristina_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infanta_María_Cristina_of_Spain ;
+    :isParentOf data:Infanta_María_Cristina_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infanta_María_Cristina_of_Spain .
+
+data:Victoria_Eugenie_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infanta_María_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_María_Cristina_of_Spain ;
+    :hasRelation data:Infanta_María_Cristina_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :isAncestorOf data:Infanta_María_Cristina_of_Spain ;
+    :isAuntOf data:Infanta_María_Cristina_of_Spain ;
+    :isBloodrelationOf data:Victoria_Eugenie_of_Battenberg ;
+    :isMotherOf data:Infanta_María_Cristina_of_Spain ;
+    :isParentOf data:Infanta_María_Cristina_of_Spain ;
+    :isSiblingOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Victoria_Eugenie_of_Battenberg .
+
+data:Infanta_María_Cristina_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_Cristina_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_Cristina_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_Cristina_of_Spain ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isDaughterOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Infanta_María_Cristina_of_Spain ;
+    :isSisterOf data:Infanta_María_Cristina_of_Spain .
+

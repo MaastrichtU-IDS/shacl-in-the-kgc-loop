@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :hasDaughter data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :hasRelation data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria,
+        data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :isAncestorOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isAuntOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isBloodrelationOf data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :isMotherOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isParentOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isSiblingOf data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :isSisterOf data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria .
+
+data:Archduchess_Sophie-_Princess_of_Windisch-Graetz a :Person,
+        :Woman ;
+    :hasAncestor data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :hasMother data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :hasParent data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :hasRelation data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria,
+        data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isBloodrelationOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isChildOf data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :isDaughterOf data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :isSiblingOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz ;
+    :isSisterOf data:Archduchess_Sophie-_Princess_of_Windisch-Graetz .
+

@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Maria_Chiara-_Duchess_of_Noto a :Person ;
+    :hasParent data:Prince_Carlo-_Duke_of_Castro,
+        data:Princess_Camilla-_Duchess_of_Castro ;
+    :hasSex data:female .
+
+data:Prince_Carlo-_Duke_of_Castro a :Person ;
+    :hasSex data:male .
+
+data:Princess_Camilla-_Duchess_of_Castro a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

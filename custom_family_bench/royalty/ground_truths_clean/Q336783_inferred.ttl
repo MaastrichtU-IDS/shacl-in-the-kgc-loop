@@ -1,0 +1,80 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Sarah_Walker a :Person,
+        :Woman ;
+    :hasRelation data:Sarah_Walker ;
+    :hasSex data:female ;
+    :hasSister data:Sarah_Walker ;
+    :isBloodrelationOf data:Sarah_Walker ;
+    :isSiblingOf data:Sarah_Walker ;
+    :isSisterOf data:Sarah_Walker .
+
+data:George_Mountbatten-_4th_Marquess_of_Milford_Haven a :Man,
+        :Person ;
+    :hasAncestor data:Janet_Bryce ;
+    :hasBrother data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasMother data:Janet_Bryce ;
+    :hasParent data:Janet_Bryce ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBrotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isChildOf data:Janet_Bryce ;
+    :isSiblingOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSonOf data:Janet_Bryce .
+
+data:Janet_Bryce a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten ;
+    :hasSex data:female ;
+    :hasSister data:Janet_Bryce ;
+    :hasSon data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAncestorOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAuntOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBloodrelationOf data:Janet_Bryce ;
+    :isMotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isParentOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSiblingOf data:Janet_Bryce ;
+    :isSisterOf data:Janet_Bryce .
+
+data:Lord_Ivar_Mountbatten a :Man,
+        :Person ;
+    :hasAncestor data:Janet_Bryce ;
+    :hasBrother data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasMother data:Janet_Bryce ;
+    :hasParent data:Janet_Bryce ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBrotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isChildOf data:Janet_Bryce ;
+    :isSiblingOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSonOf data:Janet_Bryce .
+

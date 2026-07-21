@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Donata_of_Mecklenburg a :Person ;
+    :hasParent data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia ;
+    :hasSex data:female .
+
+data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :hasSex data:male .
+
+data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin a :Person ;
+    :hasParent data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :hasSex data:male .
+
+data:Ernst_August-_Crown_Prince_of_Hanover a :Person ;
+    :hasSex data:male .
+
+data:Princess_Barbara_of_Prussia a :Person ;
+    :hasSex data:female .
+
+data:Thyra-_Crown_Princess_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:Frederick_Francis_IV a :Person ;
+    :hasSex data:male .
+
+data:Princess_Alexandra_of_Hanover a :Person ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

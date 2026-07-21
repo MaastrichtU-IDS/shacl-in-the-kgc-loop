@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Rufus_Gilman a :Person ;
+    :hasParent data:George_Gilman,
+        data:Lady_Rose_Windsor ;
+    :hasSex data:male .
+
+data:Birgitte-_Duchess_of_Gloucester a :Person ;
+    :hasSex data:female .
+
+data:George_Gilman a :Person ;
+    :hasSex data:male .
+
+data:Lady_Rose_Windsor a :Person ;
+    :hasParent data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:female .
+
+data:Prince_Richard-_Duke_of_Gloucester a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Duke_Wilhelm-_Duke_of_Württemberg a :Man,
+        :Person ;
+    :hasBrother data:Duke_Wilhelm-_Duke_of_Württemberg ;
+    :hasRelation data:Duke_Wilhelm-_Duke_of_Württemberg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Wilhelm-_Duke_of_Württemberg ;
+    :isBrotherOf data:Duke_Wilhelm-_Duke_of_Württemberg ;
+    :isSiblingOf data:Duke_Wilhelm-_Duke_of_Württemberg .
+

@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Arthur_Wellesley-_Earl_of_Mornington a :Person ;
+    :hasParent data:Charles_Wellesley-_9th_Duke_of_Wellington ;
+    :hasSex data:male .
+
+data:Lady_Charlotte_Wellesley a :Person ;
+    :hasParent data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :hasSex data:female .
+
+data:Lady_Mary_Wellesley a :Person ;
+    :hasParent data:Charles_Wellesley-_9th_Duke_of_Wellington,
+        data:Princess_Antonia_of_Prussia ;
+    :hasSex data:female .
+
+data:Brigid_Guinness a :Person ;
+    :hasSex data:female .
+
+data:Prince_Frederick_of_Prussia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Antonia_of_Prussia a :Person ;
+    :hasParent data:Brigid_Guinness,
+        data:Prince_Frederick_of_Prussia ;
+    :hasSex data:female .
+
+data:Charles_Wellesley-_9th_Duke_of_Wellington a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

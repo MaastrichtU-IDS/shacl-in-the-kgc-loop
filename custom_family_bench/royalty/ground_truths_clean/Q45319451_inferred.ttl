@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Alexandra_Blahova a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Tatiana_von_Preussen ;
+    :hasDaughter data:Tatiana_von_Preussen ;
+    :hasRelation data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia,
+        data:Tatiana_von_Preussen ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_Blahova ;
+    :isAncestorOf data:Tatiana_von_Preussen ;
+    :isAuntOf data:Tatiana_von_Preussen ;
+    :isBloodrelationOf data:Alexandra_Blahova ;
+    :isMotherOf data:Tatiana_von_Preussen ;
+    :isParentOf data:Tatiana_von_Preussen ;
+    :isSiblingOf data:Alexandra_Blahova ;
+    :isSisterOf data:Alexandra_Blahova .
+
+data:Prince_Andreas_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Andreas_of_Prussia ;
+    :hasChild data:Tatiana_von_Preussen ;
+    :hasDaughter data:Tatiana_von_Preussen ;
+    :hasRelation data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia,
+        data:Tatiana_von_Preussen ;
+    :hasSex data:male ;
+    :isAncestorOf data:Tatiana_von_Preussen ;
+    :isBloodrelationOf data:Prince_Andreas_of_Prussia ;
+    :isBrotherOf data:Prince_Andreas_of_Prussia ;
+    :isFatherOf data:Tatiana_von_Preussen ;
+    :isParentOf data:Tatiana_von_Preussen ;
+    :isSiblingOf data:Prince_Andreas_of_Prussia ;
+    :isUncleOf data:Tatiana_von_Preussen .
+
+data:Tatiana_von_Preussen a :Person,
+        :Woman ;
+    :hasAncestor data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia ;
+    :hasFather data:Prince_Andreas_of_Prussia ;
+    :hasMother data:Alexandra_Blahova ;
+    :hasParent data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia ;
+    :hasRelation data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia,
+        data:Tatiana_von_Preussen ;
+    :hasSex data:female ;
+    :hasSister data:Tatiana_von_Preussen ;
+    :isBloodrelationOf data:Tatiana_von_Preussen ;
+    :isChildOf data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia ;
+    :isDaughterOf data:Alexandra_Blahova,
+        data:Prince_Andreas_of_Prussia ;
+    :isSiblingOf data:Tatiana_von_Preussen ;
+    :isSisterOf data:Tatiana_von_Preussen .
+

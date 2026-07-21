@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Adélaïde_de_Clermont-Tonnerre a :Person,
+        :Woman ;
+    :hasRelation data:Adélaïde_de_Clermont-Tonnerre ;
+    :hasSex data:female ;
+    :hasSister data:Adélaïde_de_Clermont-Tonnerre ;
+    :isBloodrelationOf data:Adélaïde_de_Clermont-Tonnerre ;
+    :isSiblingOf data:Adélaïde_de_Clermont-Tonnerre ;
+    :isSisterOf data:Adélaïde_de_Clermont-Tonnerre .
+

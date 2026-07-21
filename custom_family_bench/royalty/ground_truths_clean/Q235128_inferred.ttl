@@ -1,0 +1,116 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Infanta_Elena-_Duchess_of_Lugo a :Person,
+        :Woman ;
+    :hasRelation data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isBloodrelationOf data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSiblingOf data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSisterOf data:Infanta_Elena-_Duchess_of_Lugo .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Man,
+        :Person ;
+    :hasBrother data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasRelation data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBrotherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isSiblingOf data:Infante_Carlos-_Duke_of_Calabria .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Juan-_Count_of_Barcelona .
+
+data:Infante_Juan-_Count_of_Barcelona a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Juan-_Count_of_Barcelona ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII ;
+    :isSiblingOf data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII .
+
+data:Prince_Philippe-_Count_of_Paris a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philippe-_Count_of_Paris ;
+    :hasChild data:Princess_Louise_of_Orléans ;
+    :hasDaughter data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_Louise_of_Orléans ;
+    :isBloodrelationOf data:Prince_Philippe-_Count_of_Paris ;
+    :isBrotherOf data:Prince_Philippe-_Count_of_Paris ;
+    :isFatherOf data:Princess_Louise_of_Orléans ;
+    :isParentOf data:Princess_Louise_of_Orléans ;
+    :isSiblingOf data:Prince_Philippe-_Count_of_Paris ;
+    :isUncleOf data:Princess_Louise_of_Orléans .
+
+data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasMother data:Princess_Louise_of_Orléans ;
+    :hasParent data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isBloodrelationOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isChildOf data:Princess_Louise_of_Orléans ;
+    :isDaughterOf data:Princess_Louise_of_Orléans ;
+    :isSiblingOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isSisterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona .
+
+data:Princess_Louise_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Philippe-_Count_of_Paris ;
+    :hasChild data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasDaughter data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasFather data:Prince_Philippe-_Count_of_Paris ;
+    :hasParent data:Prince_Philippe-_Count_of_Paris ;
+    :hasRelation data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Prince_Philippe-_Count_of_Paris,
+        data:Princess_Louise_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Louise_of_Orléans ;
+    :isAncestorOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isAuntOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isBloodrelationOf data:Princess_Louise_of_Orléans ;
+    :isChildOf data:Prince_Philippe-_Count_of_Paris ;
+    :isDaughterOf data:Prince_Philippe-_Count_of_Paris ;
+    :isMotherOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isParentOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isSiblingOf data:Princess_Louise_of_Orléans ;
+    :isSisterOf data:Princess_Louise_of_Orléans .
+

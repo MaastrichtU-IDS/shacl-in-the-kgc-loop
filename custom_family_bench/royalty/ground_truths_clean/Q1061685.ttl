@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Princess_Alexia_of_the_Netherlands a :Person ;
+    :hasParent data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Queen_Máxima_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:William_Alexander_of_the_Netherlands a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

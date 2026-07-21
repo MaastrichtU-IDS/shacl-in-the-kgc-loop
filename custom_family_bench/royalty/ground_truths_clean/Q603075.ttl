@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso-_Prince_of_Asturias a :Person ;
+    :hasParent data:Alfonso_XIII ;
+    :hasSex data:male .
+
+data:Carmen_Martínez-Bordiú_y_Franco a :Person ;
+    :hasSex data:female .
+
+data:Prince_Alfonso_de_Bourbon-_Duke_of_Cádiz a :Person ;
+    :hasParent data:Emmanuelle_de_Dampierre,
+        data:Infante_Jaime-_Duke_of_Segovia ;
+    :hasSex data:male .
+
+data:Emmanuelle_de_Dampierre a :Person ;
+    :hasSex data:female .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Person ;
+    :hasParent data:Alfonso_XIII ;
+    :hasSex data:male .
+
+data:Alfonso_XIII a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

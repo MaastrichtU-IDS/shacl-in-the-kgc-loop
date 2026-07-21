@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Isabelle_of_Orléans-Braganza a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :hasDaughter data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :hasRelation data:Duchess_Diane-_Duchess_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza ;
+    :hasSex data:female ;
+    :hasSister data:Isabelle_of_Orléans-Braganza ;
+    :isAncestorOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isAuntOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Isabelle_of_Orléans-Braganza ;
+    :isMotherOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isParentOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isSiblingOf data:Isabelle_of_Orléans-Braganza ;
+    :isSisterOf data:Isabelle_of_Orléans-Braganza .
+
+data:Duchess_Diane-_Duchess_of_Württemberg a :Person,
+        :Woman ;
+    :hasAncestor data:Isabelle_of_Orléans-Braganza ;
+    :hasMother data:Isabelle_of_Orléans-Braganza ;
+    :hasParent data:Isabelle_of_Orléans-Braganza ;
+    :hasRelation data:Duchess_Diane-_Duchess_of_Württemberg,
+        data:Isabelle_of_Orléans-Braganza ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isChildOf data:Isabelle_of_Orléans-Braganza ;
+    :isDaughterOf data:Isabelle_of_Orléans-Braganza ;
+    :isSiblingOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isSisterOf data:Duchess_Diane-_Duchess_of_Württemberg .
+

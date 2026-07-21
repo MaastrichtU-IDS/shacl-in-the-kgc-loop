@@ -1,0 +1,127 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Ernst_August-_Duke_of_Brunswick a :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick .
+
+data:Princess_Caroline_of_Monaco a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Caroline_of_Monaco ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Caroline_of_Monaco ;
+    :isBloodrelationOf data:Princess_Caroline_of_Monaco ;
+    :isSiblingOf data:Princess_Caroline_of_Monaco ;
+    :isSisterOf data:Princess_Caroline_of_Monaco .
+
+data:Chantal_Hochuli a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasRelation data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Chantal_Hochuli ;
+    :hasSon data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isAncestorOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isAuntOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isBloodrelationOf data:Chantal_Hochuli ;
+    :isMotherOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isParentOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isSiblingOf data:Chantal_Hochuli ;
+    :isSisterOf data:Chantal_Hochuli .
+
+data:Ernst_August-_Prince_of_Hanover_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasChild data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasRelation data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isAncestorOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isFatherOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isParentOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isUncleOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover .
+
+data:Prince_Christian_of_Hanover a :Man,
+        :Person ;
+    :hasAncestor data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasBrother data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasMother data:Chantal_Hochuli ;
+    :hasParent data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasRelation data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isBrotherOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isChildOf data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isSiblingOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isSonOf data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 .
+
+data:Prince_Ernst_August_of_Hanover a :Man,
+        :Person ;
+    :hasAncestor data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasBrother data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasMother data:Chantal_Hochuli ;
+    :hasParent data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasRelation data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isBrotherOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isChildOf data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isSiblingOf data:Prince_Christian_of_Hanover,
+        data:Prince_Ernst_August_of_Hanover ;
+    :isSonOf data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 .
+

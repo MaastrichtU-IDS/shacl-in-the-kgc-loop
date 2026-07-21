@@ -1,0 +1,172 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Infanta_María_Cristina_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Juan-_Count_of_Barcelona ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_Cristina_of_Spain ;
+    :isAuntOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII ;
+    :isDaughterOf data:Alfonso_XIII ;
+    :isSiblingOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSisterOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona .
+
+data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasRelation data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasSon data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isAuntOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isMotherOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isSisterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasDaughter data:Infanta_María_Cristina_of_Spain ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Alfonso_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :hasSon data:Infante_Juan-_Count_of_Barcelona ;
+    :isAncestorOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Alfonso_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isParentOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona .
+
+data:Infante_Alfonso_of_Spain a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Alfonso_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona .
+
+data:Juan_Carlos_I_of_Spain a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasBrother data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Infante_Juan-_Count_of_Barcelona ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Alfonso_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSiblingOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Infante_Juan-_Count_of_Barcelona .
+
+data:Infante_Juan-_Count_of_Barcelona a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasBrother data:Infante_Juan-_Count_of_Barcelona ;
+    :hasChild data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alfonso_XIII,
+        data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Alfonso_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_María_Cristina_of_Spain ;
+    :hasSon data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isBrotherOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isChildOf data:Alfonso_XIII ;
+    :isFatherOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infanta_María_Cristina_of_Spain,
+        data:Infante_Juan-_Count_of_Barcelona ;
+    :isSonOf data:Alfonso_XIII ;
+    :isUncleOf data:Infante_Alfonso_of_Spain,
+        data:Juan_Carlos_I_of_Spain .
+

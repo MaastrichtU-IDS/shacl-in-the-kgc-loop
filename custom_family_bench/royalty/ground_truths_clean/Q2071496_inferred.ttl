@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Astrid-_Archduchess_of_Austria-Este a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :hasRelation data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este,
+        data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSon data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isAncestorOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isAuntOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isBloodrelationOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isMotherOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isParentOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isSiblingOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSisterOf data:Princess_Astrid-_Archduchess_of_Austria-Este .
+
+data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasBrother data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :hasMother data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasParent data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasRelation data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este,
+        data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isBrotherOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isChildOf data:Princess_Astrid-_Archduchess_of_Austria-Este ;
+    :isSiblingOf data:Prince_Amedeo-_Hereditary_Archduke_of_Austria-Este ;
+    :isSonOf data:Princess_Astrid-_Archduchess_of_Austria-Este .
+

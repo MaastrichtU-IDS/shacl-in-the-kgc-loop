@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Mariam_de_Bagration a :Person ;
+    :hasParent data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:female .
+
+data:Irakli_Bagration_of_Mukhrani a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

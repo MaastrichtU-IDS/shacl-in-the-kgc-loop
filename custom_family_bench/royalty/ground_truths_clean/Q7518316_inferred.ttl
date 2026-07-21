@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Michael_Bowes-Lyon a :Man,
+        :Person ;
+    :hasBrother data:Michael_Bowes-Lyon ;
+    :hasRelation data:Michael_Bowes-Lyon ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon ;
+    :isBrotherOf data:Michael_Bowes-Lyon ;
+    :isSiblingOf data:Michael_Bowes-Lyon .
+
+data:Isobel_Weatherall a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne,
+        data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:female ;
+    :hasSister data:Isobel_Weatherall ;
+    :hasSon data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAncestorOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAuntOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBloodrelationOf data:Isobel_Weatherall ;
+    :isMotherOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isParentOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Isobel_Weatherall ;
+    :isSisterOf data:Isobel_Weatherall .
+
+data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasChild data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne,
+        data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:male ;
+    :hasSon data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isAncestorOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBloodrelationOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBrotherOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isFatherOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isParentOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isUncleOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne .
+
+data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne a :Man,
+        :Person ;
+    :hasAncestor data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasBrother data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasFather data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasMother data:Isobel_Weatherall ;
+    :hasParent data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasRelation data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne,
+        data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isBrotherOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isChildOf data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSiblingOf data:Simon_Bowes-Lyon-_19th_Earl_of_Strathmore_and_Kinghorne ;
+    :isSonOf data:Isobel_Weatherall,
+        data:Michael_Bowes-Lyon-_18th_Earl_of_Strathmore_and_Kinghorne .
+

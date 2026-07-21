@@ -1,0 +1,50 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Frederik_X_of_Denmark a :Person ;
+    :hasParent data:Margrethe_II_of_Denmark ;
+    :hasSex data:male .
+
+data:Marie-Chantal-_Crown_Princess_of_Greece a :Person ;
+    :hasSex data:female .
+
+data:Prince_Nikolaos_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Constantine_II_of_Greece,
+        data:Queen_Anne-Marie_of_Greece ;
+    :hasSex data:male .
+
+data:Alexandrine_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:female .
+
+data:Christian_X_of_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Constantine_II_of_Greece a :Person ;
+    :hasParent data:Frederica_of_Hanover ;
+    :hasSex data:male .
+
+data:Frederica_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:Margrethe_II_of_Denmark a :Person ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasSex data:female .
+
+data:Queen_Anne-Marie_of_Greece a :Person ;
+    :hasParent data:Frederik_IX_of_Denmark,
+        data:Ingrid_of_Sweden ;
+    :hasSex data:female .
+
+data:Frederik_IX_of_Denmark a :Person ;
+    :hasParent data:Alexandrine_of_Mecklenburg-Schwerin,
+        data:Christian_X_of_Denmark ;
+    :hasSex data:male .
+
+data:Ingrid_of_Sweden a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

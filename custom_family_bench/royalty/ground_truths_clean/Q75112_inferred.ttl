@@ -1,0 +1,151 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederick_Francis_III a :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_III ;
+    :hasRelation data:Frederick_Francis_III ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Francis_III ;
+    :isBrotherOf data:Frederick_Francis_III ;
+    :isSiblingOf data:Frederick_Francis_III .
+
+data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia a :Person,
+        :Woman ;
+    :hasRelation data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isBloodrelationOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isSiblingOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:female ;
+    :hasSister data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasSon data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isAuntOf data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isMotherOf data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isSisterOf data:Augusta_Victoria_of_Schleswig-Holstein .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Wilhelm-_German_Crown_Prince .
+
+data:Prince_Hubertus_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasBrother data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Wilhelm-_German_Crown_Prince ;
+    :hasParent data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Alexandrine_of_Prussia ;
+    :isBloodrelationOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isBrotherOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isChildOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isSonOf data:Wilhelm-_German_Crown_Prince .
+
+data:Princess_Alexandrine_of_Prussia a :Person,
+        :Woman ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasBrother data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Wilhelm-_German_Crown_Prince ;
+    :hasParent data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandrine_of_Prussia ;
+    :isBloodrelationOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isChildOf data:Wilhelm-_German_Crown_Prince ;
+    :isDaughterOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isSisterOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia .
+
+data:Wilhelm-_German_Crown_Prince a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasBrother data:Wilhelm-_German_Crown_Prince ;
+    :hasChild data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :hasDaughter data:Princess_Alexandrine_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasMother data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Hubertus_of_Prussia ;
+    :isAncestorOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isBloodrelationOf data:Wilhelm-_German_Crown_Prince ;
+    :isBrotherOf data:Wilhelm-_German_Crown_Prince ;
+    :isChildOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isFatherOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isParentOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia ;
+    :isSiblingOf data:Wilhelm-_German_Crown_Prince ;
+    :isSonOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isUncleOf data:Prince_Hubertus_of_Prussia,
+        data:Princess_Alexandrine_of_Prussia .
+

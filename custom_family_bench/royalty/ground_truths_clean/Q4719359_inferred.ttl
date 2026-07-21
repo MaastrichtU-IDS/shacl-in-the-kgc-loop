@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:David_Lascelles-_8th_Earl_of_Harewood a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :hasChild data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :hasRelation data:Alexander_Lascelles-_Viscount_Lascelles,
+        data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isAncestorOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isBloodrelationOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isBrotherOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isFatherOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isParentOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isSiblingOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isUncleOf data:Alexander_Lascelles-_Viscount_Lascelles .
+
+data:Margaret_Messenger a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :hasRelation data:Alexander_Lascelles-_Viscount_Lascelles,
+        data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :hasSex data:female ;
+    :hasSister data:Margaret_Messenger ;
+    :hasSon data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isAncestorOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isAuntOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isBloodrelationOf data:Margaret_Messenger ;
+    :isMotherOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isParentOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isSiblingOf data:Margaret_Messenger ;
+    :isSisterOf data:Margaret_Messenger .
+
+data:Alexander_Lascelles-_Viscount_Lascelles a :Man,
+        :Person ;
+    :hasAncestor data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :hasBrother data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :hasFather data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :hasMother data:Margaret_Messenger ;
+    :hasParent data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :hasRelation data:Alexander_Lascelles-_Viscount_Lascelles,
+        data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isBrotherOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isChildOf data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger ;
+    :isSiblingOf data:Alexander_Lascelles-_Viscount_Lascelles ;
+    :isSonOf data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:Margaret_Messenger .
+

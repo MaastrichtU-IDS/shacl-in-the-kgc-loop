@@ -1,0 +1,80 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Isabelle_dOrléans_1 a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Isabelle_dOrléans_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans_1 ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans_1 ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans_1 ;
+    :isSisterOf data:Princess_Isabelle_dOrléans_1 .
+
+data:Amélie_of_Orléans a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_María_Isabel_of_Orléans ;
+    :hasBrother data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :hasMother data:Princess_María_Isabel_of_Orléans ;
+    :hasParent data:Princess_María_Isabel_of_Orléans ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Amélie_of_Orléans ;
+    :isBloodrelationOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isChildOf data:Princess_María_Isabel_of_Orléans ;
+    :isDaughterOf data:Princess_María_Isabel_of_Orléans ;
+    :isSiblingOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isSisterOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier .
+
+data:Ferdinand_dOrléans-_Duke_of_Montpensier a :Man,
+        :Person ;
+    :hasAncestor data:Princess_María_Isabel_of_Orléans ;
+    :hasBrother data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :hasMother data:Princess_María_Isabel_of_Orléans ;
+    :hasParent data:Princess_María_Isabel_of_Orléans ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:male ;
+    :hasSister data:Amélie_of_Orléans ;
+    :isBloodrelationOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isBrotherOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isChildOf data:Princess_María_Isabel_of_Orléans ;
+    :isSiblingOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isSonOf data:Princess_María_Isabel_of_Orléans .
+
+data:Princess_María_Isabel_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :hasDaughter data:Amélie_of_Orléans ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier,
+        data:Princess_María_Isabel_of_Orléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_María_Isabel_of_Orléans ;
+    :hasSon data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isAncestorOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isAuntOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isBloodrelationOf data:Princess_María_Isabel_of_Orléans ;
+    :isMotherOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isParentOf data:Amélie_of_Orléans,
+        data:Ferdinand_dOrléans-_Duke_of_Montpensier ;
+    :isSiblingOf data:Princess_María_Isabel_of_Orléans ;
+    :isSisterOf data:Princess_María_Isabel_of_Orléans .
+

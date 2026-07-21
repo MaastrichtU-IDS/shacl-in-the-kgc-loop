@@ -1,0 +1,66 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Duchess_Marie_of_Mecklenburg-Strelitz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Ernst_August_of_Lippe ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Strelitz,
+        data:Prince_Ernst_August_of_Lippe,
+        data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :hasSon data:Prince_Ernst_August_of_Lippe ;
+    :isAncestorOf data:Prince_Ernst_August_of_Lippe,
+        data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isAuntOf data:Prince_Ernst_August_of_Lippe ;
+    :isBloodrelationOf data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :isMotherOf data:Prince_Ernst_August_of_Lippe ;
+    :isParentOf data:Prince_Ernst_August_of_Lippe ;
+    :isSiblingOf data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :isSisterOf data:Duchess_Marie_of_Mecklenburg-Strelitz .
+
+data:Prince_Friedrich_Wilhelm_of_Lippe a :Man,
+        :Person ;
+    :hasAncestor data:Duchess_Marie_of_Mecklenburg-Strelitz,
+        data:Prince_Ernst_August_of_Lippe ;
+    :hasBrother data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :hasFather data:Prince_Ernst_August_of_Lippe ;
+    :hasParent data:Prince_Ernst_August_of_Lippe ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Strelitz,
+        data:Prince_Ernst_August_of_Lippe,
+        data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isBrotherOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isChildOf data:Prince_Ernst_August_of_Lippe ;
+    :isSiblingOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isSonOf data:Prince_Ernst_August_of_Lippe .
+
+data:Prince_Ernst_August_of_Lippe a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :hasBrother data:Prince_Ernst_August_of_Lippe ;
+    :hasChild data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :hasMother data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :hasParent data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Strelitz,
+        data:Prince_Ernst_August_of_Lippe,
+        data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isAncestorOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isBloodrelationOf data:Prince_Ernst_August_of_Lippe ;
+    :isBrotherOf data:Prince_Ernst_August_of_Lippe ;
+    :isChildOf data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :isFatherOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isParentOf data:Prince_Friedrich_Wilhelm_of_Lippe ;
+    :isSiblingOf data:Prince_Ernst_August_of_Lippe ;
+    :isSonOf data:Duchess_Marie_of_Mecklenburg-Strelitz ;
+    :isUncleOf data:Prince_Friedrich_Wilhelm_of_Lippe .
+

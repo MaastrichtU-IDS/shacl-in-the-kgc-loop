@@ -1,0 +1,52 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:August_Brooksbank a :Person ;
+    :hasParent data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :hasSex data:male .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Ernest_Brooksbank a :Person ;
+    :hasParent data:Jack_Brooksbank,
+        data:Princess_Eugenie_of_York ;
+    :hasSex data:male .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasSex data:male .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasSex data:female .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasSex data:female .
+
+data:Sarah_Ferguson a :Person ;
+    :hasSex data:female .
+
+data:Elizabeth_II a :Person ;
+    :hasParent data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:Jack_Brooksbank a :Person ;
+    :hasSex data:male .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:Princess_Eugenie_of_York a :Person ;
+    :hasParent data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

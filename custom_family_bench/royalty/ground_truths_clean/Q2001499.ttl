@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Sibilla_of_Luxembourg a :Person ;
+    :hasParent data:Olimpia_Torlonia,
+        data:Paul-Annick_Weiller ;
+    :hasSex data:female .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Person ;
+    :hasSex data:male .
+
+data:Infanta_Beatriz_of_Spain a :Person ;
+    :hasSex data:female .
+
+data:Olimpia_Torlonia a :Person ;
+    :hasParent data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasSex data:female .
+
+data:Paul-Annick_Weiller a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Archduchess_Sophie-_Princess_of_Windisch-Graetz a :Person ;
+    :hasParent data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Archduchess_Helene-_Archduchess_Ferdinand_of_Austria a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

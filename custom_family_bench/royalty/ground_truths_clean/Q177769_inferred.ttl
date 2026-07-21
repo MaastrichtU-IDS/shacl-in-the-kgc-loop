@@ -1,0 +1,234 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Bernhard_III-_Duke_of_Saxe-Meiningen a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Bernhard_III-_Duke_of_Saxe-Meiningen ;
+    :hasChild data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :hasDaughter data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isBloodrelationOf data:Bernhard_III-_Duke_of_Saxe-Meiningen ;
+    :isBrotherOf data:Bernhard_III-_Duke_of_Saxe-Meiningen ;
+    :isFatherOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isParentOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isSiblingOf data:Bernhard_III-_Duke_of_Saxe-Meiningen ;
+    :isUncleOf data:Princess_Feodora_of_Saxe-Meiningen_1 .
+
+data:Frederick_III-_German_Emperor a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_III-_German_Emperor ;
+    :hasChild data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :hasDaughter data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Wilhelm_II ;
+    :isAncestorOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isBloodrelationOf data:Frederick_III-_German_Emperor ;
+    :isBrotherOf data:Frederick_III-_German_Emperor ;
+    :isFatherOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isParentOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isSiblingOf data:Frederick_III-_German_Emperor ;
+    :isUncleOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II .
+
+data:Princess_Feodora_of_Saxe-Meiningen_1 a :Person,
+        :Woman ;
+    :hasAncestor data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Victoria-_Princess_Royal ;
+    :hasFather data:Bernhard_III-_Duke_of_Saxe-Meiningen ;
+    :hasMother data:Princess_Charlotte_of_Prussia ;
+    :hasParent data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Princess_Charlotte_of_Prussia ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isBloodrelationOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isChildOf data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Princess_Charlotte_of_Prussia ;
+    :isDaughterOf data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Princess_Charlotte_of_Prussia ;
+    :isSiblingOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isSisterOf data:Princess_Feodora_of_Saxe-Meiningen_1 .
+
+data:Victoria-_Princess_Royal a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :hasDaughter data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Victoria-_Princess_Royal ;
+    :hasSon data:Wilhelm_II ;
+    :isAncestorOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isAuntOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isBloodrelationOf data:Victoria-_Princess_Royal ;
+    :isMotherOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isParentOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isSiblingOf data:Victoria-_Princess_Royal ;
+    :isSisterOf data:Victoria-_Princess_Royal .
+
+data:Princess_Margaret_of_Prussia a :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Wilhelm_II ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasMother data:Victoria-_Princess_Royal ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia ;
+    :isAuntOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isBloodrelationOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isDaughterOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isSiblingOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isSisterOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II .
+
+data:Wilhelm_II a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Wilhelm_II ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasMother data:Victoria-_Princess_Royal ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia ;
+    :isBloodrelationOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isBrotherOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isSiblingOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isSonOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isUncleOf data:Princess_Feodora_of_Saxe-Meiningen_1 .
+
+data:Princess_Charlotte_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :hasDaughter data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :hasFather data:Frederick_III-_German_Emperor ;
+    :hasMother data:Victoria-_Princess_Royal ;
+    :hasParent data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :hasRelation data:Bernhard_III-_Duke_of_Saxe-Meiningen,
+        data:Frederick_III-_German_Emperor,
+        data:Princess_Charlotte_of_Prussia,
+        data:Princess_Feodora_of_Saxe-Meiningen_1,
+        data:Princess_Margaret_of_Prussia,
+        data:Victoria-_Princess_Royal,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia ;
+    :isAncestorOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isAuntOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isBloodrelationOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isChildOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isDaughterOf data:Frederick_III-_German_Emperor,
+        data:Victoria-_Princess_Royal ;
+    :isMotherOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isParentOf data:Princess_Feodora_of_Saxe-Meiningen_1 ;
+    :isSiblingOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II ;
+    :isSisterOf data:Princess_Charlotte_of_Prussia,
+        data:Princess_Margaret_of_Prussia,
+        data:Wilhelm_II .
+

@@ -1,0 +1,38 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Prince_Hugo_de_Bourbon_de_Parme a :Person ;
+    :hasParent data:Brigitte_Klynstra,
+        data:Prince_Carlos-_Hereditary_Duke_of_Parma ;
+    :hasSex data:male .
+
+data:Princess_Christina_of_the_Netherlands a :Person ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Brigitte_Klynstra a :Person ;
+    :hasSex data:female .
+
+data:Prince_Carlos-_Hereditary_Duke_of_Parma a :Person ;
+    :hasParent data:Prince_Carlos_Hugo-_Duke_of_Parma,
+        data:Princess_Irene_of_the_Netherlands ;
+    :hasSex data:male .
+
+data:Prince_Carlos_Hugo-_Duke_of_Parma a :Person ;
+    :hasSex data:male .
+
+data:Princess_Irene_of_the_Netherlands a :Person ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

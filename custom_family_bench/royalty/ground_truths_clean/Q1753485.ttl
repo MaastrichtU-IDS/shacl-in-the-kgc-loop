@@ -1,0 +1,31 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Margareta_of_Romania a :Person ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female .
+
+data:Nicholas_de_Roumanie a :Person ;
+    :hasParent data:Princess_Elena_of_Romania,
+        data:Robin_Medforth-Mills ;
+    :hasSex data:male .
+
+data:Princess_Elena_of_Romania a :Person ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female .
+
+data:Robin_Medforth-Mills a :Person ;
+    :hasSex data:male .
+
+data:Michael_I_of_Romania a :Person ;
+    :hasSex data:male .
+
+data:Queen_Anne_of_Romania a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

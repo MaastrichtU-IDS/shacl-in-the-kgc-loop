@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alexander_Elphinstone-_19th_Lord_Elphinstone a :Person ;
+    :hasParent data:James_Elphinstone-_18th_Lord_Elphinstone,
+        data:Willa_Chetwode ;
+    :hasSex data:male .
+
+data:Andrew_Elphinstone a :Person ;
+    :hasSex data:male .
+
+data:James_Elphinstone-_18th_Lord_Elphinstone a :Person ;
+    :hasParent data:Andrew_Elphinstone ;
+    :hasSex data:male .
+
+data:Willa_Chetwode a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Heinrich_XIII_Prinz_Reuss a :Man,
+        :Person ;
+    :hasBrother data:Heinrich_XIII_Prinz_Reuss ;
+    :hasRelation data:Heinrich_XIII_Prinz_Reuss ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Heinrich_XIII_Prinz_Reuss ;
+    :isBrotherOf data:Heinrich_XIII_Prinz_Reuss ;
+    :isSiblingOf data:Heinrich_XIII_Prinz_Reuss .
+

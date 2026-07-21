@@ -1,0 +1,38 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Edward_VIII a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:George_VI a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Mary-_Princess_Royal_and_Countess_of_Harewood a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:female .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasParent data:Prince_George-_Duke_of_Kent,
+        data:Princess_Marina_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Prince_Henry-_Duke_of_Gloucester a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Prince_George-_Duke_of_Kent a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

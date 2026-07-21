@@ -1,0 +1,100 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:María_de_las_Mercedes-_Princess_of_Asturias a :Person,
+        :Woman ;
+    :hasRelation data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :hasSex data:female ;
+    :hasSister data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isBloodrelationOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isSiblingOf data:María_de_las_Mercedes-_Princess_of_Asturias ;
+    :isSisterOf data:María_de_las_Mercedes-_Princess_of_Asturias .
+
+data:Sofía_Landaluce_y_Melgarejo a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasRelation data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo,
+        data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasSex data:female ;
+    :hasSister data:Sofía_Landaluce_y_Melgarejo ;
+    :hasSon data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isAncestorOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isAuntOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isBloodrelationOf data:Sofía_Landaluce_y_Melgarejo ;
+    :isMotherOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isParentOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isSiblingOf data:Sofía_Landaluce_y_Melgarejo ;
+    :isSisterOf data:Sofía_Landaluce_y_Melgarejo .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasChild data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasRelation data:Infante_Carlos-_Duke_of_Calabria,
+        data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo,
+        data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Pedro-_Duke_of_Calabria ;
+    :isAncestorOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo,
+        data:Prince_Pedro-_Duke_of_Calabria ;
+    :isBloodrelationOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBrotherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isFatherOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isParentOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isSiblingOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isUncleOf data:Prince_Pedro-_Duke_of_Calabria .
+
+data:Prince_Pedro-_Duke_of_Calabria a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasBrother data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasChild data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasFather data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasParent data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasRelation data:Infante_Carlos-_Duke_of_Calabria,
+        data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo,
+        data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasSex data:male ;
+    :hasSon data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isAncestorOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isBloodrelationOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isBrotherOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isChildOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isFatherOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isParentOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isSiblingOf data:Prince_Pedro-_Duke_of_Calabria ;
+    :isSonOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isUncleOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Man,
+        :Person ;
+    :hasAncestor data:Infante_Carlos-_Duke_of_Calabria,
+        data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasBrother data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :hasFather data:Prince_Pedro-_Duke_of_Calabria ;
+    :hasMother data:Sofía_Landaluce_y_Melgarejo ;
+    :hasParent data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasRelation data:Infante_Carlos-_Duke_of_Calabria,
+        data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo,
+        data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isBrotherOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isChildOf data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo ;
+    :isSiblingOf data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo ;
+    :isSonOf data:Prince_Pedro-_Duke_of_Calabria,
+        data:Sofía_Landaluce_y_Melgarejo .
+

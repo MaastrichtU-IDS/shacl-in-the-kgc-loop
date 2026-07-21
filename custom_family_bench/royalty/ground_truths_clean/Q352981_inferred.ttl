@@ -1,0 +1,255 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Mabel_of_Orange-Nassau a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :hasDaughter data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :hasRelation data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Mabel_of_Orange-Nassau ;
+    :isAncestorOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isAuntOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isBloodrelationOf data:Princess_Mabel_of_Orange-Nassau ;
+    :isMotherOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isParentOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isSiblingOf data:Princess_Mabel_of_Orange-Nassau ;
+    :isSisterOf data:Princess_Mabel_of_Orange-Nassau .
+
+data:Juliana_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Beatrix_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isAncestorOf data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAuntOf data:Beatrix_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:Beatrix_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands ;
+    :isSiblingOf data:Juliana_of_the_Netherlands ;
+    :isSisterOf data:Juliana_of_the_Netherlands .
+
+data:Prince_Claus-_Prince_Consort_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasChild data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasRelation data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAncestorOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isBloodrelationOf data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isBrotherOf data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isFatherOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isParentOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isUncleOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands .
+
+data:William_Alexander_of_the_Netherlands a :Man,
+        :Person ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasBrother data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasFather data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasMother data:Beatrix_of_the_Netherlands ;
+    :hasParent data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isBrotherOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSonOf data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isUncleOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau .
+
+data:Beatrix_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Juliana_of_the_Netherlands ;
+    :hasChild data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands ;
+    :hasSon data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAncestorOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAuntOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isBloodrelationOf data:Beatrix_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isParentOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands .
+
+data:Countess_Luana_of_Orange-Nassau a :Person,
+        :Woman ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasFather data:Prince_Friso_of_the_Netherlands ;
+    :hasMother data:Princess_Mabel_of_Orange-Nassau ;
+    :hasParent data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isBloodrelationOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isChildOf data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :isDaughterOf data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :isSiblingOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isSisterOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau .
+
+data:Countess_Zaria_of_Orange-Nassau a :Person,
+        :Woman ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasFather data:Prince_Friso_of_the_Netherlands ;
+    :hasMother data:Princess_Mabel_of_Orange-Nassau ;
+    :hasParent data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isBloodrelationOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isChildOf data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :isDaughterOf data:Prince_Friso_of_the_Netherlands,
+        data:Princess_Mabel_of_Orange-Nassau ;
+    :isSiblingOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isSisterOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau .
+
+data:Prince_Friso_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasBrother data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasChild data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :hasDaughter data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :hasFather data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasMother data:Beatrix_of_the_Netherlands ;
+    :hasParent data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau,
+        data:Juliana_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isAncestorOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isBloodrelationOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isBrotherOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isFatherOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isParentOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau ;
+    :isSiblingOf data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSonOf data:Beatrix_of_the_Netherlands,
+        data:Prince_Claus-_Prince_Consort_of_the_Netherlands ;
+    :isUncleOf data:Countess_Luana_of_Orange-Nassau,
+        data:Countess_Zaria_of_Orange-Nassau .
+

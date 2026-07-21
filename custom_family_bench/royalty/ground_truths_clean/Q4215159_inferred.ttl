@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Antônio_de_Orleans_e_Bragança a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Antônio_de_Orleans_e_Bragança ;
+    :hasChild data:Rafael_de_Orléans-Bragança ;
+    :hasRelation data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne,
+        data:Rafael_de_Orléans-Bragança ;
+    :hasSex data:male ;
+    :hasSon data:Rafael_de_Orléans-Bragança ;
+    :isAncestorOf data:Rafael_de_Orléans-Bragança ;
+    :isBloodrelationOf data:Antônio_de_Orleans_e_Bragança ;
+    :isBrotherOf data:Antônio_de_Orleans_e_Bragança ;
+    :isFatherOf data:Rafael_de_Orléans-Bragança ;
+    :isParentOf data:Rafael_de_Orléans-Bragança ;
+    :isSiblingOf data:Antônio_de_Orleans_e_Bragança ;
+    :isUncleOf data:Rafael_de_Orléans-Bragança .
+
+data:Princess_Christine_of_Ligne a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Rafael_de_Orléans-Bragança ;
+    :hasRelation data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne,
+        data:Rafael_de_Orléans-Bragança ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Christine_of_Ligne ;
+    :hasSon data:Rafael_de_Orléans-Bragança ;
+    :isAncestorOf data:Rafael_de_Orléans-Bragança ;
+    :isAuntOf data:Rafael_de_Orléans-Bragança ;
+    :isBloodrelationOf data:Princess_Christine_of_Ligne ;
+    :isMotherOf data:Rafael_de_Orléans-Bragança ;
+    :isParentOf data:Rafael_de_Orléans-Bragança ;
+    :isSiblingOf data:Princess_Christine_of_Ligne ;
+    :isSisterOf data:Princess_Christine_of_Ligne .
+
+data:Rafael_de_Orléans-Bragança a :Man,
+        :Person ;
+    :hasAncestor data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :hasBrother data:Rafael_de_Orléans-Bragança ;
+    :hasFather data:Antônio_de_Orleans_e_Bragança ;
+    :hasMother data:Princess_Christine_of_Ligne ;
+    :hasParent data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :hasRelation data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne,
+        data:Rafael_de_Orléans-Bragança ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Rafael_de_Orléans-Bragança ;
+    :isBrotherOf data:Rafael_de_Orléans-Bragança ;
+    :isChildOf data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne ;
+    :isSiblingOf data:Rafael_de_Orléans-Bragança ;
+    :isSonOf data:Antônio_de_Orleans_e_Bragança,
+        data:Princess_Christine_of_Ligne .
+

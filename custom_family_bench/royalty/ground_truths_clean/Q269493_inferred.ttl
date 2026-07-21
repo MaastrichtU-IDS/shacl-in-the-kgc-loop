@@ -1,0 +1,310 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Man,
+        :Person ;
+    :hasBrother data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isBrotherOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isSiblingOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Paul-Annick_Weiller a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Paul-Annick_Weiller ;
+    :hasChild data:Princess_Sibilla_of_Luxembourg ;
+    :hasDaughter data:Princess_Sibilla_of_Luxembourg ;
+    :hasRelation data:Paul-Annick_Weiller,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Paul-Annick_Weiller ;
+    :isBrotherOf data:Paul-Annick_Weiller ;
+    :isFatherOf data:Princess_Sibilla_of_Luxembourg ;
+    :isParentOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSiblingOf data:Paul-Annick_Weiller ;
+    :isUncleOf data:Princess_Sibilla_of_Luxembourg .
+
+data:Princess_Sibilla_of_Luxembourg a :Person,
+        :Woman ;
+    :hasAncestor data:Paul-Annick_Weiller ;
+    :hasFather data:Paul-Annick_Weiller ;
+    :hasParent data:Paul-Annick_Weiller ;
+    :hasRelation data:Paul-Annick_Weiller,
+        data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Princess_Sibilla_of_Luxembourg ;
+    :isChildOf data:Paul-Annick_Weiller ;
+    :isDaughterOf data:Paul-Annick_Weiller ;
+    :isSiblingOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSisterOf data:Princess_Sibilla_of_Luxembourg .
+
+data:Princess_Beatrice_of_the_United_Kingdom a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Victoria_Eugenie_of_Battenberg ;
+    :hasDaughter data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isAuntOf data:Victoria_Eugenie_of_Battenberg ;
+    :isBloodrelationOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isMotherOf data:Victoria_Eugenie_of_Battenberg ;
+    :isParentOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isSisterOf data:Princess_Beatrice_of_the_United_Kingdom .
+
+data:Alfonso_XII_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XII_of_Spain ;
+    :hasChild data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasDaughter data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSon data:Alfonso_XIII ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XII_of_Spain ;
+    :isBrotherOf data:Alfonso_XII_of_Spain ;
+    :isFatherOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isParentOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSiblingOf data:Alfonso_XII_of_Spain ;
+    :isUncleOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain .
+
+data:Maria_Christina_of_Austria a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasDaughter data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Maria_Christina_of_Austria ;
+    :hasSon data:Alfonso_XIII ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isAuntOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isBloodrelationOf data:Maria_Christina_of_Austria ;
+    :isMotherOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isParentOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSiblingOf data:Maria_Christina_of_Austria ;
+    :isSisterOf data:Maria_Christina_of_Austria .
+
+data:Infanta_Maria_Teresa_Isabel_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasMother data:Maria_Christina_of_Austria ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isAuntOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isChildOf data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :isDaughterOf data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSisterOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain .
+
+data:Victoria_Eugenie_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasChild data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasDaughter data:Infanta_Beatriz_of_Spain ;
+    :hasMother data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasParent data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :hasSon data:Alfonso-_Prince_of_Asturias ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isAuntOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Victoria_Eugenie_of_Battenberg ;
+    :isChildOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isDaughterOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isMotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Victoria_Eugenie_of_Battenberg .
+
+data:Alfonso-_Prince_of_Asturias a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isBrotherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSonOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg .
+
+data:Infanta_Beatriz_of_Spain a :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasBrother data:Alfonso-_Prince_of_Asturias ;
+    :hasFather data:Alfonso_XIII ;
+    :hasMother data:Victoria_Eugenie_of_Battenberg ;
+    :hasParent data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isChildOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isDaughterOf data:Alfonso_XIII,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSisterOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasDaughter data:Infanta_Beatriz_of_Spain ;
+    :hasFather data:Alfonso_XII_of_Spain ;
+    :hasMother data:Maria_Christina_of_Austria ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :hasRelation data:Alfonso-_Prince_of_Asturias,
+        data:Alfonso_XIII,
+        data:Alfonso_XII_of_Spain,
+        data:Infanta_Beatriz_of_Spain,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain,
+        data:Maria_Christina_of_Austria,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :hasSon data:Alfonso-_Prince_of_Asturias ;
+    :isAncestorOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isChildOf data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :isFatherOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isParentOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Infanta_Maria_Teresa_Isabel_of_Spain ;
+    :isSonOf data:Alfonso_XII_of_Spain,
+        data:Maria_Christina_of_Austria ;
+    :isUncleOf data:Alfonso-_Prince_of_Asturias,
+        data:Infanta_Beatriz_of_Spain .
+

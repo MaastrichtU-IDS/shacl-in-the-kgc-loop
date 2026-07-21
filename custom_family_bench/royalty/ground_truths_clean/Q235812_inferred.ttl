@@ -1,0 +1,296 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duchess_Marie_of_Mecklenburg-Schwerin a :Person,
+        :Woman ;
+    :hasRelation data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Duchess_Marie_of_Mecklenburg-Schwerin ;
+    :isSisterOf data:Duchess_Marie_of_Mecklenburg-Schwerin .
+
+data:Grand_Duchess_Kira_Kirillovna_of_Russia a :Person,
+        :Woman ;
+    :hasRelation data:Grand_Duchess_Kira_Kirillovna_of_Russia ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Kira_Kirillovna_of_Russia ;
+    :isBloodrelationOf data:Grand_Duchess_Kira_Kirillovna_of_Russia ;
+    :isSiblingOf data:Grand_Duchess_Kira_Kirillovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Kira_Kirillovna_of_Russia .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Augusta_Victoria_of_Schleswig-Holstein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:female ;
+    :hasSister data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasSon data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isAuntOf data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isMotherOf data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :isSisterOf data:Augusta_Victoria_of_Schleswig-Holstein .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Wilhelm-_German_Crown_Prince .
+
+data:Frederick_Francis_III a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_III ;
+    :hasChild data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :hasDaughter data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasSex data:male ;
+    :hasSon data:Frederick_Francis_IV ;
+    :isAncestorOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isBloodrelationOf data:Frederick_Francis_III ;
+    :isBrotherOf data:Frederick_Francis_III ;
+    :isFatherOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isParentOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isSiblingOf data:Frederick_Francis_III ;
+    :isUncleOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV .
+
+data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :hasDaughter data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSon data:Frederick_Francis_IV ;
+    :isAncestorOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isAuntOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isBloodrelationOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isMotherOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isParentOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isSiblingOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia .
+
+data:Frederick_Francis_IV a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasBrother data:Frederick_Francis_IV ;
+    :hasFather data:Frederick_Francis_III ;
+    :hasMother data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:male ;
+    :hasSister data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isBrotherOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isChildOf data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isSiblingOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isSonOf data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isUncleOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia .
+
+data:Wilhelm-_German_Crown_Prince a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasBrother data:Wilhelm-_German_Crown_Prince ;
+    :hasChild data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasMother data:Augusta_Victoria_of_Schleswig-Holstein ;
+    :hasParent data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isAncestorOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isBloodrelationOf data:Wilhelm-_German_Crown_Prince ;
+    :isBrotherOf data:Wilhelm-_German_Crown_Prince ;
+    :isChildOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isFatherOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isParentOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isSiblingOf data:Wilhelm-_German_Crown_Prince ;
+    :isSonOf data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Wilhelm_II ;
+    :isUncleOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia .
+
+data:Louis_Ferdinand-_Prince_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasBrother data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Wilhelm-_German_Crown_Prince ;
+    :hasMother data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isBrotherOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isChildOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isSonOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince .
+
+data:Prince_Hubertus_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasBrother data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Wilhelm-_German_Crown_Prince ;
+    :hasMother data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Augusta_Victoria_of_Schleswig-Holstein,
+        data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isBrotherOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isChildOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isSonOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince .
+
+data:Duchess_Cecilie_of_Mecklenburg-Schwerin a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasBrother data:Frederick_Francis_IV ;
+    :hasChild data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasFather data:Frederick_Francis_III ;
+    :hasMother data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasRelation data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia,
+        data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Cecilie_of_Mecklenburg-Schwerin ;
+    :hasSon data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isAncestorOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isAuntOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isBloodrelationOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isChildOf data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isDaughterOf data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :isMotherOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isParentOf data:Louis_Ferdinand-_Prince_of_Prussia,
+        data:Prince_Hubertus_of_Prussia ;
+    :isSiblingOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV ;
+    :isSisterOf data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV .
+

@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Rosie_Stancer a :Person ;
+    :hasParent data:Lady_Mary_Leveson-Gower,
+        data:Sir_Samuel_Clayton ;
+    :hasSex data:female .
+
+data:Lady_Mary_Leveson-Gower a :Person ;
+    :hasSex data:female .
+
+data:Sir_Samuel_Clayton a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+
+data:female a :Female .
+

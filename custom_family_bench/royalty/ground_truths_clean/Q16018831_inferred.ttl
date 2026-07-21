@@ -1,0 +1,98 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Alice_of_Battenberg a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Alice_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Ian_Malcolm a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ian_Malcolm ;
+    :hasChild data:Mary_Malcolm ;
+    :hasDaughter data:Mary_Malcolm ;
+    :hasRelation data:Ian_Malcolm,
+        data:Mary_Malcolm ;
+    :hasSex data:male ;
+    :isAncestorOf data:Mary_Malcolm ;
+    :isBloodrelationOf data:Ian_Malcolm ;
+    :isBrotherOf data:Ian_Malcolm ;
+    :isFatherOf data:Mary_Malcolm ;
+    :isParentOf data:Mary_Malcolm ;
+    :isSiblingOf data:Ian_Malcolm ;
+    :isUncleOf data:Mary_Malcolm .
+
+data:Lillie_Langtry a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Jeanne_Marie_Langtry ;
+    :hasDaughter data:Jeanne_Marie_Langtry ;
+    :hasRelation data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Mary_Malcolm ;
+    :hasSex data:female ;
+    :hasSister data:Lillie_Langtry ;
+    :isAncestorOf data:Jeanne_Marie_Langtry,
+        data:Mary_Malcolm ;
+    :isAuntOf data:Jeanne_Marie_Langtry ;
+    :isBloodrelationOf data:Lillie_Langtry ;
+    :isMotherOf data:Jeanne_Marie_Langtry ;
+    :isParentOf data:Jeanne_Marie_Langtry ;
+    :isSiblingOf data:Lillie_Langtry ;
+    :isSisterOf data:Lillie_Langtry .
+
+data:Jeanne_Marie_Langtry a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Lillie_Langtry ;
+    :hasChild data:Mary_Malcolm ;
+    :hasDaughter data:Mary_Malcolm ;
+    :hasMother data:Lillie_Langtry ;
+    :hasParent data:Lillie_Langtry ;
+    :hasRelation data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Mary_Malcolm ;
+    :hasSex data:female ;
+    :hasSister data:Jeanne_Marie_Langtry ;
+    :isAncestorOf data:Mary_Malcolm ;
+    :isAuntOf data:Mary_Malcolm ;
+    :isBloodrelationOf data:Jeanne_Marie_Langtry ;
+    :isChildOf data:Lillie_Langtry ;
+    :isDaughterOf data:Lillie_Langtry ;
+    :isMotherOf data:Mary_Malcolm ;
+    :isParentOf data:Mary_Malcolm ;
+    :isSiblingOf data:Jeanne_Marie_Langtry ;
+    :isSisterOf data:Jeanne_Marie_Langtry .
+
+data:Mary_Malcolm a :Person,
+        :Woman ;
+    :hasAncestor data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry ;
+    :hasFather data:Ian_Malcolm ;
+    :hasMother data:Jeanne_Marie_Langtry ;
+    :hasParent data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :hasRelation data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry,
+        data:Lillie_Langtry,
+        data:Mary_Malcolm ;
+    :hasSex data:female ;
+    :hasSister data:Mary_Malcolm ;
+    :isBloodrelationOf data:Mary_Malcolm ;
+    :isChildOf data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :isDaughterOf data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :isSiblingOf data:Mary_Malcolm ;
+    :isSisterOf data:Mary_Malcolm .
+

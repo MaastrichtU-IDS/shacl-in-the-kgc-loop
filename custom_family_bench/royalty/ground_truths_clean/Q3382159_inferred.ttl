@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Luís_de_Orléans_e_Bragança a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Luís_de_Orléans_e_Bragança ;
+    :hasChild data:Pia_Maria_of_Orléans-Braganza ;
+    :hasDaughter data:Pia_Maria_of_Orléans-Braganza ;
+    :hasRelation data:Luís_de_Orléans_e_Bragança,
+        data:Pia_Maria_of_Orléans-Braganza ;
+    :hasSex data:male ;
+    :isAncestorOf data:Pia_Maria_of_Orléans-Braganza ;
+    :isBloodrelationOf data:Luís_de_Orléans_e_Bragança ;
+    :isBrotherOf data:Luís_de_Orléans_e_Bragança ;
+    :isFatherOf data:Pia_Maria_of_Orléans-Braganza ;
+    :isParentOf data:Pia_Maria_of_Orléans-Braganza ;
+    :isSiblingOf data:Luís_de_Orléans_e_Bragança ;
+    :isUncleOf data:Pia_Maria_of_Orléans-Braganza .
+
+data:Pia_Maria_of_Orléans-Braganza a :Person,
+        :Woman ;
+    :hasAncestor data:Luís_de_Orléans_e_Bragança ;
+    :hasFather data:Luís_de_Orléans_e_Bragança ;
+    :hasParent data:Luís_de_Orléans_e_Bragança ;
+    :hasRelation data:Luís_de_Orléans_e_Bragança,
+        data:Pia_Maria_of_Orléans-Braganza ;
+    :hasSex data:female ;
+    :hasSister data:Pia_Maria_of_Orléans-Braganza ;
+    :isBloodrelationOf data:Pia_Maria_of_Orléans-Braganza ;
+    :isChildOf data:Luís_de_Orléans_e_Bragança ;
+    :isDaughterOf data:Luís_de_Orléans_e_Bragança ;
+    :isSiblingOf data:Pia_Maria_of_Orléans-Braganza ;
+    :isSisterOf data:Pia_Maria_of_Orléans-Braganza .
+

@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Count_Henrik_of_Monpezat a :Man,
+        :Person ;
+    :hasBrother data:Count_Henrik_of_Monpezat ;
+    :hasRelation data:Count_Henrik_of_Monpezat ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Count_Henrik_of_Monpezat ;
+    :isBrotherOf data:Count_Henrik_of_Monpezat ;
+    :isSiblingOf data:Count_Henrik_of_Monpezat .
+
+data:Henrik-_Prince_Consort_of_Denmark a :Man,
+        :Person ;
+    :hasBrother data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasRelation data:Henrik-_Prince_Consort_of_Denmark ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isBrotherOf data:Henrik-_Prince_Consort_of_Denmark ;
+    :isSiblingOf data:Henrik-_Prince_Consort_of_Denmark .
+
+data:Margrethe_II_of_Denmark a :Person,
+        :Woman ;
+    :hasRelation data:Margrethe_II_of_Denmark ;
+    :hasSex data:female ;
+    :hasSister data:Margrethe_II_of_Denmark ;
+    :isBloodrelationOf data:Margrethe_II_of_Denmark ;
+    :isSiblingOf data:Margrethe_II_of_Denmark ;
+    :isSisterOf data:Margrethe_II_of_Denmark .
+

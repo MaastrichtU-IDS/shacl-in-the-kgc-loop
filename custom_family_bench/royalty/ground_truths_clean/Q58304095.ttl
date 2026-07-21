@@ -1,0 +1,26 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Juan_de_Bagration-Mukhrani a :Person ;
+    :hasParent data:Bagrat_de_Bagration_y_de_Baviera ;
+    :hasSex data:male .
+
+data:Bagrat_de_Bagration_y_de_Baviera a :Person ;
+    :hasParent data:Infanta_Maria_de_las_Mercedes_of_Spain,
+        data:Irakli_Bagration_of_Mukhrani ;
+    :hasSex data:male .
+
+data:Infanta_Maria_de_las_Mercedes_of_Spain a :Person ;
+    :hasParent data:Prince_Ferdinand_of_Bavaria ;
+    :hasSex data:female .
+
+data:Irakli_Bagration_of_Mukhrani a :Person ;
+    :hasSex data:male .
+
+data:Prince_Ferdinand_of_Bavaria a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

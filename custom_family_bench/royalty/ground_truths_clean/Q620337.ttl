@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Jean-Christophe-_Prince_Napoléon a :Person ;
+    :hasParent data:Princess_Béatrice_of_the_Two_Sicilies ;
+    :hasSex data:male .
+
+data:Princess_Béatrice_of_the_Two_Sicilies a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

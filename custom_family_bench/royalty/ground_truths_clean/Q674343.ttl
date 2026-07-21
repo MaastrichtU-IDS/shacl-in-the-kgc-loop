@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Lady_Helen_Taylor a :Person ;
+    :hasParent data:Katharine-_Duchess_of_Kent ;
+    :hasSex data:female .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasSex data:male .
+
+data:Katharine-_Duchess_of_Kent a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

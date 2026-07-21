@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Christian_Duke__of_Oldenburg a :Man,
+        :Person ;
+    :hasBrother data:Christian_Duke__of_Oldenburg ;
+    :hasRelation data:Christian_Duke__of_Oldenburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Christian_Duke__of_Oldenburg ;
+    :isBrotherOf data:Christian_Duke__of_Oldenburg ;
+    :isSiblingOf data:Christian_Duke__of_Oldenburg .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Man,
+        :Person ;
+    :hasBrother data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasRelation data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isBrotherOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isSiblingOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg .
+

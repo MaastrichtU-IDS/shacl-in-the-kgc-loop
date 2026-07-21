@@ -1,0 +1,58 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Andrew_Mountbatten-Windsor a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:Anne-_Princess_Royal a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:female .
+
+data:Antony_Armstrong-Jones-_1st_Earl_of_Snowdon a :Person ;
+    :hasSex data:male .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:Edward_VIII a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Mary-_Princess_Royal_and_Countess_of_Harewood a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:female .
+
+data:Prince_Henry-_Duke_of_Gloucester a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Princess_Margaret-_Countess_of_Snowdon a :Person ;
+    :hasParent data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne a :Person ;
+    :hasSex data:female .
+
+data:George_VI a :Person ;
+    :hasParent data:George_V ;
+    :hasSex data:male .
+
+data:Queen_Elizabeth-_The_Queen_Mother a :Person ;
+    :hasParent data:Cecilia_Bowes-Lyon-_Countess_of_Strathmore_and_Kinghorne ;
+    :hasSex data:female .
+
+data:Elizabeth_II a :Person ;
+    :hasParent data:George_VI,
+        data:Queen_Elizabeth-_The_Queen_Mother ;
+    :hasSex data:female .
+
+data:George_V a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

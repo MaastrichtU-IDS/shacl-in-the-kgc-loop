@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duke_Carl-_Duke_of_Württemberg a :Person ;
+    :hasParent data:Duchess_Rosa-_Duchess_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasSex data:male .
+
+data:Duchess_Rosa-_Duchess_of_Württemberg a :Person ;
+    :hasSex data:female .
+
+data:Philipp_Albrecht-_Duke_of_Württemberg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,46 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:male .
+
+data:Louise_Mountbatten a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:Mary_Malcolm a :Person ;
+    :hasParent data:Ian_Malcolm,
+        data:Jeanne_Marie_Langtry ;
+    :hasSex data:female .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Person ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasSex data:male .
+
+data:Edward_Langtry a :Person ;
+    :hasSex data:male .
+
+data:Ian_Malcolm a :Person ;
+    :hasSex data:male .
+
+data:Jeanne_Marie_Langtry a :Person ;
+    :hasParent data:Edward_Langtry,
+        data:Lillie_Langtry,
+        data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:Lillie_Langtry a :Person ;
+    :hasSex data:female .
+
+data:Princess_Alice_of_Battenberg a :Person ;
+    :hasParent data:Prince_Louis_of_Battenberg ;
+    :hasSex data:female .
+
+data:Prince_Louis_of_Battenberg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

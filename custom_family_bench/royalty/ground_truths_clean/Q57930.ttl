@@ -1,0 +1,33 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Frederick_Francis_IV a :Person ;
+    :hasParent data:Frederick_Francis_III,
+        data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia ;
+    :hasSex data:male .
+
+data:Princess_Alexandra_of_Hanover a :Person ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female .
+
+data:Ernst_August-_Crown_Prince_of_Hanover a :Person ;
+    :hasSex data:male .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:Frederick_Francis_III a :Person ;
+    :hasParent data:Frederick_Francis_II ;
+    :hasSex data:male .
+
+data:Grand_Duchess_Anastasia_Mikhailovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Thyra-_Crown_Princess_of_Hanover a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

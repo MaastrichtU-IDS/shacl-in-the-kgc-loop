@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Mafalda_of_Savoy a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :hasRelation data:Prince_Heinrich_of_Hesse_and_by_Rhine,
+        data:Princess_Mafalda_of_Savoy ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Mafalda_of_Savoy ;
+    :hasSon data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isAncestorOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isAuntOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isBloodrelationOf data:Princess_Mafalda_of_Savoy ;
+    :isMotherOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isParentOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isSiblingOf data:Princess_Mafalda_of_Savoy ;
+    :isSisterOf data:Princess_Mafalda_of_Savoy .
+
+data:Prince_Heinrich_of_Hesse_and_by_Rhine a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Mafalda_of_Savoy ;
+    :hasBrother data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :hasMother data:Princess_Mafalda_of_Savoy ;
+    :hasParent data:Princess_Mafalda_of_Savoy ;
+    :hasRelation data:Prince_Heinrich_of_Hesse_and_by_Rhine,
+        data:Princess_Mafalda_of_Savoy ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isBrotherOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isChildOf data:Princess_Mafalda_of_Savoy ;
+    :isSiblingOf data:Prince_Heinrich_of_Hesse_and_by_Rhine ;
+    :isSonOf data:Princess_Mafalda_of_Savoy .
+

@@ -1,0 +1,147 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Meghan-_Duchess_of_Sussex a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Lilibet_of_Sussex ;
+    :hasDaughter data:Princess_Lilibet_of_Sussex ;
+    :hasRelation data:Meghan-_Duchess_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:female ;
+    :hasSister data:Meghan-_Duchess_of_Sussex ;
+    :isAncestorOf data:Princess_Lilibet_of_Sussex ;
+    :isAuntOf data:Princess_Lilibet_of_Sussex ;
+    :isBloodrelationOf data:Meghan-_Duchess_of_Sussex ;
+    :isMotherOf data:Princess_Lilibet_of_Sussex ;
+    :isParentOf data:Princess_Lilibet_of_Sussex ;
+    :isSiblingOf data:Meghan-_Duchess_of_Sussex ;
+    :isSisterOf data:Meghan-_Duchess_of_Sussex .
+
+data:Diana-_Princess_of_Wales a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Harry-_Duke_of_Sussex ;
+    :hasRelation data:Diana-_Princess_of_Wales,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:female ;
+    :hasSister data:Diana-_Princess_of_Wales ;
+    :hasSon data:Prince_Harry-_Duke_of_Sussex ;
+    :isAncestorOf data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :isAuntOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isBloodrelationOf data:Diana-_Princess_of_Wales ;
+    :isMotherOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isParentOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isSiblingOf data:Diana-_Princess_of_Wales ;
+    :isSisterOf data:Diana-_Princess_of_Wales .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Charles_III ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :hasSon data:Charles_III ;
+    :isAncestorOf data:Charles_III,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :isAuntOf data:Charles_III ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Charles_III ;
+    :isParentOf data:Charles_III ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Charles_III a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II ;
+    :hasBrother data:Charles_III ;
+    :hasChild data:Prince_Harry-_Duke_of_Sussex ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II ;
+    :hasRelation data:Charles_III,
+        data:Elizabeth_II,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Harry-_Duke_of_Sussex ;
+    :isAncestorOf data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :isBloodrelationOf data:Charles_III ;
+    :isBrotherOf data:Charles_III ;
+    :isChildOf data:Elizabeth_II ;
+    :isFatherOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isParentOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isSiblingOf data:Charles_III ;
+    :isSonOf data:Elizabeth_II ;
+    :isUncleOf data:Prince_Harry-_Duke_of_Sussex .
+
+data:Princess_Lilibet_of_Sussex a :Person,
+        :Woman ;
+    :hasAncestor data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :hasFather data:Prince_Harry-_Duke_of_Sussex ;
+    :hasMother data:Meghan-_Duchess_of_Sussex ;
+    :hasParent data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :hasRelation data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Lilibet_of_Sussex ;
+    :isBloodrelationOf data:Princess_Lilibet_of_Sussex ;
+    :isChildOf data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isDaughterOf data:Meghan-_Duchess_of_Sussex,
+        data:Prince_Harry-_Duke_of_Sussex ;
+    :isSiblingOf data:Princess_Lilibet_of_Sussex ;
+    :isSisterOf data:Princess_Lilibet_of_Sussex .
+
+data:Prince_Harry-_Duke_of_Sussex a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II ;
+    :hasBrother data:Prince_Harry-_Duke_of_Sussex ;
+    :hasChild data:Princess_Lilibet_of_Sussex ;
+    :hasDaughter data:Princess_Lilibet_of_Sussex ;
+    :hasFather data:Charles_III ;
+    :hasMother data:Diana-_Princess_of_Wales ;
+    :hasParent data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :hasRelation data:Charles_III,
+        data:Diana-_Princess_of_Wales,
+        data:Elizabeth_II,
+        data:Prince_Harry-_Duke_of_Sussex,
+        data:Princess_Lilibet_of_Sussex ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Lilibet_of_Sussex ;
+    :isBloodrelationOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isBrotherOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isChildOf data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :isFatherOf data:Princess_Lilibet_of_Sussex ;
+    :isParentOf data:Princess_Lilibet_of_Sussex ;
+    :isSiblingOf data:Prince_Harry-_Duke_of_Sussex ;
+    :isSonOf data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :isUncleOf data:Princess_Lilibet_of_Sussex .
+

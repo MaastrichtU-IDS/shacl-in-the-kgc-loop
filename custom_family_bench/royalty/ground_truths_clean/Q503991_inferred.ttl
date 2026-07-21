@@ -1,0 +1,198 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Wilhelmina_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Juliana_of_the_Netherlands ;
+    :hasDaughter data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Wilhelmina_of_the_Netherlands ;
+    :isAncestorOf data:Juliana_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands ;
+    :isAuntOf data:Juliana_of_the_Netherlands ;
+    :isBloodrelationOf data:Wilhelmina_of_the_Netherlands ;
+    :isMotherOf data:Juliana_of_the_Netherlands ;
+    :isParentOf data:Juliana_of_the_Netherlands ;
+    :isSiblingOf data:Wilhelmina_of_the_Netherlands ;
+    :isSisterOf data:Wilhelmina_of_the_Netherlands .
+
+data:Frederick_Francis_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasChild data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isFatherOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Frederick_Francis_II ;
+    :isUncleOf data:Duke_Henry_of_Mecklenburg-Schwerin .
+
+data:Princess_Marie_of_Schwarzburg-Rudolstadt a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSon data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands ;
+    :isAuntOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isMotherOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isSisterOf data:Princess_Marie_of_Schwarzburg-Rudolstadt .
+
+data:Princess_Christina_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Christina_of_the_Netherlands ;
+    :isBloodrelationOf data:Princess_Christina_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Juliana_of_the_Netherlands ;
+    :isSiblingOf data:Princess_Christina_of_the_Netherlands ;
+    :isSisterOf data:Princess_Christina_of_the_Netherlands .
+
+data:Pim_Lier a :Man,
+        :Person ;
+    :hasAncestor data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasBrother data:Pim_Lier ;
+    :hasFather data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasParent data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isBrotherOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isChildOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isSonOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isUncleOf data:Princess_Christina_of_the_Netherlands .
+
+data:Duke_Henry_of_Mecklenburg-Schwerin a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasBrother data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasChild data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :hasDaughter data:Juliana_of_the_Netherlands ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:male ;
+    :hasSon data:Pim_Lier ;
+    :isAncestorOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands ;
+    :isBloodrelationOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isBrotherOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isFatherOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isParentOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isSiblingOf data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :isSonOf data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isUncleOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier .
+
+data:Juliana_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasBrother data:Pim_Lier ;
+    :hasChild data:Princess_Christina_of_the_Netherlands ;
+    :hasDaughter data:Princess_Christina_of_the_Netherlands ;
+    :hasFather data:Duke_Henry_of_Mecklenburg-Schwerin ;
+    :hasMother data:Wilhelmina_of_the_Netherlands ;
+    :hasParent data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasRelation data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Juliana_of_the_Netherlands,
+        data:Pim_Lier,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt,
+        data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isAncestorOf data:Princess_Christina_of_the_Netherlands ;
+    :isAuntOf data:Princess_Christina_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isChildOf data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isDaughterOf data:Duke_Henry_of_Mecklenburg-Schwerin,
+        data:Wilhelmina_of_the_Netherlands ;
+    :isMotherOf data:Princess_Christina_of_the_Netherlands ;
+    :isParentOf data:Princess_Christina_of_the_Netherlands ;
+    :isSiblingOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier ;
+    :isSisterOf data:Juliana_of_the_Netherlands,
+        data:Pim_Lier .
+

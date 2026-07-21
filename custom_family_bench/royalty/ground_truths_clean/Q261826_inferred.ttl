@@ -1,0 +1,71 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Countess_Adelaide_of_Lippe-Biesterfeld a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :hasDaughter data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :hasRelation data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isAncestorOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isAuntOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isBloodrelationOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isMotherOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isParentOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isSiblingOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSisterOf data:Countess_Adelaide_of_Lippe-Biesterfeld .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Prince_Adalbert_of_Prussia ;
+    :hasRelation data:Prince_Adalbert_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Adalbert_of_Prussia ;
+    :isAncestorOf data:Prince_Adalbert_of_Prussia ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Prince_Adalbert_of_Prussia ;
+    :isParentOf data:Prince_Adalbert_of_Prussia ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Prince_Adalbert_of_Prussia .
+
+data:Prince_Adalbert_of_Prussia a :Man,
+        :Person ;
+    :hasAncestor data:Wilhelm_II ;
+    :hasBrother data:Prince_Adalbert_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasParent data:Wilhelm_II ;
+    :hasRelation data:Prince_Adalbert_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Adalbert_of_Prussia ;
+    :isBrotherOf data:Prince_Adalbert_of_Prussia ;
+    :isChildOf data:Wilhelm_II ;
+    :isSiblingOf data:Prince_Adalbert_of_Prussia ;
+    :isSonOf data:Wilhelm_II .
+
+data:Princess_Adelaide_of_Saxe-Meiningen a :Person,
+        :Woman ;
+    :hasAncestor data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasMother data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasParent data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasRelation data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isBloodrelationOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isChildOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Princess_Adelaide_of_Saxe-Meiningen ;
+    :isSisterOf data:Princess_Adelaide_of_Saxe-Meiningen .
+

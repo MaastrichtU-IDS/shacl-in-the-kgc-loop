@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:James_Ogilvy a :Person ;
+    :hasParent data:Angus_Ogilvy ;
+    :hasSex data:male .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Zenouska_Mowatt a :Person ;
+    :hasParent data:Marina_Ogilvy,
+        data:Paul_Mowatt ;
+    :hasSex data:female .
+
+data:Marina_Ogilvy a :Person ;
+    :hasParent data:Angus_Ogilvy ;
+    :hasSex data:female .
+
+data:Paul_Mowatt a :Person ;
+    :hasSex data:male .
+
+data:Angus_Ogilvy a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

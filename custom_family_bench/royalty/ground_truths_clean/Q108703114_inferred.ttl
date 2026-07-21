@@ -1,0 +1,244 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Edoardo_Mapelli_Mozzi a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Edoardo_Mapelli_Mozzi ;
+    :hasChild data:Sienna_Mapelli_Mozzi ;
+    :hasDaughter data:Sienna_Mapelli_Mozzi ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:male ;
+    :isAncestorOf data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Edoardo_Mapelli_Mozzi ;
+    :isBrotherOf data:Edoardo_Mapelli_Mozzi ;
+    :isFatherOf data:Sienna_Mapelli_Mozzi ;
+    :isParentOf data:Sienna_Mapelli_Mozzi ;
+    :isSiblingOf data:Edoardo_Mapelli_Mozzi ;
+    :isUncleOf data:Sienna_Mapelli_Mozzi .
+
+data:Elizabeth_II a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Andrew_Mountbatten-Windsor ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Elizabeth_II ;
+    :hasSon data:Andrew_Mountbatten-Windsor ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :isAuntOf data:Andrew_Mountbatten-Windsor ;
+    :isBloodrelationOf data:Elizabeth_II ;
+    :isMotherOf data:Andrew_Mountbatten-Windsor ;
+    :isParentOf data:Andrew_Mountbatten-Windsor ;
+    :isSiblingOf data:Elizabeth_II ;
+    :isSisterOf data:Elizabeth_II .
+
+data:Prince_Philip-_Duke_of_Edinburgh a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasChild data:Andrew_Mountbatten-Windsor ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:male ;
+    :hasSon data:Andrew_Mountbatten-Windsor ;
+    :isAncestorOf data:Andrew_Mountbatten-Windsor,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isBrotherOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Andrew_Mountbatten-Windsor ;
+    :isParentOf data:Andrew_Mountbatten-Windsor ;
+    :isSiblingOf data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Andrew_Mountbatten-Windsor .
+
+data:Sarah_Ferguson a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :hasDaughter data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Sarah_Ferguson ;
+    :isAncestorOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :isAuntOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isBloodrelationOf data:Sarah_Ferguson ;
+    :isMotherOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isParentOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:Sarah_Ferguson ;
+    :isSisterOf data:Sarah_Ferguson .
+
+data:Sienna_Mapelli_Mozzi a :Person,
+        :Woman ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Sarah_Ferguson ;
+    :hasFather data:Edoardo_Mapelli_Mozzi ;
+    :hasMother data:Princess_Beatrice_of_York ;
+    :hasParent data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Sienna_Mapelli_Mozzi ;
+    :isChildOf data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :isDaughterOf data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :isSiblingOf data:Sienna_Mapelli_Mozzi ;
+    :isSisterOf data:Sienna_Mapelli_Mozzi .
+
+data:Princess_Eugenie_of_York a :Person,
+        :Woman ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Sarah_Ferguson ;
+    :hasFather data:Andrew_Mountbatten-Windsor ;
+    :hasMother data:Sarah_Ferguson ;
+    :hasParent data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isAuntOf data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isChildOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isDaughterOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isSiblingOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isSisterOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York .
+
+data:Andrew_Mountbatten-Windsor a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasBrother data:Andrew_Mountbatten-Windsor ;
+    :hasChild data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :hasDaughter data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :hasFather data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasMother data:Elizabeth_II ;
+    :hasParent data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Andrew_Mountbatten-Windsor ;
+    :isBrotherOf data:Andrew_Mountbatten-Windsor ;
+    :isChildOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isFatherOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isParentOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isSiblingOf data:Andrew_Mountbatten-Windsor ;
+    :isSonOf data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh ;
+    :isUncleOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York .
+
+data:Princess_Beatrice_of_York a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Andrew_Mountbatten-Windsor,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Sarah_Ferguson ;
+    :hasChild data:Sienna_Mapelli_Mozzi ;
+    :hasDaughter data:Sienna_Mapelli_Mozzi ;
+    :hasFather data:Andrew_Mountbatten-Windsor ;
+    :hasMother data:Sarah_Ferguson ;
+    :hasParent data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :hasRelation data:Andrew_Mountbatten-Windsor,
+        data:Edoardo_Mapelli_Mozzi,
+        data:Elizabeth_II,
+        data:Prince_Philip-_Duke_of_Edinburgh,
+        data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York,
+        data:Sarah_Ferguson,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isAncestorOf data:Sienna_Mapelli_Mozzi ;
+    :isAuntOf data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isChildOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isDaughterOf data:Andrew_Mountbatten-Windsor,
+        data:Sarah_Ferguson ;
+    :isMotherOf data:Sienna_Mapelli_Mozzi ;
+    :isParentOf data:Sienna_Mapelli_Mozzi ;
+    :isSiblingOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York ;
+    :isSisterOf data:Princess_Beatrice_of_York,
+        data:Princess_Eugenie_of_York .
+

@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Archduchess_Maria_Béatrice_of_Austria-Este a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Olympia-_Princess_Napoléon ;
+    :hasDaughter data:Princess_Olympia-_Princess_Napoléon ;
+    :hasRelation data:Archduchess_Maria_Béatrice_of_Austria-Este,
+        data:Princess_Olympia-_Princess_Napoléon ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :isAncestorOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isAuntOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isBloodrelationOf data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :isMotherOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isParentOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isSiblingOf data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :isSisterOf data:Archduchess_Maria_Béatrice_of_Austria-Este .
+
+data:Princess_Olympia-_Princess_Napoléon a :Person,
+        :Woman ;
+    :hasAncestor data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :hasMother data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :hasParent data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :hasRelation data:Archduchess_Maria_Béatrice_of_Austria-Este,
+        data:Princess_Olympia-_Princess_Napoléon ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Olympia-_Princess_Napoléon ;
+    :isBloodrelationOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isChildOf data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :isDaughterOf data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :isSiblingOf data:Princess_Olympia-_Princess_Napoléon ;
+    :isSisterOf data:Princess_Olympia-_Princess_Napoléon .
+

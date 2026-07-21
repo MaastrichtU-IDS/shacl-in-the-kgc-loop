@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Olympia-_Princess_Napoléon a :Person ;
+    :hasParent data:Archduchess_Maria_Béatrice_of_Austria-Este ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:Archduchess_Maria_Béatrice_of_Austria-Este a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+

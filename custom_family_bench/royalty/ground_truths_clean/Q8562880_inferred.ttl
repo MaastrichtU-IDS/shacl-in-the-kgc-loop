@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Karl_of_Leiningen a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Karl_of_Leiningen ;
+    :hasChild data:Hermann_Leiningen ;
+    :hasRelation data:Hermann_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasSex data:male ;
+    :hasSon data:Hermann_Leiningen ;
+    :isAncestorOf data:Hermann_Leiningen ;
+    :isBloodrelationOf data:Prince_Karl_of_Leiningen ;
+    :isBrotherOf data:Prince_Karl_of_Leiningen ;
+    :isFatherOf data:Hermann_Leiningen ;
+    :isParentOf data:Hermann_Leiningen ;
+    :isSiblingOf data:Prince_Karl_of_Leiningen ;
+    :isUncleOf data:Hermann_Leiningen .
+
+data:Princess_Maria_Luisa-_9th_Princess_of_Koháry a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Hermann_Leiningen ;
+    :hasRelation data:Hermann_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasSon data:Hermann_Leiningen ;
+    :isAncestorOf data:Hermann_Leiningen ;
+    :isAuntOf data:Hermann_Leiningen ;
+    :isBloodrelationOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isMotherOf data:Hermann_Leiningen ;
+    :isParentOf data:Hermann_Leiningen ;
+    :isSiblingOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isSisterOf data:Princess_Maria_Luisa-_9th_Princess_of_Koháry .
+
+data:Hermann_Leiningen a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasBrother data:Hermann_Leiningen ;
+    :hasFather data:Prince_Karl_of_Leiningen ;
+    :hasMother data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasParent data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasRelation data:Hermann_Leiningen,
+        data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Hermann_Leiningen ;
+    :isBrotherOf data:Hermann_Leiningen ;
+    :isChildOf data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry ;
+    :isSiblingOf data:Hermann_Leiningen ;
+    :isSonOf data:Prince_Karl_of_Leiningen,
+        data:Princess_Maria_Luisa-_9th_Princess_of_Koháry .
+

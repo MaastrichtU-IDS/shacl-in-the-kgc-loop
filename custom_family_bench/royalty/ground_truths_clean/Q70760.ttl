@@ -1,0 +1,23 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Hubertus_of_Prussia a :Person ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:male .
+
+data:Prince_Wilhelm_of_Prussia a :Person ;
+    :hasParent data:Duchess_Cecilie_of_Mecklenburg-Schwerin,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Duchess_Cecilie_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:female .
+
+data:Wilhelm-_German_Crown_Prince a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

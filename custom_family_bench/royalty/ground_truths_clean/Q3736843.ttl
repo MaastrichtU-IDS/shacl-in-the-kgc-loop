@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Edward_Windsor-_Lord_Downpatrick a :Person ;
+    :hasParent data:George_Windsor-_Earl_of_St_Andrews ;
+    :hasSex data:male .
+
+data:Lord_Nicholas_Windsor a :Person ;
+    :hasParent data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:George_Windsor-_Earl_of_St_Andrews a :Person ;
+    :hasParent data:Prince_Edward-_Duke_of_Kent ;
+    :hasSex data:male .
+
+data:Prince_Edward-_Duke_of_Kent a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

@@ -1,0 +1,102 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Sibilla_of_Luxembourg a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Sibilla_of_Luxembourg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Sibilla_of_Luxembourg ;
+    :isBloodrelationOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSiblingOf data:Princess_Sibilla_of_Luxembourg ;
+    :isSisterOf data:Princess_Sibilla_of_Luxembourg .
+
+data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasChild data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasSex data:male ;
+    :hasSon data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isAncestorOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isBloodrelationOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isBrotherOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isFatherOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isParentOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isSiblingOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :isUncleOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII ;
+    :hasChild data:Infanta_Beatriz_of_Spain ;
+    :hasDaughter data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Beatriz_of_Spain,
+        data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isBloodrelationOf data:Alfonso_XIII ;
+    :isBrotherOf data:Alfonso_XIII ;
+    :isFatherOf data:Infanta_Beatriz_of_Spain ;
+    :isParentOf data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Alfonso_XIII ;
+    :isUncleOf data:Infanta_Beatriz_of_Spain .
+
+data:Infanta_Beatriz_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alfonso_XIII ;
+    :hasChild data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasFather data:Alfonso_XIII ;
+    :hasParent data:Alfonso_XIII ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Beatriz_of_Spain ;
+    :hasSon data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isAncestorOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isAuntOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isBloodrelationOf data:Infanta_Beatriz_of_Spain ;
+    :isChildOf data:Alfonso_XIII ;
+    :isDaughterOf data:Alfonso_XIII ;
+    :isMotherOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isParentOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isSiblingOf data:Infanta_Beatriz_of_Spain ;
+    :isSisterOf data:Infanta_Beatriz_of_Spain .
+
+data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi a :Man,
+        :Person ;
+    :hasAncestor data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasBrother data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasFather data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi ;
+    :hasMother data:Infanta_Beatriz_of_Spain ;
+    :hasParent data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :hasRelation data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Alfonso_XIII,
+        data:Infanta_Beatriz_of_Spain,
+        data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isBrotherOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isChildOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain ;
+    :isSiblingOf data:Marco_Torlonia-_6th_Prince_of_Civitella-Cesi ;
+    :isSonOf data:Alessandro_Torlonia-_5th_Prince_of_Civitella-Cesi,
+        data:Infanta_Beatriz_of_Spain .
+

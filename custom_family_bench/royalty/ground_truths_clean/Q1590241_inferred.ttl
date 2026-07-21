@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Baroness_Elisabeth_of_Wangenheim-Winterstein a :Person,
+        :Woman ;
+    :hasRelation data:Baroness_Elisabeth_of_Wangenheim-Winterstein ;
+    :hasSex data:female ;
+    :hasSister data:Baroness_Elisabeth_of_Wangenheim-Winterstein ;
+    :isBloodrelationOf data:Baroness_Elisabeth_of_Wangenheim-Winterstein ;
+    :isSiblingOf data:Baroness_Elisabeth_of_Wangenheim-Winterstein ;
+    :isSisterOf data:Baroness_Elisabeth_of_Wangenheim-Winterstein .
+
+data:Princess_Feodora_of_Saxe-Meiningen a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :hasRelation data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach,
+        data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasSon data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isAncestorOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isAuntOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isBloodrelationOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isMotherOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isParentOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isSiblingOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isSisterOf data:Princess_Feodora_of_Saxe-Meiningen .
+
+data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasBrother data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :hasMother data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasParent data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasRelation data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach,
+        data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isBrotherOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isChildOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isSiblingOf data:Charles_Augustus-_Hereditary_Grand_Duke_of_Saxe-Weimar-Eisenach ;
+    :isSonOf data:Princess_Feodora_of_Saxe-Meiningen .
+

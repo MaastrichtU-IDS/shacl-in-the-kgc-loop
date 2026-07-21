@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alfonso_XIII a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain ;
+    :hasSex data:male .
+
+data:Fernand_Sanz a :Person ;
+    :hasParent data:Alfonso_XII_of_Spain,
+        data:Elena_Sanz ;
+    :hasSex data:male .
+
+data:Elena_Sanz a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:Alfonso_XII_of_Spain a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

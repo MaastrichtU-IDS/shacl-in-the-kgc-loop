@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Oskar_of_Prussia a :Person ;
+    :hasParent data:Prince_Wilhelm-Karl_of_Prussia ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Prince_Oskar_of_Prussia a :Person ;
+    :hasParent data:Wilhelm_II ;
+    :hasSex data:male .
+
+data:Prince_Wilhelm-Karl_of_Prussia a :Person ;
+    :hasParent data:Prince_Oskar_of_Prussia ;
+    :hasSex data:male .
+
+data:Wilhelm_II a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

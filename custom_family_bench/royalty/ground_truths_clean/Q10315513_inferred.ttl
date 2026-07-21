@@ -1,0 +1,139 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Iris_Mountbatten a :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasFather data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :hasParent data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :hasRelation data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasSex data:female ;
+    :hasSister data:Iris_Mountbatten ;
+    :isBloodrelationOf data:Iris_Mountbatten ;
+    :isChildOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :isDaughterOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :isSiblingOf data:Iris_Mountbatten ;
+    :isSisterOf data:Iris_Mountbatten .
+
+data:Prince_Henry_of_Battenberg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Henry_of_Battenberg ;
+    :hasChild data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasDaughter data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Prince_Henry_of_Battenberg,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :isAncestorOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isBloodrelationOf data:Prince_Henry_of_Battenberg ;
+    :isBrotherOf data:Prince_Henry_of_Battenberg ;
+    :isFatherOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isParentOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Prince_Henry_of_Battenberg ;
+    :isUncleOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg .
+
+data:Princess_Beatrice_of_the_United_Kingdom a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasDaughter data:Victoria_Eugenie_of_Battenberg ;
+    :hasRelation data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasSon data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :isAncestorOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isAuntOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isBloodrelationOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isMotherOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isParentOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSiblingOf data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isSisterOf data:Princess_Beatrice_of_the_United_Kingdom .
+
+data:Victoria_Eugenie_of_Battenberg a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasBrother data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :hasFather data:Prince_Henry_of_Battenberg ;
+    :hasMother data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasParent data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasRelation data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :isAuntOf data:Iris_Mountbatten ;
+    :isBloodrelationOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isChildOf data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isDaughterOf data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isSiblingOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSisterOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg .
+
+data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasBrother data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke ;
+    :hasChild data:Iris_Mountbatten ;
+    :hasDaughter data:Iris_Mountbatten ;
+    :hasFather data:Prince_Henry_of_Battenberg ;
+    :hasMother data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasParent data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :hasRelation data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Iris_Mountbatten,
+        data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :hasSex data:male ;
+    :hasSister data:Victoria_Eugenie_of_Battenberg ;
+    :isAncestorOf data:Iris_Mountbatten ;
+    :isBloodrelationOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isBrotherOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isChildOf data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isFatherOf data:Iris_Mountbatten ;
+    :isParentOf data:Iris_Mountbatten ;
+    :isSiblingOf data:Alexander_Mountbatten-_1st_Marquess_of_Carisbrooke,
+        data:Victoria_Eugenie_of_Battenberg ;
+    :isSonOf data:Prince_Henry_of_Battenberg,
+        data:Princess_Beatrice_of_the_United_Kingdom ;
+    :isUncleOf data:Iris_Mountbatten .
+

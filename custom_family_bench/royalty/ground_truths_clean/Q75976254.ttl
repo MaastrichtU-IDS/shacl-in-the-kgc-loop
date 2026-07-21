@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Princess_Paulina_of_Hesse_and_by_Rhine a :Person ;
+    :hasParent data:Prince_Donatus-_Landgrave_of_Hesse ;
+    :hasSex data:female .
+
+data:Prince_Donatus-_Landgrave_of_Hesse a :Person ;
+    :hasParent data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg ;
+    :hasSex data:male .
+
+data:Princess_Tatiana_of_Sayn-Wittgenstein-Berleburg a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

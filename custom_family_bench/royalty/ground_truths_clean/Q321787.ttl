@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Franz_Ulrich-_11th_Prince_Kinsky_of_Wchinitz_and_Tettau a :Person ;
+    :hasParent data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Ulrich-_10th_Prince_Kinsky_of_Wchinitz_and_Tettau a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

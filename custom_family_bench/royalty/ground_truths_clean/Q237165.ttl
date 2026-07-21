@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Felipe_VI_of_Spain a :Person ;
+    :hasParent data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male .
+
+data:Infanta_Margarita-_Duchess_of_Soria a :Person ;
+    :hasParent data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:female .
+
+data:Juan_Carlos_I_of_Spain a :Person ;
+    :hasParent data:Infante_Juan-_Count_of_Barcelona ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Infante_Juan-_Count_of_Barcelona a :Person ;
+    :hasSex data:male .
+
+data:male a :Male .
+

@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Prince_Jean_dOrléans_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Jean_dOrléans_1 ;
+    :hasChild data:Princess_Anne_of_Orléans ;
+    :hasDaughter data:Princess_Anne_of_Orléans ;
+    :hasRelation data:Prince_Jean_dOrléans_1,
+        data:Princess_Anne_of_Orléans,
+        data:Princess_Isabelle_dOrléans ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Anne_of_Orléans ;
+    :isBloodrelationOf data:Prince_Jean_dOrléans_1 ;
+    :isBrotherOf data:Prince_Jean_dOrléans_1 ;
+    :isFatherOf data:Princess_Anne_of_Orléans ;
+    :isParentOf data:Princess_Anne_of_Orléans ;
+    :isSiblingOf data:Prince_Jean_dOrléans_1 ;
+    :isUncleOf data:Princess_Anne_of_Orléans .
+
+data:Princess_Isabelle_dOrléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Anne_of_Orléans ;
+    :hasDaughter data:Princess_Anne_of_Orléans ;
+    :hasRelation data:Prince_Jean_dOrléans_1,
+        data:Princess_Anne_of_Orléans,
+        data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Isabelle_dOrléans ;
+    :isAncestorOf data:Princess_Anne_of_Orléans ;
+    :isAuntOf data:Princess_Anne_of_Orléans ;
+    :isBloodrelationOf data:Princess_Isabelle_dOrléans ;
+    :isMotherOf data:Princess_Anne_of_Orléans ;
+    :isParentOf data:Princess_Anne_of_Orléans ;
+    :isSiblingOf data:Princess_Isabelle_dOrléans ;
+    :isSisterOf data:Princess_Isabelle_dOrléans .
+
+data:Princess_Anne_of_Orléans a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Jean_dOrléans_1,
+        data:Princess_Isabelle_dOrléans ;
+    :hasFather data:Prince_Jean_dOrléans_1 ;
+    :hasMother data:Princess_Isabelle_dOrléans ;
+    :hasParent data:Prince_Jean_dOrléans_1,
+        data:Princess_Isabelle_dOrléans ;
+    :hasRelation data:Prince_Jean_dOrléans_1,
+        data:Princess_Anne_of_Orléans,
+        data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Anne_of_Orléans ;
+    :isBloodrelationOf data:Princess_Anne_of_Orléans ;
+    :isChildOf data:Prince_Jean_dOrléans_1,
+        data:Princess_Isabelle_dOrléans ;
+    :isDaughterOf data:Prince_Jean_dOrléans_1,
+        data:Princess_Isabelle_dOrléans ;
+    :isSiblingOf data:Princess_Anne_of_Orléans ;
+    :isSisterOf data:Princess_Anne_of_Orléans .
+

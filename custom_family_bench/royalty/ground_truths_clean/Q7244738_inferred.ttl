@@ -1,0 +1,108 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Duchess_Diane-_Duchess_of_Württemberg a :Person,
+        :Woman ;
+    :hasRelation data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isBloodrelationOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isSiblingOf data:Duchess_Diane-_Duchess_of_Württemberg ;
+    :isSisterOf data:Duchess_Diane-_Duchess_of_Württemberg .
+
+data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein a :Person,
+        :Woman ;
+    :hasAncestor data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasMother data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasParent data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isChildOf data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isDaughterOf data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isSiblingOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSisterOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+
+data:Duke_Carl-_Duke_of_Württemberg a :Man,
+        :Person ;
+    :hasAncestor data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasBrother data:Duke_Carl-_Duke_of_Württemberg ;
+    :hasFather data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasParent data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasSex data:male ;
+    :hasSister data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isBloodrelationOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isBrotherOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isChildOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isSiblingOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isSonOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isUncleOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein .
+
+data:Philipp_Albrecht-_Duke_of_Württemberg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasChild data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :hasDaughter data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Carl-_Duke_of_Württemberg ;
+    :isAncestorOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isBrotherOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isFatherOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isParentOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isSiblingOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isUncleOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg .
+
+data:Duchess_Marie_Thérèse_of_Württemberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasBrother data:Duke_Carl-_Duke_of_Württemberg ;
+    :hasChild data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasDaughter data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasFather data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasParent data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :hasRelation data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg,
+        data:Philipp_Albrecht-_Duke_of_Württemberg,
+        data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :hasSex data:female ;
+    :hasSister data:Duchess_Marie_Thérèse_of_Württemberg ;
+    :isAncestorOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isAuntOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isBloodrelationOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isChildOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isDaughterOf data:Philipp_Albrecht-_Duke_of_Württemberg ;
+    :isMotherOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isParentOf data:Princess_Marie-_Princess_Gundakar_of_Liechtenstein ;
+    :isSiblingOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg ;
+    :isSisterOf data:Duchess_Marie_Thérèse_of_Württemberg,
+        data:Duke_Carl-_Duke_of_Württemberg .
+

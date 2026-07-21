@@ -1,0 +1,14 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Eilika_Duchess_of_Oldenburg a :Person ;
+    :hasParent data:Duke_Johann_of_Oldenburg ;
+    :hasSex data:female .
+
+data:Duke_Johann_of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

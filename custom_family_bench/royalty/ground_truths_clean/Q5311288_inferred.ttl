@@ -1,0 +1,246 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Barbara_of_Prussia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Donata_of_Mecklenburg ;
+    :hasDaughter data:Donata_of_Mecklenburg ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Barbara_of_Prussia ;
+    :isAncestorOf data:Donata_of_Mecklenburg ;
+    :isAuntOf data:Donata_of_Mecklenburg ;
+    :isBloodrelationOf data:Princess_Barbara_of_Prussia ;
+    :isMotherOf data:Donata_of_Mecklenburg ;
+    :isParentOf data:Donata_of_Mecklenburg ;
+    :isSiblingOf data:Princess_Barbara_of_Prussia ;
+    :isSisterOf data:Princess_Barbara_of_Prussia .
+
+data:Ernst_August-_Crown_Prince_of_Hanover a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasChild data:Princess_Alexandra_of_Hanover ;
+    :hasDaughter data:Princess_Alexandra_of_Hanover ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :isAncestorOf data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover ;
+    :isBloodrelationOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isFatherOf data:Princess_Alexandra_of_Hanover ;
+    :isParentOf data:Princess_Alexandra_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :isUncleOf data:Princess_Alexandra_of_Hanover .
+
+data:Thyra-_Crown_Princess_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Alexandra_of_Hanover ;
+    :hasDaughter data:Princess_Alexandra_of_Hanover ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Thyra-_Crown_Princess_of_Hanover ;
+    :isAncestorOf data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover ;
+    :isAuntOf data:Princess_Alexandra_of_Hanover ;
+    :isBloodrelationOf data:Thyra-_Crown_Princess_of_Hanover ;
+    :isMotherOf data:Princess_Alexandra_of_Hanover ;
+    :isParentOf data:Princess_Alexandra_of_Hanover ;
+    :isSiblingOf data:Thyra-_Crown_Princess_of_Hanover ;
+    :isSisterOf data:Thyra-_Crown_Princess_of_Hanover .
+
+data:Frederick_Francis_IV a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_IV ;
+    :hasChild data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Frederick_Francis_IV ;
+    :isBrotherOf data:Frederick_Francis_IV ;
+    :isFatherOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Frederick_Francis_IV ;
+    :isUncleOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin .
+
+data:Donata_of_Mecklenburg a :Person,
+        :Woman ;
+    :hasAncestor data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover,
+        data:Princess_Barbara_of_Prussia,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasFather data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin ;
+    :hasMother data:Princess_Barbara_of_Prussia ;
+    :hasParent data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Princess_Barbara_of_Prussia,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Donata_of_Mecklenburg ;
+    :isBloodrelationOf data:Donata_of_Mecklenburg ;
+    :isChildOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia ;
+    :isDaughterOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Princess_Barbara_of_Prussia ;
+    :isSiblingOf data:Donata_of_Mecklenburg ;
+    :isSisterOf data:Donata_of_Mecklenburg .
+
+data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasBrother data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :hasFather data:Frederick_Francis_IV ;
+    :hasMother data:Princess_Alexandra_of_Hanover ;
+    :hasParent data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Princess_Barbara_of_Prussia,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isBrotherOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :isSiblingOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isSonOf data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :isUncleOf data:Donata_of_Mecklenburg .
+
+data:Princess_Alexandra_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasChild data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :hasFather data:Ernst_August-_Crown_Prince_of_Hanover ;
+    :hasMother data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasParent data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Hanover ;
+    :hasSon data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isAuntOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Princess_Alexandra_of_Hanover ;
+    :isChildOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isDaughterOf data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :isMotherOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Princess_Alexandra_of_Hanover ;
+    :isSisterOf data:Princess_Alexandra_of_Hanover .
+
+data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasBrother data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :hasChild data:Donata_of_Mecklenburg ;
+    :hasDaughter data:Donata_of_Mecklenburg ;
+    :hasFather data:Frederick_Francis_IV ;
+    :hasMother data:Princess_Alexandra_of_Hanover ;
+    :hasParent data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :hasRelation data:Donata_of_Mecklenburg,
+        data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Ernst_August-_Crown_Prince_of_Hanover,
+        data:Frederick_Francis_IV,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin,
+        data:Princess_Alexandra_of_Hanover,
+        data:Princess_Barbara_of_Prussia,
+        data:Thyra-_Crown_Princess_of_Hanover ;
+    :hasSex data:male ;
+    :isAncestorOf data:Donata_of_Mecklenburg ;
+    :isBloodrelationOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isBrotherOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :isFatherOf data:Donata_of_Mecklenburg ;
+    :isParentOf data:Donata_of_Mecklenburg ;
+    :isSiblingOf data:Duke_Christian_Ludwig_of_Mecklenburg-Schwerin,
+        data:Friedrich_Franz-_Hereditary_Grand_Duke_of_Mecklenburg-Schwerin ;
+    :isSonOf data:Frederick_Francis_IV,
+        data:Princess_Alexandra_of_Hanover ;
+    :isUncleOf data:Donata_of_Mecklenburg .
+

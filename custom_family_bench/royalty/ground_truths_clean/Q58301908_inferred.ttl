@@ -1,0 +1,57 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven a :Man,
+        :Person ;
+    :hasBrother data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :hasRelation data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :isBrotherOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :isSiblingOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven .
+
+data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven a :Person,
+        :Woman ;
+    :hasRelation data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:female ;
+    :hasSister data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isBloodrelationOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isSiblingOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isSisterOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven .
+
+data:George_Mountbatten-_4th_Marquess_of_Milford_Haven a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :hasChild data:Tatiana_Mountbatten ;
+    :hasDaughter data:Tatiana_Mountbatten ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Tatiana_Mountbatten ;
+    :hasSex data:male ;
+    :isAncestorOf data:Tatiana_Mountbatten ;
+    :isBloodrelationOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :isBrotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :isFatherOf data:Tatiana_Mountbatten ;
+    :isParentOf data:Tatiana_Mountbatten ;
+    :isSiblingOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :isUncleOf data:Tatiana_Mountbatten .
+
+data:Tatiana_Mountbatten a :Person,
+        :Woman ;
+    :hasAncestor data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :hasFather data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :hasParent data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Tatiana_Mountbatten ;
+    :hasSex data:female ;
+    :hasSister data:Tatiana_Mountbatten ;
+    :isBloodrelationOf data:Tatiana_Mountbatten ;
+    :isChildOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :isDaughterOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven ;
+    :isSiblingOf data:Tatiana_Mountbatten ;
+    :isSisterOf data:Tatiana_Mountbatten .
+

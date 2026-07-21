@@ -1,0 +1,72 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Alfonso_XIII a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasChild data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasRelation data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin,
+        data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasSex data:male ;
+    :hasSon data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isAncestorOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isFatherOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isParentOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isUncleOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin .
+
+data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasChild data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasRelation data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin,
+        data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasSex data:male ;
+    :hasSon data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isAncestorOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isBloodrelationOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isBrotherOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isFatherOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isParentOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isSiblingOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isUncleOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin .
+
+data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin a :Man,
+        :Person ;
+    :hasAncestor data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasBrother data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasFather data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasParent data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :hasRelation data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin,
+        data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isBrotherOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isChildOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin ;
+    :isSiblingOf data:Roger_Marie_Vincent_Philippe_Lévêque_de_Vilmorin ;
+    :isSonOf data:Alfonso_XIII,
+        data:Joseph-Marie-Philippe_Lévêque_de_Vilmorin .
+

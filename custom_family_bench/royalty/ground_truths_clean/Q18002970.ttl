@@ -1,0 +1,40 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_George_of_Wales a :Person ;
+    :hasParent data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male .
+
+data:Prince_Louis_of_Wales a :Person ;
+    :hasParent data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:male .
+
+data:Princess_Charlotte_of_Wales a :Person ;
+    :hasParent data:Catherine-_Princess_of_Wales,
+        data:William-_Prince_of_Wales ;
+    :hasSex data:female .
+
+data:Charles_III a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:male .
+
+data:Diana-_Princess_of_Wales a :Person ;
+    :hasSex data:female .
+
+data:Elizabeth_II a :Person ;
+    :hasSex data:female .
+
+data:Catherine-_Princess_of_Wales a :Person ;
+    :hasSex data:female .
+
+data:William-_Prince_of_Wales a :Person ;
+    :hasParent data:Charles_III,
+        data:Diana-_Princess_of_Wales ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

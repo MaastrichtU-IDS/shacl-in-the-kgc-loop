@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Ernst_August-_Duke_of_Brunswick a :Person ;
+    :hasSex data:male .
+
+data:Prince_Christian_of_Hanover a :Person ;
+    :hasParent data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasSex data:male .
+
+data:Prince_Ernst_August_of_Hanover a :Person ;
+    :hasParent data:Chantal_Hochuli,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasSex data:male .
+
+data:Princess_Caroline_of_Monaco a :Person ;
+    :hasSex data:female .
+
+data:Chantal_Hochuli a :Person ;
+    :hasSex data:female .
+
+data:Ernst_August-_Prince_of_Hanover_1 a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

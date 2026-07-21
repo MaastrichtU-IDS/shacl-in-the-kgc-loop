@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Queen_Máxima_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Ariane_of_the_Netherlands ;
+    :hasDaughter data:Princess_Ariane_of_the_Netherlands ;
+    :hasRelation data:Princess_Ariane_of_the_Netherlands,
+        data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Máxima_of_the_Netherlands ;
+    :isAncestorOf data:Princess_Ariane_of_the_Netherlands ;
+    :isAuntOf data:Princess_Ariane_of_the_Netherlands ;
+    :isBloodrelationOf data:Queen_Máxima_of_the_Netherlands ;
+    :isMotherOf data:Princess_Ariane_of_the_Netherlands ;
+    :isParentOf data:Princess_Ariane_of_the_Netherlands ;
+    :isSiblingOf data:Queen_Máxima_of_the_Netherlands ;
+    :isSisterOf data:Queen_Máxima_of_the_Netherlands .
+
+data:William_Alexander_of_the_Netherlands a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:William_Alexander_of_the_Netherlands ;
+    :hasChild data:Princess_Ariane_of_the_Netherlands ;
+    :hasDaughter data:Princess_Ariane_of_the_Netherlands ;
+    :hasRelation data:Princess_Ariane_of_the_Netherlands,
+        data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Ariane_of_the_Netherlands ;
+    :isBloodrelationOf data:William_Alexander_of_the_Netherlands ;
+    :isBrotherOf data:William_Alexander_of_the_Netherlands ;
+    :isFatherOf data:Princess_Ariane_of_the_Netherlands ;
+    :isParentOf data:Princess_Ariane_of_the_Netherlands ;
+    :isSiblingOf data:William_Alexander_of_the_Netherlands ;
+    :isUncleOf data:Princess_Ariane_of_the_Netherlands .
+
+data:Princess_Ariane_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasFather data:William_Alexander_of_the_Netherlands ;
+    :hasMother data:Queen_Máxima_of_the_Netherlands ;
+    :hasParent data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasRelation data:Princess_Ariane_of_the_Netherlands,
+        data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Ariane_of_the_Netherlands ;
+    :isBloodrelationOf data:Princess_Ariane_of_the_Netherlands ;
+    :isChildOf data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isDaughterOf data:Queen_Máxima_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Princess_Ariane_of_the_Netherlands ;
+    :isSisterOf data:Princess_Ariane_of_the_Netherlands .
+

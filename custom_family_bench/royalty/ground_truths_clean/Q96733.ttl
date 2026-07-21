@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Duchess_Woizlawa_Feodora_of_Mecklenburg-Schwerin a :Person ;
+    :hasSex data:female .
+
+data:Frederick_Francis_II a :Person ;
+    :hasSex data:male .
+
+data:Princess_Marie_of_Schwarzburg-Rudolstadt a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

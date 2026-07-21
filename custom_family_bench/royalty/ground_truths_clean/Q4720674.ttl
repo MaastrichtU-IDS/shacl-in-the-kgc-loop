@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Alexandra_Hooper a :Person ;
+    :hasParent data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Nicholas_Knatchbull a :Person ;
+    :hasParent data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male .
+
+data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma a :Person ;
+    :hasSex data:male .
+
+data:Penelope_Knatchbull-_Countess_Mountbatten_of_Burma a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

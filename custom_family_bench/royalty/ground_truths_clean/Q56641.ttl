@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Pim_Lier a :Person ;
+    :hasSex data:male .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasParent data:Wilhelmina_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Wilhelmina_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

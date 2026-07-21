@@ -1,0 +1,156 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isBloodrelationOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isSiblingOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha ;
+    :isSisterOf data:Princess_Victoria_Melita_of_Saxe-Coburg_and_Gotha .
+
+data:Prince_Karl_Franz_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Karl_Franz_of_Prussia ;
+    :hasChild data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasRelation data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Prince_Karl_Franz_of_Prussia ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isAncestorOf data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isBloodrelationOf data:Prince_Karl_Franz_of_Prussia ;
+    :isBrotherOf data:Prince_Karl_Franz_of_Prussia ;
+    :isFatherOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isParentOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Prince_Karl_Franz_of_Prussia ;
+    :isUncleOf data:Prince_Franz_Wilhelm_of_Prussia .
+
+data:Princess_Henriette_of_Schönaich-Carolath a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasRelation data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasSon data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isAncestorOf data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isAuntOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isBloodrelationOf data:Princess_Henriette_of_Schönaich-Carolath ;
+    :isMotherOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isParentOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Princess_Henriette_of_Schönaich-Carolath ;
+    :isSisterOf data:Princess_Henriette_of_Schönaich-Carolath .
+
+data:Princess_Leonida_Bagration_of_Mukhrani a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :hasDaughter data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :hasRelation data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :isAncestorOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isAuntOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :isBloodrelationOf data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :isMotherOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :isParentOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :isSiblingOf data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :isSisterOf data:Princess_Leonida_Bagration_of_Mukhrani .
+
+data:Grand_Duchess_Maria_Vladimirovna_of_Russia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasChild data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :hasMother data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasParent data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasRelation data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasSex data:female ;
+    :hasSister data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :hasSon data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isAncestorOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isAuntOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isBloodrelationOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :isChildOf data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :isDaughterOf data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :isMotherOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isParentOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isSiblingOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :isSisterOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia .
+
+data:Grand_Duke_George_Mikhailovich_of_Russia a :Man,
+        :Person ;
+    :hasAncestor data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath,
+        data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasBrother data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :hasFather data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasMother data:Grand_Duchess_Maria_Vladimirovna_of_Russia ;
+    :hasParent data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasRelation data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath,
+        data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isBrotherOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isChildOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isSiblingOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isSonOf data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia .
+
+data:Prince_Franz_Wilhelm_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasBrother data:Prince_Franz_Wilhelm_of_Prussia ;
+    :hasChild data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :hasFather data:Prince_Karl_Franz_of_Prussia ;
+    :hasMother data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasParent data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :hasRelation data:Grand_Duchess_Maria_Vladimirovna_of_Russia,
+        data:Grand_Duke_George_Mikhailovich_of_Russia,
+        data:Prince_Franz_Wilhelm_of_Prussia,
+        data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath,
+        data:Princess_Leonida_Bagration_of_Mukhrani ;
+    :hasSex data:male ;
+    :hasSon data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isAncestorOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isBloodrelationOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isBrotherOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isChildOf data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :isFatherOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isParentOf data:Grand_Duke_George_Mikhailovich_of_Russia ;
+    :isSiblingOf data:Prince_Franz_Wilhelm_of_Prussia ;
+    :isSonOf data:Prince_Karl_Franz_of_Prussia,
+        data:Princess_Henriette_of_Schönaich-Carolath ;
+    :isUncleOf data:Grand_Duke_George_Mikhailovich_of_Russia .
+

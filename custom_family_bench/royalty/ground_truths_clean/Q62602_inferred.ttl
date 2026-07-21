@@ -1,0 +1,143 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Prince_Andrew_of_Greece_and_Denmark a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Andrew_of_Greece_and_Denmark ;
+    :hasChild data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasDaughter data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:male ;
+    :isAncestorOf data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isBloodrelationOf data:Prince_Andrew_of_Greece_and_Denmark ;
+    :isBrotherOf data:Prince_Andrew_of_Greece_and_Denmark ;
+    :isFatherOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isParentOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSiblingOf data:Prince_Andrew_of_Greece_and_Denmark ;
+    :isUncleOf data:Princess_Theodora_of_Greece_and_Denmark_1 .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasDaughter data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :isAncestorOf data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isAuntOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isParentOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Princess_Marie_Louise_of_Hanover a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Prince_Berthold-_Margrave_of_Baden ;
+    :hasRelation data:Prince_Berthold-_Margrave_of_Baden,
+        data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_Louise_of_Hanover ;
+    :hasSon data:Prince_Berthold-_Margrave_of_Baden ;
+    :isAncestorOf data:Prince_Berthold-_Margrave_of_Baden,
+        data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isAuntOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isBloodrelationOf data:Princess_Marie_Louise_of_Hanover ;
+    :isMotherOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isParentOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isSiblingOf data:Princess_Marie_Louise_of_Hanover ;
+    :isSisterOf data:Princess_Marie_Louise_of_Hanover .
+
+data:Prince_Berthold-_Margrave_of_Baden a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Princess_Marie_Louise_of_Hanover ;
+    :hasBrother data:Prince_Berthold-_Margrave_of_Baden ;
+    :hasChild data:Prince_Maximilian-_Margrave_of_Baden ;
+    :hasMother data:Princess_Marie_Louise_of_Hanover ;
+    :hasParent data:Princess_Marie_Louise_of_Hanover ;
+    :hasRelation data:Prince_Berthold-_Margrave_of_Baden,
+        data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Marie_Louise_of_Hanover ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isAncestorOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isBloodrelationOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isBrotherOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isChildOf data:Princess_Marie_Louise_of_Hanover ;
+    :isFatherOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isParentOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isSiblingOf data:Prince_Berthold-_Margrave_of_Baden ;
+    :isSonOf data:Princess_Marie_Louise_of_Hanover ;
+    :isUncleOf data:Prince_Maximilian-_Margrave_of_Baden .
+
+data:Prince_Maximilian-_Margrave_of_Baden a :Man,
+        :Person ;
+    :hasAncestor data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Prince_Berthold-_Margrave_of_Baden,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Marie_Louise_of_Hanover,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasBrother data:Prince_Maximilian-_Margrave_of_Baden ;
+    :hasFather data:Prince_Berthold-_Margrave_of_Baden ;
+    :hasMother data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasParent data:Prince_Berthold-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Prince_Berthold-_Margrave_of_Baden,
+        data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Marie_Louise_of_Hanover,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isBrotherOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isChildOf data:Prince_Berthold-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSiblingOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isSonOf data:Prince_Berthold-_Margrave_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 .
+
+data:Princess_Theodora_of_Greece_and_Denmark_1 a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasChild data:Prince_Maximilian-_Margrave_of_Baden ;
+    :hasFather data:Prince_Andrew_of_Greece_and_Denmark ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Prince_Maximilian-_Margrave_of_Baden,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSon data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isAncestorOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isAuntOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isBloodrelationOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isChildOf data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :isDaughterOf data:Prince_Andrew_of_Greece_and_Denmark,
+        data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isParentOf data:Prince_Maximilian-_Margrave_of_Baden ;
+    :isSiblingOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSisterOf data:Princess_Theodora_of_Greece_and_Denmark_1 .
+

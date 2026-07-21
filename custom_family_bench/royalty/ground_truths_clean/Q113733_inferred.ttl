@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Otto_von_Habsburg a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasChild data:Archduchess_Gabriela_of_Austria ;
+    :hasDaughter data:Archduchess_Gabriela_of_Austria ;
+    :hasRelation data:Archduchess_Gabriela_of_Austria,
+        data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isAncestorOf data:Archduchess_Gabriela_of_Austria ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isFatherOf data:Archduchess_Gabriela_of_Austria ;
+    :isParentOf data:Archduchess_Gabriela_of_Austria ;
+    :isSiblingOf data:Otto_von_Habsburg ;
+    :isUncleOf data:Archduchess_Gabriela_of_Austria .
+
+data:Archduchess_Gabriela_of_Austria a :Person,
+        :Woman ;
+    :hasAncestor data:Otto_von_Habsburg ;
+    :hasFather data:Otto_von_Habsburg ;
+    :hasParent data:Otto_von_Habsburg ;
+    :hasRelation data:Archduchess_Gabriela_of_Austria,
+        data:Otto_von_Habsburg ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Gabriela_of_Austria ;
+    :isBloodrelationOf data:Archduchess_Gabriela_of_Austria ;
+    :isChildOf data:Otto_von_Habsburg ;
+    :isDaughterOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Archduchess_Gabriela_of_Austria ;
+    :isSisterOf data:Archduchess_Gabriela_of_Austria .
+

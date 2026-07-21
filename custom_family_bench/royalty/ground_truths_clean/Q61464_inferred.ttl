@@ -1,0 +1,139 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederick_Francis_IV a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Frederick_Francis_III,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasBrother data:Frederick_Francis_IV ;
+    :hasFather data:Frederick_Francis_III ;
+    :hasParent data:Frederick_Francis_III ;
+    :hasRelation data:Frederick_Francis_II,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Francis_IV ;
+    :isBrotherOf data:Frederick_Francis_IV ;
+    :isChildOf data:Frederick_Francis_III ;
+    :isSiblingOf data:Frederick_Francis_IV ;
+    :isSonOf data:Frederick_Francis_III .
+
+data:Frederick_Francis_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasChild data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :hasRelation data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isAncestorOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isFatherOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isParentOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isSiblingOf data:Frederick_Francis_II ;
+    :isUncleOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III .
+
+data:Princess_Augusta_Reuss_of_Köstritz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :hasRelation data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSon data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isAncestorOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV ;
+    :isAuntOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isBloodrelationOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isMotherOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isParentOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isSiblingOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isSisterOf data:Princess_Augusta_Reuss_of_Köstritz .
+
+data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasBrother data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasRelation data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Frederick_Francis_III,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isBrotherOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isSiblingOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isSonOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isUncleOf data:Frederick_Francis_IV .
+
+data:Frederick_Francis_III a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasBrother data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :hasChild data:Frederick_Francis_IV ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasRelation data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Frederick_Francis_III,
+        data:Frederick_Francis_IV,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male ;
+    :hasSon data:Frederick_Francis_IV ;
+    :isAncestorOf data:Frederick_Francis_IV ;
+    :isBloodrelationOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isBrotherOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isFatherOf data:Frederick_Francis_IV ;
+    :isParentOf data:Frederick_Francis_IV ;
+    :isSiblingOf data:Duke_Johann_Albrecht_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_III ;
+    :isSonOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isUncleOf data:Frederick_Francis_IV .
+

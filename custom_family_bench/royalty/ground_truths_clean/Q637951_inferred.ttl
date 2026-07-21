@@ -1,0 +1,125 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederick_Francis_IV a :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_IV ;
+    :hasRelation data:Frederick_Francis_IV ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Francis_IV ;
+    :isBrotherOf data:Frederick_Francis_IV ;
+    :isSiblingOf data:Frederick_Francis_IV .
+
+data:Princess_Marie_of_Windisch-Graetz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :hasRelation data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1,
+        data:Princess_Marie_of_Windisch-Graetz ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Windisch-Graetz ;
+    :hasSon data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isAncestorOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isAuntOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isBloodrelationOf data:Princess_Marie_of_Windisch-Graetz ;
+    :isMotherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isParentOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isSiblingOf data:Princess_Marie_of_Windisch-Graetz ;
+    :isSisterOf data:Princess_Marie_of_Windisch-Graetz .
+
+data:Frederick_Francis_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasChild data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1,
+        data:Frederick_Francis_II ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isFatherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Frederick_Francis_II ;
+    :isUncleOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin .
+
+data:Princess_Augusta_Reuss_of_Köstritz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSon data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isAuntOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isMotherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isSisterOf data:Princess_Augusta_Reuss_of_Köstritz .
+
+data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 a :Man,
+        :Person ;
+    :hasAncestor data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz,
+        data:Princess_Marie_of_Windisch-Graetz ;
+    :hasBrother data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :hasFather data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasMother data:Princess_Marie_of_Windisch-Graetz ;
+    :hasParent data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Princess_Marie_of_Windisch-Graetz ;
+    :hasRelation data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz,
+        data:Princess_Marie_of_Windisch-Graetz ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isBrotherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isChildOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Princess_Marie_of_Windisch-Graetz ;
+    :isSiblingOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isSonOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Princess_Marie_of_Windisch-Graetz .
+
+data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasBrother data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasChild data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasRelation data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin,
+        data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1,
+        data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isAncestorOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isBloodrelationOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isBrotherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isFatherOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isParentOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 ;
+    :isSiblingOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSonOf data:Frederick_Francis_II,
+        data:Princess_Augusta_Reuss_of_Köstritz ;
+    :isUncleOf data:Duke_Paul_Friedrich_of_Mecklenburg-Schwerin_1 .
+

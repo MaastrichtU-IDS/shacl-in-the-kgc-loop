@@ -1,0 +1,109 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Amélie_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal,
+        data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasSex data:female ;
+    :hasSister data:Amélie_of_Orléans ;
+    :hasSon data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isAncestorOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isAuntOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isBloodrelationOf data:Amélie_of_Orléans ;
+    :isMotherOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isParentOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isSiblingOf data:Amélie_of_Orléans ;
+    :isSisterOf data:Amélie_of_Orléans .
+
+data:Carlos_I_of_Portugal a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Carlos_I_of_Portugal ;
+    :hasChild data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal,
+        data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasSex data:male ;
+    :hasSon data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isAncestorOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isBloodrelationOf data:Carlos_I_of_Portugal ;
+    :isBrotherOf data:Carlos_I_of_Portugal ;
+    :isFatherOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isParentOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isSiblingOf data:Carlos_I_of_Portugal ;
+    :isUncleOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal .
+
+data:Luís_Filipe-_Prince_Royal_of_Portugal a :Man,
+        :Person ;
+    :hasAncestor data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :hasBrother data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasFather data:Carlos_I_of_Portugal ;
+    :hasMother data:Amélie_of_Orléans ;
+    :hasParent data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal,
+        data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isBrotherOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isChildOf data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :isSiblingOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isSonOf data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal .
+
+data:Manuel_II_of_Portugal a :Man,
+        :Person ;
+    :hasAncestor data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :hasBrother data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasFather data:Carlos_I_of_Portugal ;
+    :hasMother data:Amélie_of_Orléans ;
+    :hasParent data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :hasRelation data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal,
+        data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isBrotherOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isChildOf data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal ;
+    :isSiblingOf data:Luís_Filipe-_Prince_Royal_of_Portugal,
+        data:Manuel_II_of_Portugal ;
+    :isSonOf data:Amélie_of_Orléans,
+        data:Carlos_I_of_Portugal .
+

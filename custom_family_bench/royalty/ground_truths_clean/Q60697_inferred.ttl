@@ -1,0 +1,73 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Juliana_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasRelation data:Juliana_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands ;
+    :isSiblingOf data:Juliana_of_the_Netherlands ;
+    :isSisterOf data:Juliana_of_the_Netherlands .
+
+data:Frederick_Francis_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Frederick_Francis_II ;
+    :hasChild data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:male ;
+    :hasSon data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Frederick_Francis_II ;
+    :isBrotherOf data:Frederick_Francis_II ;
+    :isFatherOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Frederick_Francis_II ;
+    :isUncleOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin .
+
+data:Princess_Marie_of_Schwarzburg-Rudolstadt a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasRelation data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSon data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isAncestorOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isAuntOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isBloodrelationOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isMotherOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isParentOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSiblingOf data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isSisterOf data:Princess_Marie_of_Schwarzburg-Rudolstadt .
+
+data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin a :Man,
+        :Person ;
+    :hasAncestor data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasBrother data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :hasFather data:Frederick_Francis_II ;
+    :hasMother data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasParent data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasRelation data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin,
+        data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isBrotherOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isChildOf data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt ;
+    :isSiblingOf data:Duke_Adolf_Friedrich_of_Mecklenburg-Schwerin ;
+    :isSonOf data:Frederick_Francis_II,
+        data:Princess_Marie_of_Schwarzburg-Rudolstadt .
+

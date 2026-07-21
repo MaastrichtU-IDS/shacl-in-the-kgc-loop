@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Eudes_de_Orléans_e_Bragança a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Eudes_de_Orléans_e_Bragança ;
+    :hasChild data:Luiz_Philippe_of_Orléans-Braganza ;
+    :hasRelation data:Eudes_de_Orléans_e_Bragança,
+        data:Luiz_Philippe_of_Orléans-Braganza ;
+    :hasSex data:male ;
+    :hasSon data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isAncestorOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isBloodrelationOf data:Eudes_de_Orléans_e_Bragança ;
+    :isBrotherOf data:Eudes_de_Orléans_e_Bragança ;
+    :isFatherOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isParentOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isSiblingOf data:Eudes_de_Orléans_e_Bragança ;
+    :isUncleOf data:Luiz_Philippe_of_Orléans-Braganza .
+
+data:Luiz_Philippe_of_Orléans-Braganza a :Man,
+        :Person ;
+    :hasAncestor data:Eudes_de_Orléans_e_Bragança ;
+    :hasBrother data:Luiz_Philippe_of_Orléans-Braganza ;
+    :hasFather data:Eudes_de_Orléans_e_Bragança ;
+    :hasParent data:Eudes_de_Orléans_e_Bragança ;
+    :hasRelation data:Eudes_de_Orléans_e_Bragança,
+        data:Luiz_Philippe_of_Orléans-Braganza ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isBrotherOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isChildOf data:Eudes_de_Orléans_e_Bragança ;
+    :isSiblingOf data:Luiz_Philippe_of_Orléans-Braganza ;
+    :isSonOf data:Eudes_de_Orléans_e_Bragança .
+

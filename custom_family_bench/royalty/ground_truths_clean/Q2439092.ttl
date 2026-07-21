@@ -1,0 +1,29 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Baroness_Gösta_von_dem_Bussche-Haddenhausen a :Person ;
+    :hasParent data:Gabriele_von_dem_Bussche-Ippenburg,
+        data:Georg_von_dem_Bussche-Haddenhausen ;
+    :hasSex data:female .
+
+data:Claus_Felix_von_Amsberg a :Person ;
+    :hasParent data:Elise_von_Vieregge,
+        data:Wilhelm_von_Amsberg ;
+    :hasSex data:male .
+
+data:Elise_von_Vieregge a :Person ;
+    :hasSex data:female .
+
+data:Gabriele_von_dem_Bussche-Ippenburg a :Person ;
+    :hasSex data:female .
+
+data:Georg_von_dem_Bussche-Haddenhausen a :Person ;
+    :hasSex data:male .
+
+data:Wilhelm_von_Amsberg a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

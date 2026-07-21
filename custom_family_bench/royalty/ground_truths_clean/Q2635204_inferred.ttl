@@ -1,0 +1,171 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Man,
+        :Person ;
+    :hasBrother data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasRelation data:Infante_Carlos-_Duke_of_Calabria ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isBrotherOf data:Infante_Carlos-_Duke_of_Calabria ;
+    :isSiblingOf data:Infante_Carlos-_Duke_of_Calabria .
+
+data:Augustyn_Józef_Czartoryski a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Augustyn_Józef_Czartoryski ;
+    :hasChild data:Adam_Karol_Czartoryski ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Augustyn_Józef_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male ;
+    :hasSon data:Adam_Karol_Czartoryski ;
+    :isAncestorOf data:Adam_Karol_Czartoryski ;
+    :isBloodrelationOf data:Augustyn_Józef_Czartoryski ;
+    :isBrotherOf data:Augustyn_Józef_Czartoryski ;
+    :isFatherOf data:Adam_Karol_Czartoryski ;
+    :isParentOf data:Adam_Karol_Czartoryski ;
+    :isSiblingOf data:Augustyn_Józef_Czartoryski ;
+    :isUncleOf data:Adam_Karol_Czartoryski .
+
+data:Juan_Carlos_I_of_Spain a :Man,
+        :Person ;
+    :hasAncestor data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_Louise_of_Orléans ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasParent data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Augustyn_Józef_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isChildOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isSonOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona .
+
+data:Princess_Louise_of_Orléans a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasDaughter data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Louise_of_Orléans ;
+    :isAncestorOf data:Adam_Karol_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isAuntOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isBloodrelationOf data:Princess_Louise_of_Orléans ;
+    :isMotherOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isParentOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isSiblingOf data:Princess_Louise_of_Orléans ;
+    :isSisterOf data:Princess_Louise_of_Orléans .
+
+data:Adam_Karol_Czartoryski a :Man,
+        :Person ;
+    :hasAncestor data:Augustyn_Józef_Czartoryski,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasBrother data:Adam_Karol_Czartoryski ;
+    :hasFather data:Augustyn_Józef_Czartoryski ;
+    :hasMother data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasParent data:Augustyn_Józef_Czartoryski,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Augustyn_Józef_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Adam_Karol_Czartoryski ;
+    :isBrotherOf data:Adam_Karol_Czartoryski ;
+    :isChildOf data:Augustyn_Józef_Czartoryski,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isSiblingOf data:Adam_Karol_Czartoryski ;
+    :isSonOf data:Augustyn_Józef_Czartoryski,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies .
+
+data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Louise_of_Orléans ;
+    :hasChild data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Princess_Louise_of_Orléans ;
+    :hasParent data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Augustyn_Józef_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSon data:Juan_Carlos_I_of_Spain ;
+    :isAncestorOf data:Juan_Carlos_I_of_Spain ;
+    :isAuntOf data:Adam_Karol_Czartoryski,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isChildOf data:Princess_Louise_of_Orléans ;
+    :isDaughterOf data:Princess_Louise_of_Orléans ;
+    :isMotherOf data:Juan_Carlos_I_of_Spain ;
+    :isParentOf data:Juan_Carlos_I_of_Spain ;
+    :isSiblingOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isSisterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies .
+
+data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Louise_of_Orléans ;
+    :hasChild data:Adam_Karol_Czartoryski ;
+    :hasMother data:Princess_Louise_of_Orléans ;
+    :hasParent data:Princess_Louise_of_Orléans ;
+    :hasRelation data:Adam_Karol_Czartoryski,
+        data:Augustyn_Józef_Czartoryski,
+        data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Juan_Carlos_I_of_Spain,
+        data:Princess_Louise_of_Orléans,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :hasSon data:Adam_Karol_Czartoryski ;
+    :isAncestorOf data:Adam_Karol_Czartoryski ;
+    :isAuntOf data:Adam_Karol_Czartoryski,
+        data:Juan_Carlos_I_of_Spain ;
+    :isBloodrelationOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isChildOf data:Princess_Louise_of_Orléans ;
+    :isDaughterOf data:Princess_Louise_of_Orléans ;
+    :isMotherOf data:Adam_Karol_Czartoryski ;
+    :isParentOf data:Adam_Karol_Czartoryski ;
+    :isSiblingOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies ;
+    :isSisterOf data:Infanta_María_de_las_Mercedes-_Countess_of_Barcelona,
+        data:Princess_María_de_los_Dolores_of_Bourbon-Two_Sicilies .
+

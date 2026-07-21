@@ -1,0 +1,21 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Frederik_IX_of_Denmark a :Person ;
+    :hasParent data:Christian_X_of_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Elisabeth_of_Denmark a :Person ;
+    :hasParent data:Princess_Caroline-Mathilde_of_Denmark ;
+    :hasSex data:female .
+
+data:Christian_X_of_Denmark a :Person ;
+    :hasSex data:male .
+
+data:Princess_Caroline-Mathilde_of_Denmark a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

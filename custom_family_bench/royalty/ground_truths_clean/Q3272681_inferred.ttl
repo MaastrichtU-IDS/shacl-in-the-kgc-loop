@@ -1,0 +1,118 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Claire_Booth a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Lady_Cosima_Windsor ;
+    :hasDaughter data:Lady_Cosima_Windsor ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth,
+        data:Lady_Cosima_Windsor ;
+    :hasSex data:female ;
+    :hasSister data:Claire_Booth ;
+    :isAncestorOf data:Lady_Cosima_Windsor ;
+    :isAuntOf data:Lady_Cosima_Windsor ;
+    :isBloodrelationOf data:Claire_Booth ;
+    :isMotherOf data:Lady_Cosima_Windsor ;
+    :isParentOf data:Lady_Cosima_Windsor ;
+    :isSiblingOf data:Claire_Booth ;
+    :isSisterOf data:Claire_Booth .
+
+data:Birgitte-_Duchess_of_Gloucester a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Lady_Cosima_Windsor ;
+    :hasSex data:female ;
+    :hasSister data:Birgitte-_Duchess_of_Gloucester ;
+    :hasSon data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isAncestorOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Lady_Cosima_Windsor ;
+    :isAuntOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isBloodrelationOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isMotherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isParentOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSiblingOf data:Birgitte-_Duchess_of_Gloucester ;
+    :isSisterOf data:Birgitte-_Duchess_of_Gloucester .
+
+data:Prince_Richard-_Duke_of_Gloucester a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasChild data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Lady_Cosima_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:male ;
+    :hasSon data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isAncestorOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Lady_Cosima_Windsor ;
+    :isBloodrelationOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isBrotherOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isFatherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isParentOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSiblingOf data:Prince_Richard-_Duke_of_Gloucester ;
+    :isUncleOf data:Alexander_Windsor-_Earl_of_Ulster .
+
+data:Lady_Cosima_Windsor a :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasFather data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasMother data:Claire_Booth ;
+    :hasParent data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Lady_Cosima_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:female ;
+    :hasSister data:Lady_Cosima_Windsor ;
+    :isBloodrelationOf data:Lady_Cosima_Windsor ;
+    :isChildOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :isDaughterOf data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Claire_Booth ;
+    :isSiblingOf data:Lady_Cosima_Windsor ;
+    :isSisterOf data:Lady_Cosima_Windsor .
+
+data:Alexander_Windsor-_Earl_of_Ulster a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasBrother data:Alexander_Windsor-_Earl_of_Ulster ;
+    :hasChild data:Lady_Cosima_Windsor ;
+    :hasDaughter data:Lady_Cosima_Windsor ;
+    :hasFather data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasMother data:Birgitte-_Duchess_of_Gloucester ;
+    :hasParent data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasRelation data:Alexander_Windsor-_Earl_of_Ulster,
+        data:Birgitte-_Duchess_of_Gloucester,
+        data:Claire_Booth,
+        data:Lady_Cosima_Windsor,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :hasSex data:male ;
+    :isAncestorOf data:Lady_Cosima_Windsor ;
+    :isBloodrelationOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isBrotherOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isChildOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isFatherOf data:Lady_Cosima_Windsor ;
+    :isParentOf data:Lady_Cosima_Windsor ;
+    :isSiblingOf data:Alexander_Windsor-_Earl_of_Ulster ;
+    :isSonOf data:Birgitte-_Duchess_of_Gloucester,
+        data:Prince_Richard-_Duke_of_Gloucester ;
+    :isUncleOf data:Lady_Cosima_Windsor .
+

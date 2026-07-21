@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasSex data:female .
+
+data:Prince_Claus-_Prince_Consort_of_the_Netherlands a :Person ;
+    :hasParent data:Baroness_Gösta_von_dem_Bussche-Haddenhausen,
+        data:Claus_Felix_von_Amsberg ;
+    :hasSex data:male .
+
+data:Baroness_Gösta_von_dem_Bussche-Haddenhausen a :Person ;
+    :hasSex data:female .
+
+data:Claus_Felix_von_Amsberg a :Person ;
+    :hasSex data:male .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

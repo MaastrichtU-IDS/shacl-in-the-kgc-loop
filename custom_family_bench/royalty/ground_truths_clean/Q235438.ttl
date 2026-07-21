@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Grand_Duchess_Maria_Pavlovna_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Paul_Alexandrovich_of_Russia,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:Grand_Duke_Dmitri_Pavlovich_of_Russia a :Person ;
+    :hasParent data:Grand_Duke_Paul_Alexandrovich_of_Russia,
+        data:Princess_Alexandra_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Prince_Wilhelm-_Duke_of_Södermanland a :Person ;
+    :hasSex data:male .
+
+data:Princess_Maria_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Grand_Duke_Paul_Alexandrovich_of_Russia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Alexandra_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

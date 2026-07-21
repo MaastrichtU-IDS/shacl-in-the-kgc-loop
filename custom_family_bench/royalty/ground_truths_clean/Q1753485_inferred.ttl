@@ -1,0 +1,164 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Robin_Medforth-Mills a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Robin_Medforth-Mills ;
+    :hasChild data:Nicholas_de_Roumanie ;
+    :hasRelation data:Nicholas_de_Roumanie,
+        data:Robin_Medforth-Mills ;
+    :hasSex data:male ;
+    :hasSon data:Nicholas_de_Roumanie ;
+    :isAncestorOf data:Nicholas_de_Roumanie ;
+    :isBloodrelationOf data:Robin_Medforth-Mills ;
+    :isBrotherOf data:Robin_Medforth-Mills ;
+    :isFatherOf data:Nicholas_de_Roumanie ;
+    :isParentOf data:Nicholas_de_Roumanie ;
+    :isSiblingOf data:Robin_Medforth-Mills ;
+    :isUncleOf data:Nicholas_de_Roumanie .
+
+data:Michael_I_of_Romania a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Michael_I_of_Romania ;
+    :hasChild data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasRelation data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:male ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Michael_I_of_Romania ;
+    :isBrotherOf data:Michael_I_of_Romania ;
+    :isFatherOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isParentOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Michael_I_of_Romania ;
+    :isUncleOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+
+data:Queen_Anne_of_Romania a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasDaughter data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasRelation data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Anne_of_Romania ;
+    :isAncestorOf data:Margareta_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isBloodrelationOf data:Queen_Anne_of_Romania ;
+    :isMotherOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isParentOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSiblingOf data:Queen_Anne_of_Romania ;
+    :isSisterOf data:Queen_Anne_of_Romania .
+
+data:Margareta_of_Romania a :Person,
+        :Woman ;
+    :hasAncestor data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isAuntOf data:Nicholas_de_Roumanie ;
+    :isBloodrelationOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isSiblingOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSisterOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+
+data:Nicholas_de_Roumanie a :Man,
+        :Person ;
+    :hasAncestor data:Michael_I_of_Romania,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania,
+        data:Robin_Medforth-Mills ;
+    :hasBrother data:Nicholas_de_Roumanie ;
+    :hasFather data:Robin_Medforth-Mills ;
+    :hasMother data:Princess_Elena_of_Romania ;
+    :hasParent data:Princess_Elena_of_Romania,
+        data:Robin_Medforth-Mills ;
+    :hasRelation data:Michael_I_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania,
+        data:Robin_Medforth-Mills ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Nicholas_de_Roumanie ;
+    :isBrotherOf data:Nicholas_de_Roumanie ;
+    :isChildOf data:Princess_Elena_of_Romania,
+        data:Robin_Medforth-Mills ;
+    :isSiblingOf data:Nicholas_de_Roumanie ;
+    :isSonOf data:Princess_Elena_of_Romania,
+        data:Robin_Medforth-Mills .
+
+data:Princess_Elena_of_Romania a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasChild data:Nicholas_de_Roumanie ;
+    :hasFather data:Michael_I_of_Romania ;
+    :hasMother data:Queen_Anne_of_Romania ;
+    :hasParent data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasRelation data:Margareta_of_Romania,
+        data:Michael_I_of_Romania,
+        data:Nicholas_de_Roumanie,
+        data:Princess_Elena_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :hasSex data:female ;
+    :hasSister data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :hasSon data:Nicholas_de_Roumanie ;
+    :isAncestorOf data:Nicholas_de_Roumanie ;
+    :isAuntOf data:Nicholas_de_Roumanie ;
+    :isBloodrelationOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isChildOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isDaughterOf data:Michael_I_of_Romania,
+        data:Queen_Anne_of_Romania ;
+    :isMotherOf data:Nicholas_de_Roumanie ;
+    :isParentOf data:Nicholas_de_Roumanie ;
+    :isSiblingOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania ;
+    :isSisterOf data:Margareta_of_Romania,
+        data:Princess_Elena_of_Romania .
+

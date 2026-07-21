@@ -1,0 +1,31 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Christoph_of_Hesse-Kassel a :Person ;
+    :hasParent data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasSex data:male .
+
+data:Prince_Richard_of_Hesse a :Person ;
+    :hasParent data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasSex data:male .
+
+data:Prince_Wolfgang_of_Hesse a :Person ;
+    :hasParent data:Prince_Frederick_Charles_of_Hesse,
+        data:Princess_Margaret_of_Prussia ;
+    :hasSex data:male .
+
+data:Wilhelm_II a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:Prince_Frederick_Charles_of_Hesse a :Person ;
+    :hasSex data:male .
+
+data:Princess_Margaret_of_Prussia a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+

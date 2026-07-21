@@ -1,0 +1,94 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Beatrice_of_York a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Sienna_Mapelli_Mozzi ;
+    :hasDaughter data:Sienna_Mapelli_Mozzi ;
+    :hasRelation data:Princess_Beatrice_of_York,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Beatrice_of_York ;
+    :isAncestorOf data:Sienna_Mapelli_Mozzi ;
+    :isAuntOf data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Princess_Beatrice_of_York ;
+    :isMotherOf data:Sienna_Mapelli_Mozzi ;
+    :isParentOf data:Sienna_Mapelli_Mozzi ;
+    :isSiblingOf data:Princess_Beatrice_of_York ;
+    :isSisterOf data:Princess_Beatrice_of_York .
+
+data:Edoardo_Mapelli_Mozzi a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Edoardo_Mapelli_Mozzi ;
+    :hasChild data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasDaughter data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasRelation data:Edoardo_Mapelli_Mozzi,
+        data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:male ;
+    :isAncestorOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Edoardo_Mapelli_Mozzi ;
+    :isBrotherOf data:Edoardo_Mapelli_Mozzi ;
+    :isFatherOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isParentOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isSiblingOf data:Edoardo_Mapelli_Mozzi ;
+    :isUncleOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi .
+
+data:Q131934987 a :Person,
+        :Woman ;
+    :hasAncestor data:Edoardo_Mapelli_Mozzi ;
+    :hasFather data:Edoardo_Mapelli_Mozzi ;
+    :hasParent data:Edoardo_Mapelli_Mozzi ;
+    :hasRelation data:Edoardo_Mapelli_Mozzi,
+        data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isChildOf data:Edoardo_Mapelli_Mozzi ;
+    :isDaughterOf data:Edoardo_Mapelli_Mozzi ;
+    :isSiblingOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isSisterOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi .
+
+data:Sienna_Mapelli_Mozzi a :Person,
+        :Woman ;
+    :hasAncestor data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :hasFather data:Edoardo_Mapelli_Mozzi ;
+    :hasMother data:Princess_Beatrice_of_York ;
+    :hasParent data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :hasRelation data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York,
+        data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :hasSex data:female ;
+    :hasSister data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isBloodrelationOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isChildOf data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :isDaughterOf data:Edoardo_Mapelli_Mozzi,
+        data:Princess_Beatrice_of_York ;
+    :isSiblingOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi ;
+    :isSisterOf data:Q131934987,
+        data:Sienna_Mapelli_Mozzi .
+

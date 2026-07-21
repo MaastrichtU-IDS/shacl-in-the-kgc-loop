@@ -1,0 +1,17 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Anton-Günther-_Duke_of_Oldenburg a :Person ;
+    :hasParent data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Person ;
+    :hasSex data:male .
+
+data:Princess_Helene_of_Waldeck_and_Pyrmont a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

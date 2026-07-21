@@ -1,0 +1,16 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:James_Lascelles a :Man,
+        :Person ;
+    :hasBrother data:James_Lascelles ;
+    :hasRelation data:James_Lascelles ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:James_Lascelles ;
+    :isBrotherOf data:James_Lascelles ;
+    :isSiblingOf data:James_Lascelles .
+

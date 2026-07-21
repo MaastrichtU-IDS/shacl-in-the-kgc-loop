@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Otto_von_Habsburg a :Man,
+        :Person ;
+    :hasBrother data:Otto_von_Habsburg ;
+    :hasRelation data:Otto_von_Habsburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Otto_von_Habsburg ;
+    :isBrotherOf data:Otto_von_Habsburg ;
+    :isSiblingOf data:Otto_von_Habsburg .
+
+data:Regina-_Crown_Princess_of_Austria a :Person,
+        :Woman ;
+    :hasRelation data:Regina-_Crown_Princess_of_Austria ;
+    :hasSex data:female ;
+    :hasSister data:Regina-_Crown_Princess_of_Austria ;
+    :isBloodrelationOf data:Regina-_Crown_Princess_of_Austria ;
+    :isSiblingOf data:Regina-_Crown_Princess_of_Austria ;
+    :isSisterOf data:Regina-_Crown_Princess_of_Austria .
+

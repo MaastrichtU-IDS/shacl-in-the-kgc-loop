@@ -1,0 +1,120 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Prince_Tomislav_of_Yugoslavia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Prince_Tomislav_of_Yugoslavia ;
+    :hasChild data:Princess_Katarina_of_Serbia ;
+    :hasDaughter data:Princess_Katarina_of_Serbia ;
+    :hasRelation data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Katarina_of_Serbia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Katarina_of_Serbia ;
+    :isBloodrelationOf data:Prince_Tomislav_of_Yugoslavia ;
+    :isBrotherOf data:Prince_Tomislav_of_Yugoslavia ;
+    :isFatherOf data:Princess_Katarina_of_Serbia ;
+    :isParentOf data:Princess_Katarina_of_Serbia ;
+    :isSiblingOf data:Prince_Tomislav_of_Yugoslavia ;
+    :isUncleOf data:Princess_Katarina_of_Serbia .
+
+data:Princess_Alice_of_Battenberg a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasDaughter data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Princess_Alice_of_Battenberg,
+        data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alice_of_Battenberg ;
+    :isAncestorOf data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isAuntOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isBloodrelationOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isParentOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSiblingOf data:Princess_Alice_of_Battenberg ;
+    :isSisterOf data:Princess_Alice_of_Battenberg .
+
+data:Princess_Margarita_of_Baden a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Alice_of_Battenberg,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasChild data:Princess_Katarina_of_Serbia ;
+    :hasDaughter data:Princess_Katarina_of_Serbia ;
+    :hasMother data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasParent data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasRelation data:Princess_Alice_of_Battenberg,
+        data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Margarita_of_Baden ;
+    :isAncestorOf data:Princess_Katarina_of_Serbia ;
+    :isAuntOf data:Princess_Katarina_of_Serbia ;
+    :isBloodrelationOf data:Princess_Margarita_of_Baden ;
+    :isChildOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isDaughterOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isMotherOf data:Princess_Katarina_of_Serbia ;
+    :isParentOf data:Princess_Katarina_of_Serbia ;
+    :isSiblingOf data:Princess_Margarita_of_Baden ;
+    :isSisterOf data:Princess_Margarita_of_Baden .
+
+data:Princess_Theodora_of_Greece_and_Denmark_1 a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Alice_of_Battenberg ;
+    :hasChild data:Princess_Margarita_of_Baden ;
+    :hasDaughter data:Princess_Margarita_of_Baden ;
+    :hasMother data:Princess_Alice_of_Battenberg ;
+    :hasParent data:Princess_Alice_of_Battenberg ;
+    :hasRelation data:Princess_Alice_of_Battenberg,
+        data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isAncestorOf data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden ;
+    :isAuntOf data:Princess_Margarita_of_Baden ;
+    :isBloodrelationOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isChildOf data:Princess_Alice_of_Battenberg ;
+    :isDaughterOf data:Princess_Alice_of_Battenberg ;
+    :isMotherOf data:Princess_Margarita_of_Baden ;
+    :isParentOf data:Princess_Margarita_of_Baden ;
+    :isSiblingOf data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :isSisterOf data:Princess_Theodora_of_Greece_and_Denmark_1 .
+
+data:Princess_Katarina_of_Serbia a :Person,
+        :Woman ;
+    :hasAncestor data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasFather data:Prince_Tomislav_of_Yugoslavia ;
+    :hasMother data:Princess_Margarita_of_Baden ;
+    :hasParent data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Margarita_of_Baden ;
+    :hasRelation data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Alice_of_Battenberg,
+        data:Princess_Katarina_of_Serbia,
+        data:Princess_Margarita_of_Baden,
+        data:Princess_Theodora_of_Greece_and_Denmark_1 ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Katarina_of_Serbia ;
+    :isBloodrelationOf data:Princess_Katarina_of_Serbia ;
+    :isChildOf data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Margarita_of_Baden ;
+    :isDaughterOf data:Prince_Tomislav_of_Yugoslavia,
+        data:Princess_Margarita_of_Baden ;
+    :isSiblingOf data:Princess_Katarina_of_Serbia ;
+    :isSisterOf data:Princess_Katarina_of_Serbia .
+

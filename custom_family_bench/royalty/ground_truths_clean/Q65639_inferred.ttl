@@ -1,0 +1,48 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg a :Man,
+        :Person ;
+    :hasBrother data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasRelation data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isBrotherOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg ;
+    :isSiblingOf data:Frederick_Augustus_II-_Grand_Duke_of_Oldenburg .
+
+data:Princess_Helene_of_Waldeck_and_Pyrmont a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Anton-Günther-_Duke_of_Oldenburg ;
+    :hasRelation data:Anton-Günther-_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSon data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isAncestorOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isAuntOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isBloodrelationOf data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isMotherOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isParentOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isSiblingOf data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isSisterOf data:Princess_Helene_of_Waldeck_and_Pyrmont .
+
+data:Anton-Günther-_Duke_of_Oldenburg a :Man,
+        :Person ;
+    :hasAncestor data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasBrother data:Anton-Günther-_Duke_of_Oldenburg ;
+    :hasMother data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasParent data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasRelation data:Anton-Günther-_Duke_of_Oldenburg,
+        data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isBrotherOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isChildOf data:Princess_Helene_of_Waldeck_and_Pyrmont ;
+    :isSiblingOf data:Anton-Günther-_Duke_of_Oldenburg ;
+    :isSonOf data:Princess_Helene_of_Waldeck_and_Pyrmont .
+

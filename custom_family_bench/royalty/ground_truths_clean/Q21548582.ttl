@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Granville_Leveson-Gower-_6th_Earl_Granville a :Person ;
+    :hasParent data:Granville_Leveson-Gower-_5th_Earl_Granville ;
+    :hasSex data:male .
+
+data:Granville_Leveson-Gower-_5th_Earl_Granville a :Person ;
+    :hasParent data:Rose_Leveson-Gower-_Countess_Granville ;
+    :hasSex data:male .
+
+data:Rose_Leveson-Gower-_Countess_Granville a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

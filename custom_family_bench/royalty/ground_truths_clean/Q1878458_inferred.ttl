@@ -1,0 +1,130 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Pieter_van_Vollenhoven a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Pieter_van_Vollenhoven ;
+    :hasChild data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isAncestorOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isBloodrelationOf data:Pieter_van_Vollenhoven ;
+    :isBrotherOf data:Pieter_van_Vollenhoven ;
+    :isFatherOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isParentOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isSiblingOf data:Pieter_van_Vollenhoven ;
+    :isUncleOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven .
+
+data:Beatrix_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Juliana_of_the_Netherlands ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isAuntOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isBloodrelationOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Juliana_of_the_Netherlands ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands .
+
+data:Juliana_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Juliana_of_the_Netherlands ;
+    :isAncestorOf data:Beatrix_of_the_Netherlands,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isAuntOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isBloodrelationOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSiblingOf data:Juliana_of_the_Netherlands ;
+    :isSisterOf data:Juliana_of_the_Netherlands .
+
+data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven a :Man,
+        :Person ;
+    :hasAncestor data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasBrother data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :hasFather data:Pieter_van_Vollenhoven ;
+    :hasMother data:Princess_Margriet_of_the_Netherlands ;
+    :hasParent data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isBrotherOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isChildOf data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isSonOf data:Pieter_van_Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands .
+
+data:Princess_Margriet_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Juliana_of_the_Netherlands ;
+    :hasChild data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Juliana_of_the_Netherlands,
+        data:Pieter_van_Vollenhoven,
+        data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSon data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isAncestorOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isAuntOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isBloodrelationOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Juliana_of_the_Netherlands ;
+    :isMotherOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isParentOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands .
+

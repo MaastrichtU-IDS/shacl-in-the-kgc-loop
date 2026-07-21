@@ -1,0 +1,35 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Infante_Carlos-_Duke_of_Calabria a :Person ;
+    :hasParent data:Infanta_Alicia-_Duchess_of_Calabria,
+        data:Infante_Alfonso-_Duke_of_Calabria ;
+    :hasSex data:male .
+
+data:Jaime_de_Borbón-Dos_Sicilias_y_Landaluce_y_Melgarejo a :Person ;
+    :hasSex data:male .
+
+data:Princess_Anne_dOrléans a :Person ;
+    :hasParent data:Isabelle_of_Orléans-Braganza ;
+    :hasSex data:female .
+
+data:Princess_Anne_of_Orléans a :Person ;
+    :hasParent data:Princess_Isabelle_dOrléans ;
+    :hasSex data:female .
+
+data:Infanta_Alicia-_Duchess_of_Calabria a :Person ;
+    :hasSex data:female .
+
+data:Infante_Alfonso-_Duke_of_Calabria a :Person ;
+    :hasSex data:male .
+
+data:Isabelle_of_Orléans-Braganza a :Person ;
+    :hasSex data:female .
+
+data:Princess_Isabelle_dOrléans a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

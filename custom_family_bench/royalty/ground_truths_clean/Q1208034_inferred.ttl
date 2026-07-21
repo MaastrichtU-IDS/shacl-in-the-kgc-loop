@@ -1,0 +1,162 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Princess_Caroline_of_Monaco a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Alexandra_of_Hanover_1 ;
+    :hasDaughter data:Princess_Alexandra_of_Hanover_1 ;
+    :hasRelation data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Caroline_of_Monaco ;
+    :isAncestorOf data:Princess_Alexandra_of_Hanover_1 ;
+    :isAuntOf data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Princess_Caroline_of_Monaco ;
+    :isMotherOf data:Princess_Alexandra_of_Hanover_1 ;
+    :isParentOf data:Princess_Alexandra_of_Hanover_1 ;
+    :isSiblingOf data:Princess_Caroline_of_Monaco ;
+    :isSisterOf data:Princess_Caroline_of_Monaco .
+
+data:Ernst_August-_Duke_of_Brunswick a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Ernst_August-_Duke_of_Brunswick ;
+    :hasChild data:Ernst_August-_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Prince_of_Hanover ;
+    :isAncestorOf data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isBrotherOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isFatherOf data:Ernst_August-_Prince_of_Hanover ;
+    :isParentOf data:Ernst_August-_Prince_of_Hanover ;
+    :isSiblingOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isUncleOf data:Ernst_August-_Prince_of_Hanover .
+
+data:Ernst_August-_Prince_of_Hanover a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover ;
+    :hasChild data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasFather data:Ernst_August-_Duke_of_Brunswick ;
+    :hasParent data:Ernst_August-_Duke_of_Brunswick ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :hasSex data:male ;
+    :hasSon data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isAncestorOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover ;
+    :isChildOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isFatherOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isParentOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover ;
+    :isSonOf data:Ernst_August-_Duke_of_Brunswick ;
+    :isUncleOf data:Ernst_August-_Prince_of_Hanover_1 .
+
+data:Prince_Christian_of_Hanover a :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasBrother data:Prince_Christian_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasParent data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :hasSex data:male ;
+    :hasSister data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isBrotherOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isChildOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isSiblingOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isSonOf data:Ernst_August-_Prince_of_Hanover_1 .
+
+data:Ernst_August-_Prince_of_Hanover_1 a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover ;
+    :hasBrother data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasChild data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :hasDaughter data:Princess_Alexandra_of_Hanover_1 ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover ;
+    :hasParent data:Ernst_August-_Prince_of_Hanover ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Christian_of_Hanover ;
+    :isAncestorOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isBrotherOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isChildOf data:Ernst_August-_Prince_of_Hanover ;
+    :isFatherOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isParentOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isSiblingOf data:Ernst_August-_Prince_of_Hanover_1 ;
+    :isSonOf data:Ernst_August-_Prince_of_Hanover ;
+    :isUncleOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 .
+
+data:Princess_Alexandra_of_Hanover_1 a :Person,
+        :Woman ;
+    :hasAncestor data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :hasBrother data:Prince_Christian_of_Hanover ;
+    :hasFather data:Ernst_August-_Prince_of_Hanover_1 ;
+    :hasMother data:Princess_Caroline_of_Monaco ;
+    :hasParent data:Ernst_August-_Prince_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :hasRelation data:Ernst_August-_Duke_of_Brunswick,
+        data:Ernst_August-_Prince_of_Hanover,
+        data:Ernst_August-_Prince_of_Hanover_1,
+        data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Alexandra_of_Hanover_1 ;
+    :isBloodrelationOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isChildOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :isDaughterOf data:Ernst_August-_Prince_of_Hanover_1,
+        data:Princess_Caroline_of_Monaco ;
+    :isSiblingOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 ;
+    :isSisterOf data:Prince_Christian_of_Hanover,
+        data:Princess_Alexandra_of_Hanover_1 .
+

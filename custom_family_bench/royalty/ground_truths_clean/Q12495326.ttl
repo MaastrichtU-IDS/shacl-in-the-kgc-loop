@@ -1,0 +1,33 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Emmanuelle_de_Dampierre a :Person ;
+    :hasSex data:female .
+
+data:Eugénie_de_Bourbon a :Person ;
+    :hasParent data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:female .
+
+data:Infante_Jaime-_Duke_of_Segovia a :Person ;
+    :hasSex data:male .
+
+data:Louis_de_Bourbon a :Person ;
+    :hasParent data:Louis_Alphonse_de_Bourbon,
+        data:María_Margarita_Vargas_Santaella ;
+    :hasSex data:male .
+
+data:Carmen_Martínez-Bordiú_y_Franco a :Person ;
+    :hasSex data:female .
+
+data:Louis_Alphonse_de_Bourbon a :Person ;
+    :hasParent data:Carmen_Martínez-Bordiú_y_Franco ;
+    :hasSex data:male .
+
+data:María_Margarita_Vargas_Santaella a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+

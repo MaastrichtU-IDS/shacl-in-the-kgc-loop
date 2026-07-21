@@ -1,0 +1,22 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Dimitri_Karađorđević a :Person ;
+    :hasParent data:Prince_Alexander_of_Serbia,
+        data:Princess_Maria_Pia_of_Savoy ;
+    :hasSex data:male .
+
+data:Prince_Alexander_of_Serbia a :Person ;
+    :hasParent data:Prince_Paul_of_Yugoslavia ;
+    :hasSex data:male .
+
+data:Prince_Paul_of_Yugoslavia a :Person ;
+    :hasSex data:male .
+
+data:Princess_Maria_Pia_of_Savoy a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

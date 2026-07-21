@@ -1,0 +1,93 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Leonora_Anson-_Countess_of_Lichfield a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasRelation data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:female ;
+    :hasSister data:Leonora_Anson-_Countess_of_Lichfield ;
+    :hasSon data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAncestorOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAuntOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Leonora_Anson-_Countess_of_Lichfield ;
+    :isMotherOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isParentOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isSiblingOf data:Leonora_Anson-_Countess_of_Lichfield ;
+    :isSisterOf data:Leonora_Anson-_Countess_of_Lichfield .
+
+data:Thomas_Anson-_Viscount_Anson a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Thomas_Anson-_Viscount_Anson ;
+    :hasChild data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasRelation data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSon data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isAncestorOf data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Thomas_Anson-_Viscount_Anson ;
+    :isBrotherOf data:Thomas_Anson-_Viscount_Anson ;
+    :isFatherOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isParentOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Thomas_Anson-_Viscount_Anson ;
+    :isUncleOf data:Patrick_Anson-_5th_Earl_of_Lichfield .
+
+data:Patrick_Anson-_5th_Earl_of_Lichfield a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasChild data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasFather data:Thomas_Anson-_Viscount_Anson ;
+    :hasParent data:Thomas_Anson-_Viscount_Anson ;
+    :hasRelation data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :hasSon data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isAncestorOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBloodrelationOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isBrotherOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isChildOf data:Thomas_Anson-_Viscount_Anson ;
+    :isFatherOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isParentOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isSiblingOf data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSonOf data:Thomas_Anson-_Viscount_Anson ;
+    :isUncleOf data:Thomas_Anson-_6th_Earl_of_Lichfield .
+
+data:Thomas_Anson-_6th_Earl_of_Lichfield a :Man,
+        :Person ;
+    :hasAncestor data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasBrother data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :hasFather data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasMother data:Leonora_Anson-_Countess_of_Lichfield ;
+    :hasParent data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :hasRelation data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield,
+        data:Thomas_Anson-_6th_Earl_of_Lichfield,
+        data:Thomas_Anson-_Viscount_Anson ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isBrotherOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isChildOf data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield ;
+    :isSiblingOf data:Thomas_Anson-_6th_Earl_of_Lichfield ;
+    :isSonOf data:Leonora_Anson-_Countess_of_Lichfield,
+        data:Patrick_Anson-_5th_Earl_of_Lichfield .
+

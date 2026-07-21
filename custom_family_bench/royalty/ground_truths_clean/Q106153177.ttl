@@ -1,0 +1,30 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Lucas_Tindall a :Person ;
+    :hasParent data:Mike_Tindall,
+        data:Zara_Tindall ;
+    :hasSex data:male .
+
+data:Anne-_Princess_Royal a :Person ;
+    :hasParent data:Elizabeth_II ;
+    :hasSex data:female .
+
+data:Elizabeth_II a :Person ;
+    :hasSex data:female .
+
+data:Mark_Phillips a :Person ;
+    :hasSex data:male .
+
+data:Mike_Tindall a :Person ;
+    :hasSex data:male .
+
+data:Zara_Tindall a :Person ;
+    :hasParent data:Anne-_Princess_Royal,
+        data:Mark_Phillips ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasRelation data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany,
+        data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasSex data:female ;
+    :hasSister data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasSon data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isAncestorOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isAuntOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isBloodrelationOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isMotherOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isParentOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isSiblingOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isSisterOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany .
+
+data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany a :Man,
+        :Person ;
+    :hasAncestor data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasBrother data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasMother data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasParent data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :hasRelation data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany,
+        data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isBrotherOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isChildOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany ;
+    :isSiblingOf data:Archduke_Gottfried_of_Austria-_Hereditary_Grand_Duke_of_Tuscany ;
+    :isSonOf data:Archduchess_Maria_Cristina-_Hereditary_Grand_Duchess_of_Tuscany .
+

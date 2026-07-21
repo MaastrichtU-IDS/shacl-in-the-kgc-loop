@@ -1,0 +1,39 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Feodora_of_Saxe-Meiningen a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :hasDaughter data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :hasRelation data:Princess_Feodora_of_Saxe-Meiningen,
+        data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isAncestorOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isAuntOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isBloodrelationOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isMotherOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isParentOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isSiblingOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isSisterOf data:Princess_Feodora_of_Saxe-Meiningen .
+
+data:Princess_Sophie_of_Saxe-Weimar-Eisenach a :Person,
+        :Woman ;
+    :hasAncestor data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasMother data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasParent data:Princess_Feodora_of_Saxe-Meiningen ;
+    :hasRelation data:Princess_Feodora_of_Saxe-Meiningen,
+        data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isBloodrelationOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isChildOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isDaughterOf data:Princess_Feodora_of_Saxe-Meiningen ;
+    :isSiblingOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach ;
+    :isSisterOf data:Princess_Sophie_of_Saxe-Weimar-Eisenach .
+

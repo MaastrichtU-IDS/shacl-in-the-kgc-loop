@@ -1,0 +1,102 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Princess_Maria_da_Glória-_Duchess_of_Segorbe a :Person,
+        :Woman ;
+    :hasRelation data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isBloodrelationOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSiblingOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe ;
+    :isSisterOf data:Princess_Maria_da_Glória-_Duchess_of_Segorbe .
+
+data:Alexander_of_Greece a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Alexander_of_Greece ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia ;
+    :hasSex data:male ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Alexander_of_Greece ;
+    :isBrotherOf data:Alexander_of_Greece ;
+    :isFatherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexander_of_Greece ;
+    :isUncleOf data:Alexandra_of_Yugoslavia .
+
+data:Aspasia_Manos a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Alexandra_of_Yugoslavia ;
+    :hasDaughter data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos ;
+    :hasSex data:female ;
+    :hasSister data:Aspasia_Manos ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexandra_of_Yugoslavia ;
+    :isAuntOf data:Alexandra_of_Yugoslavia ;
+    :isBloodrelationOf data:Aspasia_Manos ;
+    :isMotherOf data:Alexandra_of_Yugoslavia ;
+    :isParentOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Aspasia_Manos ;
+    :isSisterOf data:Aspasia_Manos .
+
+data:Alexander-_Crown_Prince_of_Serbia a :Man,
+        :Person ;
+    :hasAncestor data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos ;
+    :hasBrother data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasMother data:Alexandra_of_Yugoslavia ;
+    :hasParent data:Alexandra_of_Yugoslavia ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isBrotherOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isChildOf data:Alexandra_of_Yugoslavia ;
+    :isSiblingOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isSonOf data:Alexandra_of_Yugoslavia .
+
+data:Alexandra_of_Yugoslavia a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :hasChild data:Alexander-_Crown_Prince_of_Serbia ;
+    :hasFather data:Alexander_of_Greece ;
+    :hasMother data:Aspasia_Manos ;
+    :hasParent data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :hasRelation data:Alexander-_Crown_Prince_of_Serbia,
+        data:Alexander_of_Greece,
+        data:Alexandra_of_Yugoslavia,
+        data:Aspasia_Manos ;
+    :hasSex data:female ;
+    :hasSister data:Alexandra_of_Yugoslavia ;
+    :hasSon data:Alexander-_Crown_Prince_of_Serbia ;
+    :isAncestorOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isAuntOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isBloodrelationOf data:Alexandra_of_Yugoslavia ;
+    :isChildOf data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :isDaughterOf data:Alexander_of_Greece,
+        data:Aspasia_Manos ;
+    :isMotherOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isParentOf data:Alexander-_Crown_Prince_of_Serbia ;
+    :isSiblingOf data:Alexandra_of_Yugoslavia ;
+    :isSisterOf data:Alexandra_of_Yugoslavia .
+

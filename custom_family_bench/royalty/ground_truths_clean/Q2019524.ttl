@@ -1,0 +1,18 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Archduke_Sigismund-_Hereditary_Grand_Duke_of_Tuscany a :Person ;
+    :hasParent data:Archduke_Leopold_Franz_of_Austria,
+        data:Laetitia_dArenberg ;
+    :hasSex data:male .
+
+data:Archduke_Leopold_Franz_of_Austria a :Person ;
+    :hasSex data:male .
+
+data:Laetitia_dArenberg a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

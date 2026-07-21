@@ -1,0 +1,89 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Iñaki_Urdangarin a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Iñaki_Urdangarin ;
+    :hasChild data:Irene_Urdangarin_y_de_Borbón ;
+    :hasDaughter data:Irene_Urdangarin_y_de_Borbón ;
+    :hasRelation data:Irene_Urdangarin_y_de_Borbón,
+        data:Iñaki_Urdangarin ;
+    :hasSex data:male ;
+    :isAncestorOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isBloodrelationOf data:Iñaki_Urdangarin ;
+    :isBrotherOf data:Iñaki_Urdangarin ;
+    :isFatherOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isParentOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isSiblingOf data:Iñaki_Urdangarin ;
+    :isUncleOf data:Irene_Urdangarin_y_de_Borbón .
+
+data:Juan_Carlos_I_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Infanta_Cristina_of_Spain ;
+    :hasDaughter data:Infanta_Cristina_of_Spain ;
+    :hasRelation data:Infanta_Cristina_of_Spain,
+        data:Irene_Urdangarin_y_de_Borbón,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:male ;
+    :isAncestorOf data:Infanta_Cristina_of_Spain,
+        data:Irene_Urdangarin_y_de_Borbón ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isFatherOf data:Infanta_Cristina_of_Spain ;
+    :isParentOf data:Infanta_Cristina_of_Spain ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isUncleOf data:Infanta_Cristina_of_Spain .
+
+data:Infanta_Cristina_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Irene_Urdangarin_y_de_Borbón ;
+    :hasDaughter data:Irene_Urdangarin_y_de_Borbón ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain ;
+    :hasRelation data:Infanta_Cristina_of_Spain,
+        data:Irene_Urdangarin_y_de_Borbón,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Cristina_of_Spain ;
+    :isAncestorOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isAuntOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isBloodrelationOf data:Infanta_Cristina_of_Spain ;
+    :isChildOf data:Juan_Carlos_I_of_Spain ;
+    :isDaughterOf data:Juan_Carlos_I_of_Spain ;
+    :isMotherOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isParentOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isSiblingOf data:Infanta_Cristina_of_Spain ;
+    :isSisterOf data:Infanta_Cristina_of_Spain .
+
+data:Irene_Urdangarin_y_de_Borbón a :Person,
+        :Woman ;
+    :hasAncestor data:Infanta_Cristina_of_Spain,
+        data:Iñaki_Urdangarin,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasFather data:Iñaki_Urdangarin ;
+    :hasMother data:Infanta_Cristina_of_Spain ;
+    :hasParent data:Infanta_Cristina_of_Spain,
+        data:Iñaki_Urdangarin ;
+    :hasRelation data:Infanta_Cristina_of_Spain,
+        data:Irene_Urdangarin_y_de_Borbón,
+        data:Iñaki_Urdangarin,
+        data:Juan_Carlos_I_of_Spain ;
+    :hasSex data:female ;
+    :hasSister data:Irene_Urdangarin_y_de_Borbón ;
+    :isBloodrelationOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isChildOf data:Infanta_Cristina_of_Spain,
+        data:Iñaki_Urdangarin ;
+    :isDaughterOf data:Infanta_Cristina_of_Spain,
+        data:Iñaki_Urdangarin ;
+    :isSiblingOf data:Irene_Urdangarin_y_de_Borbón ;
+    :isSisterOf data:Irene_Urdangarin_y_de_Borbón .
+

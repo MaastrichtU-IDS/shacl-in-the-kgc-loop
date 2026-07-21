@@ -1,0 +1,216 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Jaime_de_Marichalar a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Jaime_de_Marichalar ;
+    :hasChild data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasDaughter data:Victoria_de_Marichalar_y_Borbón ;
+    :hasRelation data:Felipe_de_Marichalar_y_Borbón,
+        data:Jaime_de_Marichalar,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:male ;
+    :hasSon data:Felipe_de_Marichalar_y_Borbón ;
+    :isAncestorOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isBloodrelationOf data:Jaime_de_Marichalar ;
+    :isBrotherOf data:Jaime_de_Marichalar ;
+    :isFatherOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isParentOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isSiblingOf data:Jaime_de_Marichalar ;
+    :isUncleOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón .
+
+data:Juan_Carlos_I_of_Spain a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Juan_Carlos_I_of_Spain ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasDaughter data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Juan_Carlos_I_of_Spain,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:male ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isBloodrelationOf data:Juan_Carlos_I_of_Spain ;
+    :isBrotherOf data:Juan_Carlos_I_of_Spain ;
+    :isFatherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSiblingOf data:Juan_Carlos_I_of_Spain ;
+    :isUncleOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo .
+
+data:Queen_Sofía_of_Spain a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasDaughter data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Queen_Sofía_of_Spain,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:female ;
+    :hasSister data:Queen_Sofía_of_Spain ;
+    :hasSon data:Felipe_VI_of_Spain ;
+    :isAncestorOf data:Felipe_VI_of_Spain,
+        data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isAuntOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isBloodrelationOf data:Queen_Sofía_of_Spain ;
+    :isMotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isParentOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSiblingOf data:Queen_Sofía_of_Spain ;
+    :isSisterOf data:Queen_Sofía_of_Spain .
+
+data:Felipe_VI_of_Spain a :Man,
+        :Person ;
+    :hasAncestor data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasSex data:male ;
+    :hasSister data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isBrotherOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSonOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isUncleOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón .
+
+data:Felipe_de_Marichalar_y_Borbón a :Man,
+        :Person ;
+    :hasAncestor data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_de_Marichalar_y_Borbón ;
+    :hasFather data:Jaime_de_Marichalar ;
+    :hasMother data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasParent data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar ;
+    :hasRelation data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:male ;
+    :hasSister data:Victoria_de_Marichalar_y_Borbón ;
+    :isBloodrelationOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isBrotherOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isChildOf data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar ;
+    :isSiblingOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isSonOf data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar .
+
+data:Victoria_de_Marichalar_y_Borbón a :Person,
+        :Woman ;
+    :hasAncestor data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_de_Marichalar_y_Borbón ;
+    :hasFather data:Jaime_de_Marichalar ;
+    :hasMother data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasParent data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar ;
+    :hasRelation data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:female ;
+    :hasSister data:Victoria_de_Marichalar_y_Borbón ;
+    :isBloodrelationOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isChildOf data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar ;
+    :isDaughterOf data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Jaime_de_Marichalar ;
+    :isSiblingOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isSisterOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón .
+
+data:Infanta_Elena-_Duchess_of_Lugo a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasBrother data:Felipe_VI_of_Spain ;
+    :hasChild data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasDaughter data:Victoria_de_Marichalar_y_Borbón ;
+    :hasFather data:Juan_Carlos_I_of_Spain ;
+    :hasMother data:Queen_Sofía_of_Spain ;
+    :hasParent data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :hasRelation data:Felipe_VI_of_Spain,
+        data:Felipe_de_Marichalar_y_Borbón,
+        data:Infanta_Elena-_Duchess_of_Lugo,
+        data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :hasSex data:female ;
+    :hasSister data:Infanta_Elena-_Duchess_of_Lugo ;
+    :hasSon data:Felipe_de_Marichalar_y_Borbón ;
+    :isAncestorOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isAuntOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isBloodrelationOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isChildOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isDaughterOf data:Juan_Carlos_I_of_Spain,
+        data:Queen_Sofía_of_Spain ;
+    :isMotherOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isParentOf data:Felipe_de_Marichalar_y_Borbón,
+        data:Victoria_de_Marichalar_y_Borbón ;
+    :isSiblingOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo ;
+    :isSisterOf data:Felipe_VI_of_Spain,
+        data:Infanta_Elena-_Duchess_of_Lugo .
+

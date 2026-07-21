@@ -1,0 +1,64 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:male a :Male .
+
+data:female a :Female .
+
+data:Atalanta_Cowen a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Daisy_Knatchbull ;
+    :hasDaughter data:Daisy_Knatchbull ;
+    :hasRelation data:Atalanta_Cowen,
+        data:Daisy_Knatchbull,
+        data:Philip_Knatchbull ;
+    :hasSex data:female ;
+    :hasSister data:Atalanta_Cowen ;
+    :isAncestorOf data:Daisy_Knatchbull ;
+    :isAuntOf data:Daisy_Knatchbull ;
+    :isBloodrelationOf data:Atalanta_Cowen ;
+    :isMotherOf data:Daisy_Knatchbull ;
+    :isParentOf data:Daisy_Knatchbull ;
+    :isSiblingOf data:Atalanta_Cowen ;
+    :isSisterOf data:Atalanta_Cowen .
+
+data:Philip_Knatchbull a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Philip_Knatchbull ;
+    :hasChild data:Daisy_Knatchbull ;
+    :hasDaughter data:Daisy_Knatchbull ;
+    :hasRelation data:Atalanta_Cowen,
+        data:Daisy_Knatchbull,
+        data:Philip_Knatchbull ;
+    :hasSex data:male ;
+    :isAncestorOf data:Daisy_Knatchbull ;
+    :isBloodrelationOf data:Philip_Knatchbull ;
+    :isBrotherOf data:Philip_Knatchbull ;
+    :isFatherOf data:Daisy_Knatchbull ;
+    :isParentOf data:Daisy_Knatchbull ;
+    :isSiblingOf data:Philip_Knatchbull ;
+    :isUncleOf data:Daisy_Knatchbull .
+
+data:Daisy_Knatchbull a :Person,
+        :Woman ;
+    :hasAncestor data:Atalanta_Cowen,
+        data:Philip_Knatchbull ;
+    :hasFather data:Philip_Knatchbull ;
+    :hasMother data:Atalanta_Cowen ;
+    :hasParent data:Atalanta_Cowen,
+        data:Philip_Knatchbull ;
+    :hasRelation data:Atalanta_Cowen,
+        data:Daisy_Knatchbull,
+        data:Philip_Knatchbull ;
+    :hasSex data:female ;
+    :hasSister data:Daisy_Knatchbull ;
+    :isBloodrelationOf data:Daisy_Knatchbull ;
+    :isChildOf data:Atalanta_Cowen,
+        data:Philip_Knatchbull ;
+    :isDaughterOf data:Atalanta_Cowen,
+        data:Philip_Knatchbull ;
+    :isSiblingOf data:Daisy_Knatchbull ;
+    :isSisterOf data:Daisy_Knatchbull .
+

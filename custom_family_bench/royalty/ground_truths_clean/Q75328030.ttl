@@ -1,0 +1,30 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Angelica_Hicks a :Person ;
+    :hasParent data:Allegra_Hicks,
+        data:Ashley_Hicks ;
+    :hasSex data:female .
+
+data:Allegra_Hicks a :Person ;
+    :hasSex data:female .
+
+data:Ashley_Hicks a :Person ;
+    :hasParent data:David_Nightingale_Hicks,
+        data:Lady_Pamela_Hicks ;
+    :hasSex data:male .
+
+data:David_Nightingale_Hicks a :Person ;
+    :hasSex data:male .
+
+data:Lady_Pamela_Hicks a :Person ;
+    :hasParent data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasSex data:female .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Person ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

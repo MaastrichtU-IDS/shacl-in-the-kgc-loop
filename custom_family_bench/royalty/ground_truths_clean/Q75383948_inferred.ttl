@@ -1,0 +1,273 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasDaughter data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isAncestorOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isAuntOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isBloodrelationOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isMotherOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isParentOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :isSisterOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma .
+
+data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasDaughter data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :isAncestorOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isBloodrelationOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isFatherOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isParentOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isUncleOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma .
+
+data:Nicholas_Knatchbull a :Man,
+        :Person ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull ;
+    :hasFather data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasParent data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasRelation data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Nicholas_Knatchbull ;
+    :isBrotherOf data:Nicholas_Knatchbull ;
+    :isChildOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSiblingOf data:Nicholas_Knatchbull ;
+    :isSonOf data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma .
+
+data:John_Knatchbull-_7th_Baron_Brabourne a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :hasChild data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasDaughter data:Amanda_Ellingworth ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSon data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isAncestorOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isBloodrelationOf data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :isBrotherOf data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :isFatherOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isParentOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSiblingOf data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :isUncleOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma .
+
+data:Amanda_Ellingworth a :Person,
+        :Woman ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasFather data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :hasMother data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasParent data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Amanda_Ellingworth ;
+    :isAuntOf data:Nicholas_Knatchbull ;
+    :isBloodrelationOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isChildOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isDaughterOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSisterOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma .
+
+data:Nicholas_Knatchbull_1 a :Man,
+        :Person ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasFather data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :hasMother data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasParent data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSister data:Amanda_Ellingworth ;
+    :isBloodrelationOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isChildOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isSiblingOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSonOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isUncleOf data:Nicholas_Knatchbull .
+
+data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasBrother data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Nicholas_Knatchbull ;
+    :hasFather data:John_Knatchbull-_7th_Baron_Brabourne ;
+    :hasMother data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasParent data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:male ;
+    :hasSister data:Amanda_Ellingworth ;
+    :hasSon data:Nicholas_Knatchbull ;
+    :isAncestorOf data:Nicholas_Knatchbull ;
+    :isBloodrelationOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isBrotherOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isChildOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isFatherOf data:Nicholas_Knatchbull ;
+    :isParentOf data:Nicholas_Knatchbull ;
+    :isSiblingOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSonOf data:John_Knatchbull-_7th_Baron_Brabourne,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isUncleOf data:Nicholas_Knatchbull .
+
+data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasAncestor data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasChild data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :hasDaughter data:Amanda_Ellingworth ;
+    :hasFather data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasMother data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma ;
+    :hasParent data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :hasRelation data:Amanda_Ellingworth,
+        data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma,
+        data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSex data:female ;
+    :hasSister data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :hasSon data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isAncestorOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isAuntOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isBloodrelationOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isChildOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isDaughterOf data:Edwina_Mountbatten-_Countess_Mountbatten_of_Burma,
+        data:Louis_Mountbatten-_1st_Earl_Mountbatten_of_Burma ;
+    :isMotherOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isParentOf data:Amanda_Ellingworth,
+        data:Nicholas_Knatchbull_1,
+        data:Norton_Knatchbull-_3rd_Earl_Mountbatten_of_Burma ;
+    :isSiblingOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma ;
+    :isSisterOf data:Patricia_Knatchbull-_2nd_Countess_Mountbatten_of_Burma .
+

@@ -1,0 +1,34 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Prince_Dominik_Rainer_Radziwiłł a :Person ;
+    :hasSex data:male .
+
+data:Prince_Peter_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasSex data:male .
+
+data:Princess_Eugénie_of_Greece_and_Denmark a :Person ;
+    :hasParent data:Marie_Bonaparte,
+        data:Prince_George_of_Greece_and_Denmark ;
+    :hasSex data:female .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:Marie_Bonaparte a :Person ;
+    :hasSex data:female .
+
+data:Prince_George_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:female a :Female .
+
+data:male a :Male .
+

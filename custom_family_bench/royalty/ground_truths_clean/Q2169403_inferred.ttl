@@ -1,0 +1,133 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Oskar_of_Prussia a :Man,
+        :Person ;
+    :hasBrother data:Oskar_of_Prussia ;
+    :hasRelation data:Oskar_of_Prussia ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Oskar_of_Prussia ;
+    :isBrotherOf data:Oskar_of_Prussia ;
+    :isSiblingOf data:Oskar_of_Prussia .
+
+data:Countess_Ina_Marie_von_Bassewitz a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Princess_Herzeleide_of_Prussia ;
+    :hasDaughter data:Princess_Herzeleide_of_Prussia ;
+    :hasRelation data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia,
+        data:Princess_Herzeleide_of_Prussia ;
+    :hasSex data:female ;
+    :hasSister data:Countess_Ina_Marie_von_Bassewitz ;
+    :isAncestorOf data:Princess_Herzeleide_of_Prussia ;
+    :isAuntOf data:Princess_Herzeleide_of_Prussia ;
+    :isBloodrelationOf data:Countess_Ina_Marie_von_Bassewitz ;
+    :isMotherOf data:Princess_Herzeleide_of_Prussia ;
+    :isParentOf data:Princess_Herzeleide_of_Prussia ;
+    :isSiblingOf data:Countess_Ina_Marie_von_Bassewitz ;
+    :isSisterOf data:Countess_Ina_Marie_von_Bassewitz .
+
+data:Wilhelm-_German_Crown_Prince a :Man,
+        :Person ;
+    :hasAncestor data:Wilhelm_II ;
+    :hasBrother data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasFather data:Wilhelm_II ;
+    :hasParent data:Wilhelm_II ;
+    :hasRelation data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBrotherOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isChildOf data:Wilhelm_II ;
+    :isSiblingOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSonOf data:Wilhelm_II ;
+    :isUncleOf data:Princess_Herzeleide_of_Prussia .
+
+data:Wilhelm_II a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:Wilhelm_II ;
+    :hasChild data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasRelation data:Prince_Oskar_of_Prussia,
+        data:Princess_Herzeleide_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :hasSon data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isAncestorOf data:Prince_Oskar_of_Prussia,
+        data:Princess_Herzeleide_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBloodrelationOf data:Wilhelm_II ;
+    :isBrotherOf data:Wilhelm_II ;
+    :isFatherOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isParentOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSiblingOf data:Wilhelm_II ;
+    :isUncleOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince .
+
+data:Princess_Herzeleide_of_Prussia a :Person,
+        :Woman ;
+    :hasAncestor data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia,
+        data:Wilhelm_II ;
+    :hasFather data:Prince_Oskar_of_Prussia ;
+    :hasMother data:Countess_Ina_Marie_von_Bassewitz ;
+    :hasParent data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia ;
+    :hasRelation data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia,
+        data:Princess_Herzeleide_of_Prussia,
+        data:Wilhelm_II ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Herzeleide_of_Prussia ;
+    :isBloodrelationOf data:Princess_Herzeleide_of_Prussia ;
+    :isChildOf data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia ;
+    :isDaughterOf data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia ;
+    :isSiblingOf data:Princess_Herzeleide_of_Prussia ;
+    :isSisterOf data:Princess_Herzeleide_of_Prussia .
+
+data:Prince_Oskar_of_Prussia a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:Wilhelm_II ;
+    :hasBrother data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :hasChild data:Princess_Herzeleide_of_Prussia ;
+    :hasDaughter data:Princess_Herzeleide_of_Prussia ;
+    :hasFather data:Wilhelm_II ;
+    :hasParent data:Wilhelm_II ;
+    :hasRelation data:Countess_Ina_Marie_von_Bassewitz,
+        data:Prince_Oskar_of_Prussia,
+        data:Princess_Herzeleide_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince,
+        data:Wilhelm_II ;
+    :hasSex data:male ;
+    :isAncestorOf data:Princess_Herzeleide_of_Prussia ;
+    :isBloodrelationOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isBrotherOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isChildOf data:Wilhelm_II ;
+    :isFatherOf data:Princess_Herzeleide_of_Prussia ;
+    :isParentOf data:Princess_Herzeleide_of_Prussia ;
+    :isSiblingOf data:Prince_Oskar_of_Prussia,
+        data:Wilhelm-_German_Crown_Prince ;
+    :isSonOf data:Wilhelm_II ;
+    :isUncleOf data:Princess_Herzeleide_of_Prussia .
+

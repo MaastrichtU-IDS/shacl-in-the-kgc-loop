@@ -1,0 +1,44 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:David_Chavchavadze a :Person ;
+    :hasParent data:Paul_Chavchavadze ;
+    :hasSex data:male .
+
+data:George_II_of_Greece a :Person ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasSex data:male .
+
+data:Grand_Duke_George_Mikhailovich_of_Russia_1 a :Person ;
+    :hasSex data:male .
+
+data:Paul_of_Greece a :Person ;
+    :hasParent data:Constantine_I_of_Greece ;
+    :hasSex data:male .
+
+data:Princess_Maria_of_Greece_and_Denmark a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:female .
+
+data:Princess_Marina_of_Greece_and_Denmark a :Person ;
+    :hasSex data:female .
+
+data:Paul_Chavchavadze a :Person ;
+    :hasSex data:male .
+
+data:Constantine_I_of_Greece a :Person ;
+    :hasParent data:George_I_of_Greece,
+        data:Olga_Constantinovna_of_Russia ;
+    :hasSex data:male .
+
+data:George_I_of_Greece a :Person ;
+    :hasSex data:male .
+
+data:Olga_Constantinovna_of_Russia a :Person ;
+    :hasSex data:female .
+
+data:female a :Female .
+
+data:male a :Male .
+

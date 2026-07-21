@@ -1,0 +1,171 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :hasChild data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :hasRelation data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:male ;
+    :hasSon data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isAncestorOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBloodrelationOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :isBrotherOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :isFatherOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isParentOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isSiblingOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :isUncleOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven .
+
+data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :hasRelation data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:female ;
+    :hasSister data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSon data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isAncestorOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAuntOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isBloodrelationOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isMotherOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isParentOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isSiblingOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isSisterOf data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven .
+
+data:Janet_Bryce a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasRelation data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten ;
+    :hasSex data:female ;
+    :hasSister data:Janet_Bryce ;
+    :hasSon data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAncestorOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAuntOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBloodrelationOf data:Janet_Bryce ;
+    :isMotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isParentOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSiblingOf data:Janet_Bryce ;
+    :isSisterOf data:Janet_Bryce .
+
+data:George_Mountbatten-_4th_Marquess_of_Milford_Haven a :Man,
+        :Person ;
+    :hasAncestor data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasBrother data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasFather data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :hasMother data:Janet_Bryce ;
+    :hasParent data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce ;
+    :hasRelation data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBrotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isChildOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce ;
+    :isSiblingOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSonOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce .
+
+data:Lord_Ivar_Mountbatten a :Man,
+        :Person ;
+    :hasAncestor data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasBrother data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasFather data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :hasMother data:Janet_Bryce ;
+    :hasParent data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce ;
+    :hasRelation data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Janet_Bryce,
+        data:Lord_Ivar_Mountbatten,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBrotherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isChildOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce ;
+    :isSiblingOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSonOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:Janet_Bryce .
+
+data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven a :Ancestor,
+        :Man,
+        :Person ;
+    :hasAncestor data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasBrother data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :hasChild data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :hasFather data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven ;
+    :hasMother data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasParent data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasRelation data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :hasSex data:male ;
+    :hasSon data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isAncestorOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isBloodrelationOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isBrotherOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isChildOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isFatherOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isParentOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten ;
+    :isSiblingOf data:David_Mountbatten-_3rd_Marquess_of_Milford_Haven ;
+    :isSonOf data:George_Mountbatten-_2nd_Marquess_of_Milford_Haven,
+        data:Nadejda_Mountbatten-_Marchioness_of_Milford_Haven ;
+    :isUncleOf data:George_Mountbatten-_4th_Marquess_of_Milford_Haven,
+        data:Lord_Ivar_Mountbatten .
+

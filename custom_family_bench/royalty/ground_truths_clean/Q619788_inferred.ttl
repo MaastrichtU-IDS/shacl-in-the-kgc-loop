@@ -1,0 +1,82 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:female a :Female .
+
+data:male a :Male .
+
+data:Gerald_David_Lascelles a :Man,
+        :Person ;
+    :hasBrother data:Gerald_David_Lascelles ;
+    :hasRelation data:Gerald_David_Lascelles ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:Gerald_David_Lascelles ;
+    :isBrotherOf data:Gerald_David_Lascelles ;
+    :isSiblingOf data:Gerald_David_Lascelles .
+
+data:Margaret_Messenger a :Person,
+        :Woman ;
+    :hasRelation data:Margaret_Messenger ;
+    :hasSex data:female ;
+    :hasSister data:Margaret_Messenger ;
+    :isBloodrelationOf data:Margaret_Messenger ;
+    :isSiblingOf data:Margaret_Messenger ;
+    :isSisterOf data:Margaret_Messenger .
+
+data:George_Lascelles-_7th_Earl_of_Harewood a :Ancestor,
+        :Man,
+        :Person ;
+    :hasBrother data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :hasChild data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :hasRelation data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasSex data:male ;
+    :hasSon data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isAncestorOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isBloodrelationOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isBrotherOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isFatherOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isParentOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isSiblingOf data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :isUncleOf data:David_Lascelles-_8th_Earl_of_Harewood .
+
+data:Marion_Stein a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :hasRelation data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasSex data:female ;
+    :hasSister data:Marion_Stein ;
+    :hasSon data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isAncestorOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isAuntOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isBloodrelationOf data:Marion_Stein ;
+    :isMotherOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isParentOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isSiblingOf data:Marion_Stein ;
+    :isSisterOf data:Marion_Stein .
+
+data:David_Lascelles-_8th_Earl_of_Harewood a :Man,
+        :Person ;
+    :hasAncestor data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasBrother data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :hasFather data:George_Lascelles-_7th_Earl_of_Harewood ;
+    :hasMother data:Marion_Stein ;
+    :hasParent data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasRelation data:David_Lascelles-_8th_Earl_of_Harewood,
+        data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :hasSex data:male ;
+    :isBloodrelationOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isBrotherOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isChildOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein ;
+    :isSiblingOf data:David_Lascelles-_8th_Earl_of_Harewood ;
+    :isSonOf data:George_Lascelles-_7th_Earl_of_Harewood,
+        data:Marion_Stein .
+
