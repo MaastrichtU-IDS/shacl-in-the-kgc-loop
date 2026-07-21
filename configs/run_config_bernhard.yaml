@@ -1,0 +1,31 @@
+model:
+  name: openrouter:google/gemini-3.1-flash-lite
+  temperature: 0.0
+  max_retries: 4
+
+prompts:
+  main_system: prompts/main_system.md
+  main_system_without_shacl: prompts/main_system_without_shacl.md
+  main_user: prompts/main_user.md
+  translation_system: prompts/translation_system.md
+  translation_user: prompts/translation_user.md
+  not_typed: prompts/not_typed.md
+
+runtime:
+  delay_seconds: 4.0
+  prompt_caching_enabled: false   # Google prompt cache is Gemini-genai only; off for OpenRouter
+  max_iterations: 20
+  min_iterations: 0
+  violation_translation: true
+  shacl_validation: true
+  same_data_graph: false
+  enforce_shacl: true
+  async: false
+
+output:
+  base_dir: results
+  custom_tag: royalty
+  run_dir: results/bernhard_run_live   # fresh dir; does not clobber committed output
+
+dataset:
+  source: example_run

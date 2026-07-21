@@ -8,5 +8,6 @@ def get_loader():
         text_filepaths=[f"{bench_dir}/royalty/denoised_texts_fuzzy_match/Q57304.txt"],
         ontology_filepath=f"{bench_dir}/family_TBOX.ttl",
         shacl_filepath=f"{bench_dir}/family_shacl_final.ttl",
+        data_graph_path=None,   # start from an empty graph (extract from scratch)
     )
     return Loader([entry])

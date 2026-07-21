@@ -1,6 +1,6 @@
 .vscode/
 .env
-.venv
+.venv/
 __pycache__/
 custom_family_bench/royalty/denoised_texts/*.txt
 custom_family_bench/royalty/test/*.txt

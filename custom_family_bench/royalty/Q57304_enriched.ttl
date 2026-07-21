@@ -1,0 +1,318 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+data:Armgard_of_Sierstorpff-Cramm a :Ancestor,
+        :Person,
+        :Woman,
+        owl:NamedIndividual ;
+    rdfs:label "Armgard of Sierstorpff-Cramm" ;
+    data:wdtLink wdt:Q2802589 ;
+    :alsoKnownAs "Armgard Kunigunde Alharda Agnes Oda von Cramm",
+        "Armgard von Cramm",
+        "Baroness Armgard of Sierstorpff-Cramm",
+        "Baroness Armgard von Cramm",
+        "Countess Bodo von Oeynhausen",
+        "Princess Bernhard of Lippe-Biesterfeld" ;
+    :hasChild data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasFather data:Baron_Aschwin_of_Sierstorpff-Cramm ;
+    :hasMother data:Hedwig_of_Sierstorpff-Driburg ;
+    :hasParent data:Baron_Aschwin_of_Sierstorpff-Cramm,
+        data:Hedwig_of_Sierstorpff-Driburg ;
+    :hasSex data:female ;
+    :hasSon data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isChildOf data:Baron_Aschwin_of_Sierstorpff-Cramm,
+        data:Hedwig_of_Sierstorpff-Driburg ;
+    :isDaughterOf data:Baron_Aschwin_of_Sierstorpff-Cramm,
+        data:Hedwig_of_Sierstorpff-Driburg ;
+    :isMotherOf data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isParentOf data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld .
+
+data:Prince_Bernhard_of_Lippe a :Ancestor,
+        :Man,
+        :Person,
+        owl:NamedIndividual ;
+    rdfs:label "Prince Bernhard of Lippe" ;
+    data:wdtLink wdt:Q649601 ;
+    :alsoKnownAs "Bernhard Prinz zur Lippe",
+        "Bernhard of Lippe-Biesterfeld",
+        "Bernhard zur Lippe",
+        "Prince Bernhard of Lippe (1872–1934)",
+        "Prince Bernhard of Lippe-Biesterfeld (1872–1934)" ;
+    :hasBrother data:Leopold_IV-_Prince_of_Lippe ;
+    :hasChild data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasFather data:Ernest_II-_Count_of_Lippe-Biesterfeld ;
+    :hasMother data:Karoline_of_Wartensleben ;
+    :hasParent data:Ernest_II-_Count_of_Lippe-Biesterfeld,
+        data:Karoline_of_Wartensleben ;
+    :hasSex data:male ;
+    :hasSister data:Countess_Adelaide_of_Lippe-Biesterfeld ;
+    :hasSon data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isBrotherOf data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Leopold_IV-_Prince_of_Lippe ;
+    :isChildOf data:Ernest_II-_Count_of_Lippe-Biesterfeld,
+        data:Karoline_of_Wartensleben ;
+    :isFatherOf data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isParentOf data:Prince_Aschwin_of_Lippe-Biesterfeld,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Countess_Adelaide_of_Lippe-Biesterfeld,
+        data:Leopold_IV-_Prince_of_Lippe ;
+    :isSonOf data:Ernest_II-_Count_of_Lippe-Biesterfeld,
+        data:Karoline_of_Wartensleben ;
+    :isUncleOf data:Bernhard-_Prince_of_Saxe-Meiningen,
+        data:Georg-_Prince_of_Saxe-Meiningen,
+        data:Princess_Adelaide_of_Saxe-Meiningen,
+        data:Princess_Feodora_of_Saxe-Meiningen .
+
+data:Beatrix_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman,
+        owl:NamedIndividual ;
+    rdfs:label "Beatrix of the Netherlands" ;
+    data:wdtLink wdt:Q29574 ;
+    :alsoKnownAs "Beatrix Koningin der Nederlanden, Prinses van Oranje-Nassau",
+        "Beatrix Wilhelmina Armgard",
+        "Beatrix der Nederlanden",
+        "Beatrix of Orange",
+        "Beatrix van Oranje",
+        "Princess Beatrix of Orange-Nassau",
+        "Princess Beatrix of the Netherlands",
+        "Queen Beatrix" ;
+    :hasChild data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :hasFather data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSon data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isAuntOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme ;
+    :isChildOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isMotherOf data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isParentOf data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:William_Alexander_of_the_Netherlands ;
+    :isSiblingOf data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands .
+
+data:Princess_Christina_of_the_Netherlands a :Person,
+        :Woman,
+        owl:NamedIndividual ;
+    rdfs:label "Princess Christina of the Netherlands" ;
+    data:wdtLink wdt:Q435324 ;
+    :alsoKnownAs "Christina of the Netherlands",
+        "Christina van Lippe-Biesterfeld",
+        "Christina van Oranje",
+        "Maria Christina of the Netherlands",
+        "Maria Christina van Oranje-Nassau",
+        "Princess Maria Christina of the Netherlands",
+        "Princess Marijke" ;
+    :hasFather data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isAuntOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme,
+        data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands .
+
+data:Princess_Irene_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman,
+        owl:NamedIndividual ;
+    rdfs:label "Princess Irene of the Netherlands" ;
+    data:wdtLink wdt:Q263623 ;
+    :alsoKnownAs "Irene Emma Elisabeth of the Netherlands",
+        "Irene Emma Elisabeth van Oranje-Nassau",
+        "Irene of the Netherlands",
+        "Irene van Oranje",
+        "Princess Irene Emma Elisabeth of the Netherlands" ;
+    :hasChild data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme ;
+    :hasDaughter data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme ;
+    :hasFather data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasSon data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Jaime-_Count_of_Bardi ;
+    :isAuntOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven,
+        data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isMotherOf data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme ;
+    :isParentOf data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands .
+
+data:Princess_Margriet_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman,
+        owl:NamedIndividual ;
+    rdfs:label "Princess Margriet of the Netherlands" ;
+    data:wdtLink wdt:Q268821 ;
+    :alsoKnownAs "Margriet Francisca  of the Netherlands",
+        "Margriet Francisca van Oranje-Nassau",
+        "Margriet of the Netherlands",
+        "Margriet van Oranje",
+        "Princess Margriet Francisca of the Netherlands" ;
+    :hasChild data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :hasFather data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :hasSex data:female ;
+    :hasSister data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands ;
+    :hasSon data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isAuntOf data:Prince_Carlos-_Hereditary_Duke_of_Parma,
+        data:Prince_Constantijn_of_the_Netherlands,
+        data:Prince_Friso_of_the_Netherlands,
+        data:Prince_Jaime-_Count_of_Bardi,
+        data:Princess_Carolina-_Marchioness_of_Sala,
+        data:Princess_Margarita_de_Bourbon_de_Parme,
+        data:William_Alexander_of_the_Netherlands ;
+    :isChildOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isDaughterOf data:Juliana_of_the_Netherlands,
+        data:Prince_Bernhard_of_Lippe-Biesterfeld ;
+    :isMotherOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isParentOf data:Prince_Bernhard_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Floris_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Maurits_of_Orange-Nassau-Vollenhoven,
+        data:Prince_Pieter-Christiaan_of_Orange-Nassau-Vollenhoven ;
+    :isSiblingOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands ;
+    :isSisterOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands .
+
+data:Prince_Bernhard_of_Lippe-Biesterfeld a :Ancestor,
+        :Man,
+        :Person,
+        owl:NamedIndividual ;
+    rdfs:label "Prince Bernhard of Lippe-Biesterfeld" ;
+    data:wdtLink wdt:Q57304 ;
+    :alsoKnownAs "B. van Lippe Biesterfeld",
+        "Bernhard of Lippe-Biesterfeld",
+        "Bernhard zur Lippe-Biesterfeld",
+        "Bernhard, Prince Consort of the Netherlands",
+        "Prince Bernhard of the Netherlands",
+        "Prince Bernhard, Prince Consort of the Netherlands",
+        "Z.K.H. Prins Bernhard" ;
+    :hasBrother data:Prince_Aschwin_of_Lippe-Biesterfeld ;
+    :hasChild data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasFather data:Prince_Bernhard_of_Lippe ;
+    :hasMother data:Armgard_of_Sierstorpff-Cramm ;
+    :hasParent data:Armgard_of_Sierstorpff-Cramm,
+        data:Prince_Bernhard_of_Lippe ;
+    :hasSex data:male ;
+    :isBrotherOf data:Prince_Aschwin_of_Lippe-Biesterfeld ;
+    :isChildOf data:Armgard_of_Sierstorpff-Cramm,
+        data:Prince_Bernhard_of_Lippe ;
+    :isFatherOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Aschwin_of_Lippe-Biesterfeld ;
+    :isSonOf data:Armgard_of_Sierstorpff-Cramm,
+        data:Prince_Bernhard_of_Lippe .
+
