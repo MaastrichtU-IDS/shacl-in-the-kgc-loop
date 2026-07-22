@@ -1,0 +1,348 @@
+1. Changes to the Ontology File (family_TBOX.ttl)
+
+1.1 Added the marriedTo object property
+
+Previous state: marriedTo was not defined in the ontology. It was used freely only in the extraction outputs (qwen, gemma, openai, gemini_flash); it was a predicate outside the ontology.
+
+Added definition:
+
+turtle
+:marriedTo rdf:type owl:ObjectProperty ,
+                    owl:SymmetricProperty ;
+           rdfs:domain :Person ;
+           rdfs:range :Person .
+
+Note: No owl:FunctionalProperty or sh:maxCount constraint was added intentionally. In real family trees, a person may have multiple marriages over time (divorce, remarriage), so a single-marriage constraint would produce false positives. It was marked only as an owl:SymmetricProperty.
+
+1.2 Added the isGrandparentOf and isGrandchildOf object properties
+
+Previous state: isGrandparentOf was defined in neither the ontology nor the schema. It was used in the gemini_flash output and test data, making it an example of a predicate outside the ontology.
+
+Added definitions:
+
+turtle
+:isGrandparentOf rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Ancestor ;
+                 rdfs:range :Person ;
+                 owl:inverseOf :isGrandchildOf ;
+                 owl:propertyChainAxiom ( :isParentOf
+                                          :isParentOf
+                                        ) .
+
+:isGrandchildOf rdf:type owl:ObjectProperty ;
+                rdfs:domain :Person ;
+                rdfs:range :Ancestor .
+
+isGrandparentOf is defined using the isParentOf ∘ isParentOf (two-hop) property chain. isGrandchildOf was added for consistency with the existing inverse pairs (such as isChildOf/isParentOf and hasChild/hasParent); because it is not currently used in any extraction output, no dedicated SHACL shape was defined for it.
+
+1.3 Corrected sibling inference for isSiblingOf
+
+Previous state: isSiblingOf was defined as an owl:TransitiveProperty and attempted to infer sibling relationships between people with a common parent through the following property chain:
+
+turtle
+owl:propertyChainAxiom ( :hasParent
+                         :isParentOf
+                       ) .
+
+This chain could also produce the result that a person was their own sibling:
+
+Ali :hasParent Fatma .
+Fatma :isParentOf Ali .
+
+The following incorrect conclusion could be inferred from these facts:
+
+Ali :isSiblingOf Ali .
+
+Change: The owl:TransitiveProperty and hasParent ∘ isParentOf property-chain definitions were removed from isSiblingOf. The owl:SymmetricProperty definition was retained.
+
+Current definition:
+
+turtle
+:isSiblingOf rdf:type owl:ObjectProperty ;
+             rdfs:subPropertyOf :isBloodrelationOf ;
+             rdf:type owl:SymmetricProperty ;
+             rdfs:domain :Person ;
+             rdfs:range :Person .
+
+Siblinghood is symmetric but not transitive: even if A is B's sibling and B is C's sibling, it cannot always be inferred that A and C are siblings.
+
+1.4 Corrected the hasSex constraints of the Man and Woman classes
+
+Previous state: The Man and Woman classes had owl:someValuesFrom constraints. These constraints required the hasSex value to be some individual from the Male or Female class, respectively, but did not identify a specific named sex individual.
+
+First, two named individuals were added:
+
+turtle
+data:male rdf:type owl:NamedIndividual ,
+                   :Male .
+
+data:female rdf:type owl:NamedIndividual ,
+                     :Female .
+
+A hasSex value male constraint was then added to the Man class:
+
+turtle
+rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty :hasSex ;
+    owl:hasValue data:male
+] ;
+
+A hasSex value female constraint was likewise added to the Woman class:
+
+turtle
+rdfs:subClassOf [
+    rdf:type owl:Restriction ;
+    owl:onProperty :hasSex ;
+    owl:hasValue data:female
+] ;
+
+The existing owl:someValuesFrom :Male and owl:someValuesFrom :Female constraints were retained. The new owl:hasValue constraints ensure that the hasSex relationship specifically points to the named data:male or data:female individual used by the benchmark data graphs.
+
+
+2. Changes to the SHACL Schema (family_shacl_trimmed.ttl)
+
+2.1 InverseChildParentShape correction (existing Section 10)
+
+Previous state: The schema looked only for a hasParent back-fill corresponding to a hasChild relationship. It ignored isChildOf, which is an owl:equivalentProperty of hasParent in the ontology; this produced false-positive errors for valid data back-filled with isChildOf.
+
+Change: A second FILTER NOT EXISTS block was added to the SPARQL query.
+
+turtle
+sh:select """
+    SELECT $this ?child
+    WHERE {
+        $this :hasChild ?child .
+        FILTER NOT EXISTS { ?child :hasParent $this . }
+        FILTER NOT EXISTS { ?child :isChildOf $this . }
+    }
+""" ;
+
+A violation is now reported only when no back-fill exists through either hasParent or isChildOf.
+
+2.2 SymmetricMarriageShape (new)
+
+Checks for one-directional extraction of marriedTo. This is a SPARQL shape following the same pattern as SymmetricSiblingShape.
+
+turtle
+:SymmetricMarriageShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "marriedTo relation is not symmetric — reciprocal fact missing." ;
+        sh:select """
+            SELECT $this ?spouse
+            WHERE {
+                $this :marriedTo ?spouse .
+                FILTER NOT EXISTS { ?spouse :marriedTo $this . }
+            }
+        """ ;
+    ] .
+
+
+2.3 isUncleOf / isAuntOf domain conjunction (new)
+
+Following the DomainConjunctionShape_isFatherOf pattern: the subject of isUncleOf must be typed :Man, and the subject of isAuntOf must be typed :Woman.
+
+turtle
+esh:DomainConjunctionShape_isUncleOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isUncleOf ;
+    sh:class :Man ;
+    sh:message "Any subject of isUncleOf must be typed Man." .
+
+esh:DomainConjunctionShape_isAuntOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isAuntOf ;
+    sh:class :Woman ;
+    sh:message "Any subject of isAuntOf must be typed Woman." .
+
+2.4 isUncleOf / isAuntOf disjointness (new)
+
+Following the Man-isBrotherOf / Woman-isSisterOf pattern: the isUncleOf/isAuntOf value set must not overlap with the value sets of parent/child relationships. This shape detects logical contradictions such as the same person being linked to the same target as both "father" and "uncle" (or both "mother" and "aunt").
+
+turtle
+:Man-isUncleOf
+    a sh:PropertyShape ;
+    sh:targetClass :Man ;
+    sh:path :isUncleOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isUncleOf value set must not overlap with any parent/child relation value set for the same subject (a person cannot be both father and uncle of the same target)." .
+
+:Woman-isAuntOf
+    a sh:PropertyShape ;
+    sh:targetClass :Woman ;
+    sh:path :isAuntOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isAuntOf value set must not overlap with any parent/child relation value set for the same subject (a person cannot be both mother and aunt of the same target)." .
+
+2.5 isUncleOf / isAuntOf direction contradiction and irreflexivity (new)
+
+A direction error (for example, reversed nephew/uncle roles) can be detected only if the data contains another fact that contradicts the assertion (for example, if the person marked as the "uncle" is already recorded as the "nephew's" parent). Two SPARQL shapes were therefore added:
+
+turtle
+:UncleDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isUncleOf direction looks reversed: the object is already on record as this node's parent (isParentOf), so uncle/nephew roles are likely flipped." ;
+        sh:select """
+            SELECT $this ?nephew
+            WHERE {
+                $this :isUncleOf ?nephew .
+                ?nephew :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+:AuntDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isAuntOf direction looks reversed: the object is already on record as this node's parent (isParentOf), so aunt/niece roles are likely flipped." ;
+        sh:select """
+            SELECT $this ?niece
+            WHERE {
+                $this :isAuntOf ?niece .
+                ?niece :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+In addition, checks preventing a person from being their own uncle or aunt were added by reusing the existing esh:IrreflexiveConstraintComponent:
+
+turtle
+:Person-isUncleOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isUncleOf ;
+    esh:isIrreflexive true .
+
+:Person-isAuntOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isAuntOf ;
+    esh:isIrreflexive true .
+2.6 hasSon / hasDaughter domain/range (new)
+
+Previous state: PersonShape-hasFather/hasMother (targetSubjectsOf) shapes existed for hasFather/hasMother, but there were no counterparts for hasSon/hasDaughter—so even an object with the wrong sex was never detected.
+
+turtle
+:PersonShape-hasSon
+    a sh:PropertyShape ;
+    sh:targetSubjectsOf :hasSon ;
+    sh:path :hasSon ;
+    sh:class :Man ;
+    sh:message "hasSon object must be typed Man (domain/range violation)." .
+
+:PersonShape-hasDaughter
+    a sh:PropertyShape ;
+    sh:targetSubjectsOf :hasDaughter ;
+    sh:path :hasDaughter ;
+    sh:class :Woman ;
+    sh:message "hasDaughter object must be typed Woman (domain/range violation)." .
+
+
+2.7 isSonOf / isDaughterOf domain conjunction (new)
+turtle
+esh:DomainConjunctionShape_isSonOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isSonOf ;
+    sh:class :Man ;
+    sh:message "Any subject of isSonOf must be typed Man." .
+
+esh:DomainConjunctionShape_isDaughterOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isDaughterOf ;
+    sh:class :Woman ;
+    sh:message "Any subject of isDaughterOf must be typed Woman." .
+    
+2.8 isFatherOf / isMotherOf inverse-direction cardinality (new)
+
+Previous state: The cardinality constraint (sh:maxCount 1) was defined only on the hasFather/hasMother side (Person-hasFather, Person-hasMother). The same factual error (assigning two different fathers or mothers to one person) was never detected when expressed using the isFatherOf/isMotherOf predicate, because no constraint existed on the object side (that is, the "child" side) of these predicates.
+
+Solution: sh:inversePath is used to count how many different people are linked to a child through isFatherOf/isMotherOf.
+
+turtle
+:Person-isFatherOf-Inverse
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isFatherOf ] ;
+    sh:class :Man ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isFatherOf fact asserted about them, and the asserting subject must be typed Man." .
+
+:Person-isMotherOf-Inverse
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isMotherOf ] ;
+    sh:class :Woman ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isMotherOf fact asserted about them, and the asserting subject must be typed Woman." .
+
+
+2.9 isGrandparentOf direction contradiction and irreflexivity (new)
+
+Reversed grandparent/grandchild roles can be detected when the data contains a supporting two-hop parenthood chain. Because extraction agents can express this chain using either hasParent (upward direction) or hasChild (downward direction), the SPARQL query checks both patterns.
+
+turtle
+:GrandparentDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isGrandparentOf direction looks reversed: a two-hop parent/child chain already on record shows this node is the grandCHILD, not the grandparent." ;
+        sh:select """
+            SELECT $this ?other
+            WHERE {
+                $this :isGrandparentOf ?other .
+                {
+                    $this :hasParent ?p .
+                    ?p :hasParent ?other .
+                } UNION {
+                    ?other :hasChild ?c .
+                    ?c :hasChild $this .
+                }
+            }
+        """ ;
+    ] .
+
+:Person-isGrandparentOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isGrandparentOf ;
+    esh:isIrreflexive true .
+
+2.10 hasFather / hasMother subject domain validation
+
+Previous state: PersonShape-hasFather and PersonShape-hasMother targeted every subject using the corresponding property, but only validated the class of the father/mother object. An untyped subject therefore passed validation even though the shape documentation stated that it would be detected.
+
+Change: A sh:class :Person constraint was added directly to both node shapes. The existing property constraints continue to validate that the object is typed :Man or :Woman.
+
+turtle
+:PersonShape-hasFather
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasFather ;
+    sh:class :Person ;
+    sh:message "hasFather subject must be typed Person (domain violation)." ;
+    sh:property [
+        sh:path :hasFather ;
+        sh:class :Man ;
+        sh:message "hasFather object must be typed Man (domain/range violation)." ;
+    ] .
+
+:PersonShape-hasMother
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasMother ;
+    sh:class :Person ;
+    sh:message "hasMother subject must be typed Person (domain violation)." ;
+    sh:property [
+        sh:path :hasMother ;
+        sh:class :Woman ;
+        sh:message "hasMother object must be typed Woman (domain/range violation)." ;
+    ] .

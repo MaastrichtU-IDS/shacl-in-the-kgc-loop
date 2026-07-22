@@ -1,0 +1,566 @@
+@prefix :    <http://example.com/family_TBOX.ttl#> .
+@prefix esh: <http://example.org/esh#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# =========================================================================
+# TRIMMED FAMILY SHACL SHAPES
+# Source: kurolesica0211/shacl-in-the-loop, custom_family_bench/family_shacl_final.ttl
+# Kept only the shapes judged realistic for catching text-to-KG extraction
+# errors. Dropped: sh:closed on every class, Person/Sex disjointness,
+# bare annotation-property path declarations.
+# =========================================================================
+
+
+# -------------------------------------------------------------------
+# 1. DOMAIN CONJUNCTION — subject of isFatherOf/isMotherOf must
+#    ALSO be typed correctly (Man / Woman).
+#    Catches: relation asserted correctly, but subject's type never
+#    got asserted or was extracted with the wrong gender.
+# -------------------------------------------------------------------
+
+esh:DomainConjunctionShape_isFatherOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isFatherOf ;
+    sh:class :Man ;
+    sh:message "Any subject of isFatherOf must be typed Man." .
+
+esh:DomainConjunctionShape_isMotherOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isMotherOf ;
+    sh:class :Woman ;
+    sh:message "Any subject of isMotherOf must be typed Woman." .
+
+
+# -------------------------------------------------------------------
+# 2. TYPED RANGE + CARDINALITY on hasFather / hasMother
+#    Catches: duplicate father/mother facts merged from multiple
+#    sources; wrong-gender object attached to the relation.
+# -------------------------------------------------------------------
+
+:Person-hasFather
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasFather ;
+    sh:class :Man ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasFather fact, and the object must be typed Man." .
+
+:Person-hasMother
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasMother ;
+    sh:class :Woman ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasMother fact, and the object must be typed Woman." .
+
+
+# -------------------------------------------------------------------
+# 3. PARENT CARDINALITY CAP (max 2)
+#    Catches: a third hasParent fact introduced by merging records
+#    from separate documents/sources without entity resolution.
+# -------------------------------------------------------------------
+
+:Person-hasParent
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    sh:class :Person ;
+    sh:maxCount 2 ;
+    sh:message "A person may have at most 2 hasParent facts." .
+
+
+# -------------------------------------------------------------------
+# 4. SH:DISJOINT — sibling relation vs. parent/child relation
+#    Catches: relation classifier confusing "sibling" with
+#    "parent/child" for the same pair of entities.
+# -------------------------------------------------------------------
+
+:Man-isBrotherOf
+    a sh:PropertyShape ;
+    sh:targetClass :Man ;
+    sh:path :isBrotherOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isBrotherOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+:Woman-isSisterOf
+    a sh:PropertyShape ;
+    sh:targetClass :Woman ;
+    sh:path :isSisterOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isSisterOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+
+# -------------------------------------------------------------------
+# 5. IRREFLEXIVITY on hasParent
+#    Catches: pronoun/coreference resolution collapsing a person
+#    onto themself ("he raised him as his own").
+# -------------------------------------------------------------------
+
+esh:IrreflexiveConstraintComponent
+    a sh:ConstraintComponent ;
+    sh:parameter esh:IrreflexiveParameter ;
+    sh:propertyValidator esh:IrreflexivePropertyValidator .
+
+esh:IrreflexiveParameter
+    a sh:Parameter ;
+    sh:path esh:isIrreflexive ;
+    sh:datatype xsd:boolean ;
+    sh:name "is irreflexive" ;
+    sh:description "When true, ensures a node does not point to itself via this property." .
+
+esh:IrreflexivePropertyValidator
+    a sh:SPARQLSelectValidator ;
+    sh:message "Irreflexive violation: Node {$this} points to itself." ;
+    sh:select """
+        SELECT $this ?value
+        WHERE {
+            $this $PATH ?value .
+            FILTER ($isIrreflexive = true && $this = ?value)
+        }
+    """ .
+
+:Person-hasParent-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    esh:isIrreflexive true .
+
+
+# -------------------------------------------------------------------
+# 6. ASYMMETRY on hasParent
+#    Catches: inverse-generation bug where a bidirectional pass
+#    writes the SAME predicate both ways between two nodes
+#    (e.g. John hasParent Peter AND Peter hasParent John).
+# -------------------------------------------------------------------
+
+esh:AsymmetricConstraintComponent
+    a sh:ConstraintComponent ;
+    sh:parameter esh:AsymmetricParameter ;
+    sh:propertyValidator esh:AsymmetricPropertyValidator .
+
+esh:AsymmetricParameter
+    a sh:Parameter ;
+    sh:path esh:isAsymmetric ;
+    sh:datatype xsd:boolean ;
+    sh:name "is asymmetric" ;
+    sh:description "When true, ensures that if A points to B, B does not point back to A via the same property." .
+
+esh:AsymmetricPropertyValidator
+    a sh:SPARQLSelectValidator ;
+    sh:message "Asymmetric violation: Node {$this} and another node point to each other via the same property." ;
+    sh:select """
+        SELECT $this ?value
+        WHERE {
+            FILTER ($isAsymmetric = true)
+            $this $PATH ?value .
+            ?value $PATH $this .
+        }
+    """ .
+
+:Person-hasParent-Asymmetric
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    esh:isAsymmetric true .
+
+
+# -------------------------------------------------------------------
+# 7. DOMAIN/RANGE ON hasFather VIA sh:targetSubjectsOf
+#    Broader than Person-hasFather above: that shape only checks
+#    range once a node is already typed :Person. This one targets
+#    ANY node that has a hasFather triple at all, so it also catches
+#    a subject that was never typed :Person in the first place
+#    (e.g. an entity used a family predicate without ever being
+#    classified during extraction).
+#    Catches: object of hasFather typed as the wrong gender, OR
+#    the subject slipping through untyped.
+# -------------------------------------------------------------------
+
+:PersonShape-hasFather
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasFather ;
+    sh:class :Person ;
+    sh:message "hasFather subject must be typed Person (domain violation)." ;
+    sh:property [
+        sh:path :hasFather ;
+        sh:class :Man ;
+        sh:message "hasFather object must be typed Man (domain/range violation)." ;
+    ] .
+
+:PersonShape-hasMother
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasMother ;
+    sh:class :Person ;
+    sh:message "hasMother subject must be typed Person (domain violation)." ;
+    sh:property [
+        sh:path :hasMother ;
+        sh:class :Woman ;
+        sh:message "hasMother object must be typed Woman (domain/range violation)." ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 8. MAN/WOMAN CLASS DISJOINTNESS (via sh:not)
+#    Catches: gender-ambiguous name (Jordan, Alex, Sam...) resolved
+#    inconsistently across a document, ending up typed both Man
+#    and Woman.
+# -------------------------------------------------------------------
+
+:MaleFemaleDisjointShape
+    a sh:NodeShape ;
+    sh:targetClass :Man ;
+    sh:not [ sh:class :Woman ] ;
+    sh:message "A Man cannot also be typed Woman (gender disjointness violation)." .
+
+:FemaleMaleDisjointShape
+    a sh:NodeShape ;
+    sh:targetClass :Woman ;
+    sh:not [ sh:class :Man ] ;
+    sh:message "A Woman cannot also be typed Man (gender disjointness violation)." .
+
+
+# -------------------------------------------------------------------
+# 9. CARDINALITY — biological mother, unmerged records across sources
+#    Catches: entity resolution failure across separately-processed
+#    documents (e.g. maiden name vs. married name never merged).
+# -------------------------------------------------------------------
+
+:Person-hasBiologicalMother
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasBiologicalMother ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasBiologicalMother fact — check for an unmerged duplicate entity (e.g. maiden vs. married name)." .
+
+
+# -------------------------------------------------------------------
+# 10. MISSING INVERSE — hasChild extracted, hasParent never back-filled
+#     Catches: single-direction relation extraction where the
+#     pipeline emits exactly what the sentence states and skips the
+#     inference step that would populate the reciprocal relation.
+# -------------------------------------------------------------------
+
+:InverseChildParentShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "hasChild fact has no matching inverse hasParent/isChildOf fact on the child (missing back-fill)." ;
+        sh:select """
+            SELECT $this ?child
+            WHERE {
+                $this :hasChild ?child .
+                FILTER NOT EXISTS { ?child :hasParent $this . }
+                FILTER NOT EXISTS { ?child :isChildOf $this . }
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 11. SYMMETRY — isSiblingOf only asserted in the direction the
+#     sentence was phrased (possessive framing captures one side).
+# -------------------------------------------------------------------
+
+:SymmetricSiblingShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isSiblingOf relation is not symmetric — reciprocal fact missing." ;
+        sh:select """
+            SELECT $this ?sibling
+            WHERE {
+                $this :isSiblingOf ?sibling .
+                FILTER NOT EXISTS { ?sibling :isSiblingOf $this . }
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 12. TRANSITIVITY GAP — hasAncestor never derived from a multi-hop
+#     hasParent chain spread across separate paragraphs/sections.
+# -------------------------------------------------------------------
+
+:AncestorCoverageShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "Two-hop hasParent chain exists but hasAncestor was never extracted (transitive closure incomplete)." ;
+        sh:select """
+            SELECT $this ?ancestor
+            WHERE {
+                $this :hasParent ?p .
+                ?p :hasParent ?ancestor .
+                FILTER NOT EXISTS { $this :hasAncestor ?ancestor . }
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 13. EXISTENTIAL RESTRICTION — Mother typed with no supporting
+#     hasChild fact, a byproduct of chunked/batched document
+#     processing where the type label and the relation never land
+#     in the same extraction prompt.
+# -------------------------------------------------------------------
+
+:MotherRequiresChildShape
+    a sh:NodeShape ;
+    sh:targetClass :Mother ;
+    sh:property [
+        sh:path :hasChild ;
+        sh:minCount 1 ;
+        sh:message "Entity typed Mother must have at least one hasChild relation." ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 14. IDENTITY CONTRADICTION — conflicting entity-resolution passes
+#     run independently over different document/chunk pairs, one
+#     merging two name variants and another keeping them distinct.
+# -------------------------------------------------------------------
+
+:IdentityContradictionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "Entity is asserted both owl:sameAs and owl:differentFrom the same node — coreference contradiction." ;
+        sh:select """
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            SELECT $this ?other
+            WHERE {
+                $this owl:sameAs ?other .
+                $this owl:differentFrom ?other .
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 15. SYMMETRY — marriedTo (no cardinality cap: sequential/multiple
+#     marriages over a lifetime are legitimate, only one-sided
+#     extraction is an error)
+#     Catches: sentence phrased from only one spouse's perspective,
+#     reciprocal fact never back-filled.
+# -------------------------------------------------------------------
+
+:SymmetricMarriageShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "marriedTo relation is not symmetric — reciprocal fact missing." ;
+        sh:select """
+            SELECT $this ?spouse
+            WHERE {
+                $this :marriedTo ?spouse .
+                FILTER NOT EXISTS { ?spouse :marriedTo $this . }
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 16. DOMAIN CONJUNCTION — isUncleOf / isAuntOf
+#     Catches: relation asserted correctly, but subject's gender
+#     type never got asserted or was extracted inconsistently.
+# -------------------------------------------------------------------
+
+esh:DomainConjunctionShape_isUncleOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isUncleOf ;
+    sh:class :Man ;
+    sh:message "Any subject of isUncleOf must be typed Man." .
+
+esh:DomainConjunctionShape_isAuntOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isAuntOf ;
+    sh:class :Woman ;
+    sh:message "Any subject of isAuntOf must be typed Woman." .
+
+
+# -------------------------------------------------------------------
+# 17. SH:DISJOINT — isUncleOf / isAuntOf vs. parent/child relations
+#     Catches: same pair simultaneously modeled as parent AND
+#     uncle/aunt (logically impossible for a single subject-object
+#     pair).
+# -------------------------------------------------------------------
+
+:Man-isUncleOf
+    a sh:PropertyShape ;
+    sh:targetClass :Man ;
+    sh:path :isUncleOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isUncleOf value set must not overlap with any parent/child relation value set for the same subject (a person cannot be both father and uncle of the same target)." .
+
+:Woman-isAuntOf
+    a sh:PropertyShape ;
+    sh:targetClass :Woman ;
+    sh:path :isAuntOf ;
+    sh:class :Person ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isAuntOf value set must not overlap with any parent/child relation value set for the same subject (a person cannot be both mother and aunt of the same target)." .
+
+
+# -------------------------------------------------------------------
+# 18. DIRECTION CONTRADICTION — isUncleOf / isAuntOf reversed
+#     Catches: nephew/niece <-> uncle/aunt direction flipped, when
+#     contradicted by an already-known parent fact in the data
+#     (e.g. the asserted "uncle" is on record as the "nephew"'s
+#     parent).
+# -------------------------------------------------------------------
+
+:UncleDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isUncleOf direction looks reversed: the object is already on record as this node's parent (isParentOf), so uncle/nephew roles are likely flipped." ;
+        sh:select """
+            SELECT $this ?nephew
+            WHERE {
+                $this :isUncleOf ?nephew .
+                ?nephew :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+:AuntDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isAuntOf direction looks reversed: the object is already on record as this node's parent (isParentOf), so aunt/niece roles are likely flipped." ;
+        sh:select """
+            SELECT $this ?niece
+            WHERE {
+                $this :isAuntOf ?niece .
+                ?niece :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+:Person-isUncleOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isUncleOf ;
+    esh:isIrreflexive true .
+
+:Person-isAuntOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isAuntOf ;
+    esh:isIrreflexive true .
+
+
+# -------------------------------------------------------------------
+# 19. DOMAIN/RANGE ON hasSon / hasDaughter VIA sh:targetSubjectsOf
+#     Same pattern as PersonShape-hasFather/hasMother — these two
+#     predicates were structurally invisible to the schema before,
+#     so a wrong-gender object went completely unchecked.
+# -------------------------------------------------------------------
+
+:PersonShape-hasSon
+    a sh:PropertyShape ;
+    sh:targetSubjectsOf :hasSon ;
+    sh:path :hasSon ;
+    sh:class :Man ;
+    sh:message "hasSon object must be typed Man (domain/range violation)." .
+
+:PersonShape-hasDaughter
+    a sh:PropertyShape ;
+    sh:targetSubjectsOf :hasDaughter ;
+    sh:path :hasDaughter ;
+    sh:class :Woman ;
+    sh:message "hasDaughter object must be typed Woman (domain/range violation)." .
+
+
+# -------------------------------------------------------------------
+# 20. DOMAIN CONJUNCTION — isSonOf / isDaughterOf
+#     Same pattern as DomainConjunctionShape_isFatherOf/isMotherOf.
+# -------------------------------------------------------------------
+
+esh:DomainConjunctionShape_isSonOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isSonOf ;
+    sh:class :Man ;
+    sh:message "Any subject of isSonOf must be typed Man." .
+
+esh:DomainConjunctionShape_isDaughterOf
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :isDaughterOf ;
+    sh:class :Woman ;
+    sh:message "Any subject of isDaughterOf must be typed Woman." .
+
+
+# -------------------------------------------------------------------
+# 21. INVERSE-PATH CARDINALITY — isFatherOf / isMotherOf
+#     Catches the asymmetric-protection gap (report 3.8): the same
+#     duplicate-parent error that Person-hasFather/hasMother already
+#     catches in the hasFather/hasMother direction was invisible when
+#     expressed as isFatherOf/isMotherOf, because cardinality only
+#     existed on the hasFather/hasMother side. Uses sh:inversePath so
+#     the count is taken over "how many people assert isFatherOf on
+#     THIS node", not over hasFather's own value set.
+# -------------------------------------------------------------------
+
+:Person-isFatherOf-Inverse
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isFatherOf ] ;
+    sh:class :Man ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isFatherOf fact asserted about them, and the asserting subject must be typed Man." .
+
+:Person-isMotherOf-Inverse
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isMotherOf ] ;
+    sh:class :Woman ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isMotherOf fact asserted about them, and the asserting subject must be typed Woman." .
+
+
+# -------------------------------------------------------------------
+# 22. isGrandparentOf — DIRECTION CONTRADICTION + IRREFLEXIVITY
+#     Catches: grandparent/grandchild roles flipped, when contradicted
+#     by an already-known 2-hop parent/child chain in the data
+#     (checks both the hasParent-up and hasChild-down phrasing, since
+#     extraction agents use either).
+# -------------------------------------------------------------------
+
+:GrandparentDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isGrandparentOf direction looks reversed: a two-hop parent/child chain already on record shows this node is the grandCHILD, not the grandparent." ;
+        sh:select """
+            SELECT $this ?other
+            WHERE {
+                $this :isGrandparentOf ?other .
+                {
+                    $this :hasParent ?p .
+                    ?p :hasParent ?other .
+                } UNION {
+                    ?other :hasChild ?c .
+                    ?c :hasChild $this .
+                }
+            }
+        """ ;
+    ] .
+
+:Person-isGrandparentOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isGrandparentOf ;
+    esh:isIrreflexive true .

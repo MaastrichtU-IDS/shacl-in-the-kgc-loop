@@ -1,4 +1,5 @@
 @prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
@@ -103,6 +104,13 @@ dcterms:source rdf:type owl:AnnotationProperty .
            rdfs:domain :Person ;
            rdfs:range :Ancestor ,
                       :Man .
+
+
+###  http://example.com/family_TBOX.ttl#marriedTo
+:marriedTo rdf:type owl:ObjectProperty ,
+                    owl:SymmetricProperty ;
+           rdfs:domain :Person ;
+           rdfs:range :Person .
 
 
 ###  http://example.com/family_TBOX.ttl#hasMother
@@ -237,13 +245,9 @@ dcterms:source rdf:type owl:AnnotationProperty .
 ###  http://example.com/family_TBOX.ttl#isSiblingOf
 :isSiblingOf rdf:type owl:ObjectProperty ;
              rdfs:subPropertyOf :isBloodrelationOf ;
-             rdf:type owl:SymmetricProperty ,
-                      owl:TransitiveProperty ;
+             rdf:type owl:SymmetricProperty;
              rdfs:domain :Person ;
-             rdfs:range :Person ;
-             owl:propertyChainAxiom ( :hasParent
-                                      :isParentOf
-                                    ) .
+             rdfs:range :Person .
 
 
 ###  http://example.com/family_TBOX.ttl#isSisterOf
@@ -269,6 +273,29 @@ dcterms:source rdf:type owl:AnnotationProperty .
                                     :isParentOf
                                   ) .
 
+
+###  http://example.com/family_TBOX.ttl#isGrandparentOf
+:isGrandparentOf rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Ancestor ;
+                 rdfs:range :Person ;
+                 owl:inverseOf :isGrandchildOf ;
+                 owl:propertyChainAxiom ( :isParentOf
+                                          :isParentOf
+                                        ) .
+
+
+###  http://example.com/family_TBOX.ttl#isGrandchildOf
+:isGrandchildOf rdf:type owl:ObjectProperty ;
+                rdfs:domain :Person ;
+                rdfs:range :Ancestor .
+
+###  http://example.com/data#male
+data:male rdf:type owl:NamedIndividual ,
+                   :Male .
+
+###  http://example.com/data#female
+data:female rdf:type owl:NamedIndividual ,
+                     :Female .
 
 #################################################################
 #    Classes
@@ -304,6 +331,11 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 ###  http://example.com/family_TBOX.ttl#Man
 :Man rdf:type owl:Class ;
+     rdfs:subClassOf [
+         rdf:type owl:Restriction ;
+         owl:onProperty :hasSex ;
+         owl:hasValue data:male
+     ] ;
      owl:equivalentClass [ owl:intersectionOf ( :Person
                                                 [ rdf:type owl:Restriction ;
                                                   owl:onProperty :hasSex ;
@@ -356,6 +388,11 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 ###  http://example.com/family_TBOX.ttl#Woman
 :Woman rdf:type owl:Class ;
+     rdfs:subClassOf [
+         rdf:type owl:Restriction ;
+         owl:onProperty :hasSex ;
+         owl:hasValue data:female
+     ] ;
        owl:equivalentClass [ owl:intersectionOf ( :Person
                                                   [ rdf:type owl:Restriction ;
                                                     owl:onProperty :hasSex ;
