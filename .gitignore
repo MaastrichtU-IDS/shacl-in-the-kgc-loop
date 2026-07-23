@@ -2,6 +2,7 @@
 .env
 .venv/
 __pycache__/
+.venv312/
 custom_family_bench/royalty/denoised_texts/*.txt
 custom_family_bench/royalty/test/*.txt
 text_denoising/denoised_texts/*.txt
