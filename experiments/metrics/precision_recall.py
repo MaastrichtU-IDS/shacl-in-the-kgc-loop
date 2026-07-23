@@ -272,6 +272,7 @@ def process_run(
     run_path: str,
     ground_truths_dir: str,
     extracted_graph_name: str = "delta_graph_inferred.ttl",
+    entity_map_name: str = "fuzzy_entity_match_map.json",
 ) -> Tuple[Dict, List[Dict]]:
     """Process a single run and calculate metrics for all subruns."""
     
@@ -292,11 +293,11 @@ def process_run(
             
             # Load file paths
             delta_graph_file = os.path.join(subrun_path, extracted_graph_name)
-            # Get Q-id from fuzzy match file
-            fuzzy_match_file = os.path.join(subrun_path, "fuzzy_entity_match_map.json")
-            qid = get_qid_from_fuzzy_match(fuzzy_match_file)
+            # Get the QID and URI mapping from the selected entity-resolution map.
+            entity_map_file = os.path.join(subrun_path, entity_map_name)
+            qid = get_qid_from_fuzzy_match(entity_map_file)
             if not qid:
-                print(f"Warning: Could not extract Q-id from {fuzzy_match_file}")
+                print(f"Warning: Could not extract Q-id from {entity_map_file}")
                 continue
             
             # Load ground truth
@@ -310,7 +311,7 @@ def process_run(
                 continue
             
             # Load graphs
-            entity_mapping = get_entity_mapping(fuzzy_match_file)
+            entity_mapping = get_entity_mapping(entity_map_file)
 
             extracted_triples = load_and_normalize_graph(delta_graph_file, entity_mapping)
             ground_truth_triples = load_and_normalize_graph(ground_truth_file)
@@ -410,6 +411,14 @@ def parse_args() -> argparse.Namespace:
         default="metrics.json",
         help="JSON metrics filename written inside --results-root.",
     )
+    parser.add_argument(
+        "--entity-map-name",
+        default="fuzzy_entity_match_map.json",
+        help=(
+            "Entity-resolution JSON filename inside each task directory. "
+            "This may be a fuzzy or vector entity map with the shared schema."
+        ),
+    )
 
     return parser.parse_args()
 
@@ -428,6 +437,7 @@ def main():
         str(run_dir),
         str(ground_truths_dir),
         extracted_graph_name=args.extracted_graph_name,
+        entity_map_name=args.entity_map_name,
     )
     final_metrics["aggregated"] = aggregated
     final_metrics["subrun_metrics"] = subrun_metrics

@@ -1,0 +1,16 @@
+{
+    "conforms": false,
+    "violations": [
+        {
+            "severity": "Violation",
+            "focus": "http://example.com/data#Bernhard_of_Lippe_Biesterfeld",
+            "path": null,
+            "value": "http://example.com/data#Bernhard_of_Lippe_Biesterfeld",
+            "constraint": "SPARQLConstraintComponent",
+            "source_shape": "http://example.com/family_TBOX.ttl#SymmetricMarriageShape",
+            "message": "marriedTo relation is not symmetric \u2014 reciprocal fact missing.",
+            "llm_explanation": null,
+            "llm_instruction": null
+        }
+    ]
+}

@@ -1,0 +1,126 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasFather data:Bernhard_of_Lippe_Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasSex data:female ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Christina_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasFather data:Bernhard_of_Lippe_Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasSex data:female ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Irene_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasFather data:Bernhard_of_Lippe_Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasSex data:female ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Margriet_of_the_Netherlands a :Person,
+        :Woman ;
+    :hasAncestor data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasFather data:Bernhard_of_Lippe_Biesterfeld ;
+    :hasMother data:Juliana_of_the_Netherlands ;
+    :hasParent data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasRelation data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :hasSex data:female ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands ;
+    :isDaughterOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Bernhard_of_Lippe_Biesterfeld a :Ancestor,
+        :Man,
+        :Person ;
+    :hasChild data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasSex data:male ;
+    :isAncestorOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :isFatherOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :marriedTo data:Juliana_of_the_Netherlands .
+
+data:Juliana_of_the_Netherlands a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasDaughter data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasRelation data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :hasSex data:female ;
+    :isAncestorOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :isMotherOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :isParentOf data:Beatrix_of_the_Netherlands,
+        data:Christina_of_the_Netherlands,
+        data:Irene_of_the_Netherlands,
+        data:Margriet_of_the_Netherlands ;
+    :marriedTo data:Bernhard_of_Lippe_Biesterfeld .

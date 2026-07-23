@@ -26,6 +26,4 @@ data:Bernhard_of_Lippe_Biesterfeld a :Man,
     :marriedTo data:Juliana_of_the_Netherlands .
 
 data:Juliana_of_the_Netherlands a :Person,
-        :Woman ;
-    :marriedTo data:Bernhard_of_Lippe_Biesterfeld .
-
+        :Woman .

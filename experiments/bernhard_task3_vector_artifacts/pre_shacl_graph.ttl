@@ -27,4 +27,3 @@ data:Bernhard_of_Lippe_Biesterfeld a :Man,
 
 data:Juliana_of_the_Netherlands a :Person,
         :Woman .
-

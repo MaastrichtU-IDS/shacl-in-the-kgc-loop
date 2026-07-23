@@ -1,6 +1,6 @@
 {
-  "run_directory": "results/bernhard_trimmed_run_live",
-  "task_directory": "results/bernhard_trimmed_run_live/335_335",
+  "run_directory": "experiments/bernhard_task3_vector_artifacts",
+  "task_directory": "experiments/bernhard_task3_vector_artifacts",
   "text_file": "Q57304.txt",
   "text_key": "Q57304",
   "article": "https://en.wikipedia.org/wiki/Prince_Bernhard_of_Lippe-Biesterfeld",
@@ -9,6 +9,13 @@
     "uri": "http://example.com/data#Prince_Bernhard_of_Lippe-Biesterfeld",
     "qid": "Q57304",
     "label": "Prince Bernhard of Lippe-Biesterfeld"
+  },
+  "matching_config": {
+    "method": "sentence_embeddings_hungarian_assignment",
+    "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "threshold": 0.55,
+    "name_weight": 0.7,
+    "context_weight": 0.3
   },
   "candidate_entities": [
     {
@@ -58,10 +65,10 @@
     {
       "extracted_uri": "http://example.com/data#Beatrix_of_the_Netherlands",
       "extracted_local_name": "Beatrix_of_the_Netherlands",
-      "embedding_text": "Beatrix of the Netherlands",
+      "embedding_text": "Beatrix of the Netherlands. Parent: Bernhard of Lippe Biesterfeld. Parent: Juliana of the Netherlands.",
       "extracted_gender": "female",
       "matched": true,
-      "score": 1.0,
+      "score": 0.995384693145752,
       "ground_truth_uri": "http://example.com/data#Beatrix_of_the_Netherlands",
       "ground_truth_qid": "Q29574",
       "ground_truth_label": "Beatrix of the Netherlands",
@@ -71,15 +78,15 @@
       "best_candidate_label": "Beatrix of the Netherlands",
       "best_candidate_qid": "Q29574",
       "best_candidate_gender": null,
-      "best_candidate_score": 1.0
+      "best_candidate_score": 0.995384693145752
     },
     {
       "extracted_uri": "http://example.com/data#Juliana_of_the_Netherlands",
       "extracted_local_name": "Juliana_of_the_Netherlands",
-      "embedding_text": "Juliana of the Netherlands",
+      "embedding_text": "Juliana of the Netherlands. Spouse: Bernhard of Lippe Biesterfeld. Child: Beatrix of the Netherlands. Child: Christina of the Netherlands. Child: Irene of the Netherlands. Child: Margriet of the Netherlands.",
       "extracted_gender": "female",
       "matched": true,
-      "score": 1.0,
+      "score": 0.9717355966567993,
       "ground_truth_uri": "http://example.com/data#Juliana_of_the_Netherlands",
       "ground_truth_qid": "Q154946",
       "ground_truth_label": "Juliana of the Netherlands",
@@ -89,48 +96,48 @@
       "best_candidate_label": "Juliana of the Netherlands",
       "best_candidate_qid": "Q154946",
       "best_candidate_gender": null,
-      "best_candidate_score": 1.0
+      "best_candidate_score": 0.9717355966567993
     },
     {
       "extracted_uri": "http://example.com/data#Bernhard_of_Lippe_Biesterfeld",
       "extracted_local_name": "Bernhard_of_Lippe_Biesterfeld",
-      "embedding_text": "Bernhard of Lippe Biesterfeld",
+      "embedding_text": "Bernhard of Lippe Biesterfeld. Spouse: Juliana of the Netherlands. Child: Beatrix of the Netherlands. Child: Christina of the Netherlands. Child: Irene of the Netherlands. Child: Margriet of the Netherlands.",
       "extracted_gender": "male",
       "matched": true,
-      "score": 0.9705882352941176,
+      "score": 0.9100410342216492,
       "ground_truth_uri": "http://example.com/data#Prince_Bernhard_of_Lippe-Biesterfeld",
       "ground_truth_qid": "Q57304",
       "ground_truth_label": "Prince Bernhard of Lippe-Biesterfeld",
       "ground_truth_distance": 0,
       "ground_truth_gender": null,
-      "best_candidate_match_text": "Bernhard of Lippe-Biesterfeld",
+      "best_candidate_match_text": "Prince Bernhard of Lippe-Biesterfeld",
       "best_candidate_label": "Prince Bernhard of Lippe-Biesterfeld",
       "best_candidate_qid": "Q57304",
       "best_candidate_gender": null,
-      "best_candidate_score": 0.9705882352941176
+      "best_candidate_score": 0.9100410342216492
     },
     {
       "extracted_uri": "http://example.com/data#Christina_of_the_Netherlands",
       "extracted_local_name": "Christina_of_the_Netherlands",
-      "embedding_text": "Christina of the Netherlands",
+      "embedding_text": "Christina of the Netherlands. Parent: Bernhard of Lippe Biesterfeld. Parent: Juliana of the Netherlands.",
       "extracted_gender": "female",
-      "matched": false,
-      "score": null,
-      "ground_truth_uri": null,
-      "ground_truth_qid": null,
-      "ground_truth_label": null,
-      "ground_truth_distance": null,
+      "matched": true,
+      "score": 0.753118097782135,
+      "ground_truth_uri": "http://example.com/data#Wilhelmina_of_the_Netherlands",
+      "ground_truth_qid": "Q150747",
+      "ground_truth_label": "Wilhelmina of the Netherlands",
+      "ground_truth_distance": 3,
       "ground_truth_gender": null,
-      "best_candidate_match_text": "Juliana der Nederlanden",
-      "best_candidate_label": "Juliana of the Netherlands",
-      "best_candidate_qid": "Q154946",
+      "best_candidate_match_text": "Wilhelmina of the Netherlands",
+      "best_candidate_label": "Wilhelmina of the Netherlands",
+      "best_candidate_qid": "Q150747",
       "best_candidate_gender": null,
-      "best_candidate_score": 0.5490196078431373
+      "best_candidate_score": 0.753118097782135
     },
     {
       "extracted_uri": "http://example.com/data#Irene_of_the_Netherlands",
       "extracted_local_name": "Irene_of_the_Netherlands",
-      "embedding_text": "Irene of the Netherlands",
+      "embedding_text": "Irene of the Netherlands. Parent: Bernhard of Lippe Biesterfeld. Parent: Juliana of the Netherlands.",
       "extracted_gender": "female",
       "matched": false,
       "score": null,
@@ -139,16 +146,16 @@
       "ground_truth_label": null,
       "ground_truth_distance": null,
       "ground_truth_gender": null,
-      "best_candidate_match_text": "Juliana der Nederlanden",
-      "best_candidate_label": "Juliana of the Netherlands",
-      "best_candidate_qid": "Q154946",
+      "best_candidate_match_text": null,
+      "best_candidate_label": null,
+      "best_candidate_qid": null,
       "best_candidate_gender": null,
-      "best_candidate_score": 0.46808510638297873
+      "best_candidate_score": null
     },
     {
       "extracted_uri": "http://example.com/data#Margriet_of_the_Netherlands",
       "extracted_local_name": "Margriet_of_the_Netherlands",
-      "embedding_text": "Margriet of the Netherlands",
+      "embedding_text": "Margriet of the Netherlands. Parent: Bernhard of Lippe Biesterfeld. Parent: Juliana of the Netherlands.",
       "extracted_gender": "female",
       "matched": false,
       "score": null,
@@ -157,16 +164,84 @@
       "ground_truth_label": null,
       "ground_truth_distance": null,
       "ground_truth_gender": null,
-      "best_candidate_match_text": "Armgard von Cramm",
-      "best_candidate_label": "Armgard of Sierstorpff-Cramm",
-      "best_candidate_qid": "Q2802589",
+      "best_candidate_match_text": null,
+      "best_candidate_label": null,
+      "best_candidate_qid": null,
       "best_candidate_gender": null,
-      "best_candidate_score": 0.4090909090909091
+      "best_candidate_score": null
     }
   ],
   "summary": {
     "entities_total": 6,
-    "entities_matched": 3,
-    "entities_unmatched": 3
+    "entities_matched": 4,
+    "entities_unmatched": 2
+  },
+  "debug_similarity_matrix": {
+    "extracted": [
+      "Beatrix_of_the_Netherlands",
+      "Bernhard_of_Lippe_Biesterfeld",
+      "Christina_of_the_Netherlands",
+      "Irene_of_the_Netherlands",
+      "Juliana_of_the_Netherlands",
+      "Margriet_of_the_Netherlands"
+    ],
+    "candidates": [
+      "Prince Bernhard of Lippe-Biesterfeld",
+      "Armgard of Sierstorpff-Cramm",
+      "Beatrix of the Netherlands",
+      "Prince Bernhard of Lippe",
+      "Juliana of the Netherlands",
+      "Wilhelmina of the Netherlands"
+    ],
+    "combined": [
+      [
+        0.5463184118270874,
+        0.42894771695137024,
+        0.995384693145752,
+        0.5114290118217468,
+        0.7940099239349365,
+        0.7803457379341125
+      ],
+      [
+        0.9100410342216492,
+        0.4454639256000519,
+        0.5509399175643921,
+        0.7637685537338257,
+        0.4703155755996704,
+        0.5767340660095215
+      ],
+      [
+        0.4515058994293213,
+        0.22124949097633362,
+        0.6778911352157593,
+        0.4548531174659729,
+        0.7450926303863525,
+        0.753118097782135
+      ],
+      [
+        0.45921722054481506,
+        0.29385554790496826,
+        0.7284849882125854,
+        0.440091609954834,
+        0.7275141477584839,
+        0.7121252417564392
+      ],
+      [
+        0.46542471647262573,
+        0.2759173810482025,
+        0.8002240657806396,
+        0.4180598258972168,
+        0.9717355966567993,
+        0.8379160761833191
+      ],
+      [
+        0.5341417193412781,
+        0.38844823837280273,
+        0.8595242500305176,
+        0.5158958435058594,
+        0.714980959892273,
+        0.7305291891098022
+      ]
+    ]
   }
 }

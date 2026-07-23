@@ -2,6 +2,7 @@
     "entry_id": "335_335",
     "done_reason": "llm_finished",
     "original_run_dir": "results/bernhard_trimmed_run_live/335_335",
-    "preserved_artifacts_dir": "experiments/bernhard_task3_artifacts",
+    "preserved_artifacts_dir": "experiments/bernhard_task3_vector_artifacts",
+    "entity_resolution_method": "sentence_embeddings_hungarian_assignment",
     "iterations": 5
 }

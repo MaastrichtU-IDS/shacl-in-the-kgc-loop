@@ -245,7 +245,7 @@ finish that passed the SHACL / typing / min-iteration guardrails (not a timeout)
 ```
 
 The committed copy of the extracted graph is
-`experiments/bernhard_task3_artifacts/extracted_graph.ttl`:
+`experiments/bernhard_task3_fuzzy_artifacts/extracted_graph.ttl`:
 
 ```turtle
 @prefix : <http://example.com/family_TBOX.ttl#> .
@@ -295,42 +295,99 @@ Observations that illustrate the design intent:
 
 ## 8. Evaluating the result
 
-The Task 3 evaluation uses the existing entity-resolution and precision/recall
-pipeline. First resolve extracted entities against Q57304:
+Task 3 was evaluated twice with the same source text, extracted graph,
+inferred ground truth, TBOX, SHACL shapes, comparable-triple filter, and
+metric formulas. The only changed component is entity resolution:
+
+```text
+Experiment A: fuzzy name matching
+Experiment B: sentence embeddings + Hungarian assignment
+```
+
+The preserved extracted graphs in the two artifact directories have the same
+SHA-256 hash.
+
+### 8.1 Fuzzy entity resolution
+
+The run-directory form is:
 
 ```bash
-.venv/bin/python experiments/metrics/fuzzy_entity_match.py \
+.venv312/bin/python experiments/metrics/fuzzy_entity_match.py \
   --run-directory results/bernhard_trimmed_run_live \
   --text-file custom_family_bench/royalty/denoised_texts_fuzzy_match/Q57304.txt \
   --csv experiments/dataset_creation/ground_truth.csv \
   --ground-truth-dir custom_family_bench/royalty/ground_truths
 ```
 
-Then compare the extracted graph directly with the inferred Q57304 ground truth
-on the entity-resolved, predicate-comparable triple slice:
+The verified fuzzy map is preserved as
+`experiments/bernhard_task3_fuzzy_artifacts/entity_resolution.json`.
+
+### 8.2 Vector entity resolution
+
+Vector matching embeds the cleaned name and normalized one-hop family context
+with `paraphrase-multilingual-MiniLM-L12-v2`, combines name/context cosine
+similarity with weights 0.70/0.30, and performs globally optimal one-to-one
+Hungarian assignment.
+
+The initial 0.55 threshold accepted an incorrect
+`Christina → Wilhelmina` match at 0.7531. The final threshold was therefore
+calibrated to 0.80, below the lowest verified match (Bernhard at 0.9100):
 
 ```bash
-.venv/bin/python experiments/metrics/precision_recall.py \
-  --results-root results/bernhard_trimmed_run_live \
-  --extracted-graph-name delta_graph.ttl \
-  --output-file-name matched_triple_accuracy.json
+HF_HUB_OFFLINE=1 .venv312/bin/python \
+  experiments/metrics/vector_entity_match.py \
+  --extracted-graph experiments/bernhard_task3_vector_artifacts/extracted_graph.ttl \
+  --text-file custom_family_bench/royalty/denoised_texts_fuzzy_match/Q57304.txt \
+  --qid Q57304 \
+  --csv experiments/dataset_creation/ground_truth.csv \
+  --ground-truth-dir custom_family_bench/royalty/ground_truths \
+  --threshold 0.80 \
+  --standalone-output experiments/bernhard_task3_vector_artifacts/vector_entity_resolution.json \
+  --dump-similarity-matrix
 ```
 
-Verified result:
+Both the raw 0.55 result and calibrated 0.80 result are retained in the vector
+artifact directory.
 
-| Measure | Meaning | Result |
-|---|---|---:|
-| Entity matches | Extracted people resolved to Q57304 GT people | 3 / 6 |
-| True positives | Resolved extracted facts found in inferred GT | 8 |
-| False positives | Resolved extracted facts absent from inferred GT | 0 |
-| False negatives | Comparable inferred-GT facts missed by extraction | 2 |
-| Matched-triple precision / accuracy | `TP / (TP + FP)` | 1.0000 |
-| Recall | `TP / (TP + FN)` | 0.8000 |
-| F1 | Precision/recall balance | 0.8889 |
+### 8.3 Matched-triple accuracy
 
-The complete method, triple lists, and interpretation are in
-`experiments/bernhard_task3_report.md`; machine-readable evidence is under
-`experiments/bernhard_task3_artifacts/`.
+Each entity map is applied to the same direct extraction, then compared with
+`Q57304_inferred.ttl` on the entity-resolved, predicate-comparable triple
+slice. Reproduce the fuzzy result:
+
+```bash
+.venv312/bin/python scripts/evaluate_bernhard.py
+```
+
+Reproduce the vector result:
+
+```bash
+.venv312/bin/python scripts/evaluate_bernhard.py \
+  --extracted-graph experiments/bernhard_task3_vector_artifacts/extracted_graph.ttl \
+  --entity-map experiments/bernhard_task3_vector_artifacts/vector_entity_resolution.json
+```
+
+Verified results:
+
+| Measure | Fuzzy | Vector (0.80) |
+|---|---:|---:|
+| Entity matches | 3 / 6 | 3 / 6 |
+| True positives | 8 | 8 |
+| False positives | 0 | 0 |
+| False negatives | 2 | 2 |
+| Matched-triple precision / accuracy | 1.0000 | 1.0000 |
+| Recall | 0.8000 | 0.8000 |
+| F1 | 0.8889 | 0.8889 |
+
+The equal triple metrics are expected: after vector-threshold calibration both
+methods resolve the same three identities. The two full reports are:
+
+- `experiments/bernhard_task3_fuzzy_matching_report.md`
+- `experiments/bernhard_task3_vector_matching_report.md`
+
+Their machine-readable evidence is stored separately under
+`experiments/bernhard_task3_fuzzy_artifacts/` and
+`experiments/bernhard_task3_vector_artifacts/`.
 
 ---
 

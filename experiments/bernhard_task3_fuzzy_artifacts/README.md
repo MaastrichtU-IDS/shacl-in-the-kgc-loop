@@ -1,7 +1,9 @@
 # Q57304 Task 3 evidence
 
 This directory preserves the compact, reproducible evidence used by
-`experiments/bernhard_task3_report.md`. The complete live run directory is
+`experiments/bernhard_task3_fuzzy_matching_report.md`. Entity resolution in
+this evidence set was produced with `fuzzy_entity_match.py`. The complete live
+run directory is
 intentionally excluded from Git because it contains large model traces and
 duplicate intermediate files.
 

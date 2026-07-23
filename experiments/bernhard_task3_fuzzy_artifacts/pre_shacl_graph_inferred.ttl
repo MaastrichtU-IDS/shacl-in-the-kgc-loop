@@ -124,4 +124,3 @@ data:Juliana_of_the_Netherlands a :Ancestor,
         data:Irene_of_the_Netherlands,
         data:Margriet_of_the_Netherlands ;
     :marriedTo data:Bernhard_of_Lippe_Biesterfeld .
-
