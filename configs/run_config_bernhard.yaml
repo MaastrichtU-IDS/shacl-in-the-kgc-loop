@@ -2,6 +2,7 @@ model:
   name: openrouter:google/gemini-3.1-flash-lite
   temperature: 0.0
   max_retries: 4
+  max_tokens: 8192
 
 prompts:
   main_system: prompts/main_system.md
@@ -25,7 +26,7 @@ runtime:
 output:
   base_dir: results
   custom_tag: royalty
-  run_dir: results/bernhard_run_live   # fresh dir; does not clobber committed output
+  run_dir: results/bernhard_trimmed_run_live   # fresh dir; uses the trimmed SHACL walkthrough
 
 dataset:
   source: example_run

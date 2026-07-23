@@ -268,7 +268,11 @@ def calculate_metrics(extracted_triples: Set[Tuple[str, str, str]],
     }
 
 
-def process_run(run_path: str, ground_truths_dir: str) -> Tuple[Dict, List[Dict]]:
+def process_run(
+    run_path: str,
+    ground_truths_dir: str,
+    extracted_graph_name: str = "delta_graph_inferred.ttl",
+) -> Tuple[Dict, List[Dict]]:
     """Process a single run and calculate metrics for all subruns."""
     
     run_name = os.path.basename(run_path)
@@ -287,7 +291,7 @@ def process_run(run_path: str, ground_truths_dir: str) -> Tuple[Dict, List[Dict]
             subrun_path = os.path.join(run_path, subrun_dir)
             
             # Load file paths
-            delta_graph_file = os.path.join(subrun_path, "delta_graph_inferred.ttl")
+            delta_graph_file = os.path.join(subrun_path, extracted_graph_name)
             # Get Q-id from fuzzy match file
             fuzzy_match_file = os.path.join(subrun_path, "fuzzy_entity_match_map.json")
             qid = get_qid_from_fuzzy_match(fuzzy_match_file)
@@ -326,6 +330,15 @@ def process_run(run_path: str, ground_truths_dir: str) -> Tuple[Dict, List[Dict]
             
             # Calculate metrics
             metrics = calculate_metrics(extracted_filtered, ground_truth_filtered)
+            metrics["true_positives"] = [
+                list(triple) for triple in sorted(extracted_filtered & ground_truth_filtered)
+            ]
+            metrics["false_positives"] = [
+                list(triple) for triple in sorted(extracted_filtered - ground_truth_filtered)
+            ]
+            metrics["false_negatives"] = [
+                list(triple) for triple in sorted(ground_truth_filtered - extracted_filtered)
+            ]
             
             metrics['subrun'] = subrun_dir
             metrics['qid'] = qid
@@ -384,6 +397,19 @@ def parse_args() -> argparse.Namespace:
         type=Path,
         help="Root results directory containing run subdirectories.",
     )
+    parser.add_argument(
+        "--extracted-graph-name",
+        default="delta_graph_inferred.ttl",
+        help=(
+            "Graph filename inside each task directory. Use delta_graph.ttl "
+            "to compare the extracted graph directly against inferred ground truth."
+        ),
+    )
+    parser.add_argument(
+        "--output-file-name",
+        default="metrics.json",
+        help="JSON metrics filename written inside --results-root.",
+    )
 
     return parser.parse_args()
 
@@ -398,7 +424,11 @@ def main():
         raise Exception("The provided run directory isn't a directory...")
     
     final_metrics = {}
-    aggregated, subrun_metrics = process_run(str(run_dir), str(ground_truths_dir))
+    aggregated, subrun_metrics = process_run(
+        str(run_dir),
+        str(ground_truths_dir),
+        extracted_graph_name=args.extracted_graph_name,
+    )
     final_metrics["aggregated"] = aggregated
     final_metrics["subrun_metrics"] = subrun_metrics
     
@@ -410,11 +440,10 @@ def main():
             f"F1: {aggregated['macro']['f1']:.4f}")
     
     # Output results
-    output_file = run_dir / "metrics.json"
+    output_file = run_dir / args.output_file_name
     print(f"\nWriting results to {output_file}")
     with open(output_file, 'w', encoding='utf-8') as f:
         json.dump(final_metrics, f, indent=2)
 
 if __name__ == "__main__":
     main()
-

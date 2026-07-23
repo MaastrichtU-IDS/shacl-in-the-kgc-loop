@@ -1,0 +1,172 @@
+{
+  "run_directory": "results/bernhard_trimmed_run_live",
+  "task_directory": "results/bernhard_trimmed_run_live/335_335",
+  "text_file": "Q57304.txt",
+  "text_key": "Q57304",
+  "article": "https://en.wikipedia.org/wiki/Prince_Bernhard_of_Lippe-Biesterfeld",
+  "article_key": "Prince Bernhard of Lippe-Biesterfeld",
+  "main_entity": {
+    "uri": "http://example.com/data#Prince_Bernhard_of_Lippe-Biesterfeld",
+    "qid": "Q57304",
+    "label": "Prince Bernhard of Lippe-Biesterfeld"
+  },
+  "candidate_entities": [
+    {
+      "uri": "http://example.com/data#Prince_Bernhard_of_Lippe-Biesterfeld",
+      "qid": "Q57304",
+      "label": "Prince Bernhard of Lippe-Biesterfeld",
+      "distance": 0,
+      "gender": null
+    },
+    {
+      "uri": "http://example.com/data#Armgard_of_Sierstorpff-Cramm",
+      "qid": "Q2802589",
+      "label": "Armgard of Sierstorpff-Cramm",
+      "distance": 1,
+      "gender": null
+    },
+    {
+      "uri": "http://example.com/data#Beatrix_of_the_Netherlands",
+      "qid": "Q29574",
+      "label": "Beatrix of the Netherlands",
+      "distance": 1,
+      "gender": null
+    },
+    {
+      "uri": "http://example.com/data#Prince_Bernhard_of_Lippe",
+      "qid": "Q649601",
+      "label": "Prince Bernhard of Lippe",
+      "distance": 1,
+      "gender": null
+    },
+    {
+      "uri": "http://example.com/data#Juliana_of_the_Netherlands",
+      "qid": "Q154946",
+      "label": "Juliana of the Netherlands",
+      "distance": 2,
+      "gender": null
+    },
+    {
+      "uri": "http://example.com/data#Wilhelmina_of_the_Netherlands",
+      "qid": "Q150747",
+      "label": "Wilhelmina of the Netherlands",
+      "distance": 3,
+      "gender": null
+    }
+  ],
+  "entities": [
+    {
+      "extracted_uri": "http://example.com/data#Beatrix_of_the_Netherlands",
+      "extracted_local_name": "Beatrix_of_the_Netherlands",
+      "embedding_text": "Beatrix of the Netherlands",
+      "extracted_gender": "female",
+      "matched": true,
+      "score": 1.0,
+      "ground_truth_uri": "http://example.com/data#Beatrix_of_the_Netherlands",
+      "ground_truth_qid": "Q29574",
+      "ground_truth_label": "Beatrix of the Netherlands",
+      "ground_truth_distance": 1,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Beatrix of the Netherlands",
+      "best_candidate_label": "Beatrix of the Netherlands",
+      "best_candidate_qid": "Q29574",
+      "best_candidate_gender": null,
+      "best_candidate_score": 1.0
+    },
+    {
+      "extracted_uri": "http://example.com/data#Juliana_of_the_Netherlands",
+      "extracted_local_name": "Juliana_of_the_Netherlands",
+      "embedding_text": "Juliana of the Netherlands",
+      "extracted_gender": "female",
+      "matched": true,
+      "score": 1.0,
+      "ground_truth_uri": "http://example.com/data#Juliana_of_the_Netherlands",
+      "ground_truth_qid": "Q154946",
+      "ground_truth_label": "Juliana of the Netherlands",
+      "ground_truth_distance": 2,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Juliana of the Netherlands",
+      "best_candidate_label": "Juliana of the Netherlands",
+      "best_candidate_qid": "Q154946",
+      "best_candidate_gender": null,
+      "best_candidate_score": 1.0
+    },
+    {
+      "extracted_uri": "http://example.com/data#Bernhard_of_Lippe_Biesterfeld",
+      "extracted_local_name": "Bernhard_of_Lippe_Biesterfeld",
+      "embedding_text": "Bernhard of Lippe Biesterfeld",
+      "extracted_gender": "male",
+      "matched": true,
+      "score": 0.9705882352941176,
+      "ground_truth_uri": "http://example.com/data#Prince_Bernhard_of_Lippe-Biesterfeld",
+      "ground_truth_qid": "Q57304",
+      "ground_truth_label": "Prince Bernhard of Lippe-Biesterfeld",
+      "ground_truth_distance": 0,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Bernhard of Lippe-Biesterfeld",
+      "best_candidate_label": "Prince Bernhard of Lippe-Biesterfeld",
+      "best_candidate_qid": "Q57304",
+      "best_candidate_gender": null,
+      "best_candidate_score": 0.9705882352941176
+    },
+    {
+      "extracted_uri": "http://example.com/data#Christina_of_the_Netherlands",
+      "extracted_local_name": "Christina_of_the_Netherlands",
+      "embedding_text": "Christina of the Netherlands",
+      "extracted_gender": "female",
+      "matched": false,
+      "score": null,
+      "ground_truth_uri": null,
+      "ground_truth_qid": null,
+      "ground_truth_label": null,
+      "ground_truth_distance": null,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Juliana der Nederlanden",
+      "best_candidate_label": "Juliana of the Netherlands",
+      "best_candidate_qid": "Q154946",
+      "best_candidate_gender": null,
+      "best_candidate_score": 0.5490196078431373
+    },
+    {
+      "extracted_uri": "http://example.com/data#Irene_of_the_Netherlands",
+      "extracted_local_name": "Irene_of_the_Netherlands",
+      "embedding_text": "Irene of the Netherlands",
+      "extracted_gender": "female",
+      "matched": false,
+      "score": null,
+      "ground_truth_uri": null,
+      "ground_truth_qid": null,
+      "ground_truth_label": null,
+      "ground_truth_distance": null,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Juliana der Nederlanden",
+      "best_candidate_label": "Juliana of the Netherlands",
+      "best_candidate_qid": "Q154946",
+      "best_candidate_gender": null,
+      "best_candidate_score": 0.46808510638297873
+    },
+    {
+      "extracted_uri": "http://example.com/data#Margriet_of_the_Netherlands",
+      "extracted_local_name": "Margriet_of_the_Netherlands",
+      "embedding_text": "Margriet of the Netherlands",
+      "extracted_gender": "female",
+      "matched": false,
+      "score": null,
+      "ground_truth_uri": null,
+      "ground_truth_qid": null,
+      "ground_truth_label": null,
+      "ground_truth_distance": null,
+      "ground_truth_gender": null,
+      "best_candidate_match_text": "Armgard von Cramm",
+      "best_candidate_label": "Armgard of Sierstorpff-Cramm",
+      "best_candidate_qid": "Q2802589",
+      "best_candidate_gender": null,
+      "best_candidate_score": 0.4090909090909091
+    }
+  ],
+  "summary": {
+    "entities_total": 6,
+    "entities_matched": 3,
+    "entities_unmatched": 3
+  }
+}

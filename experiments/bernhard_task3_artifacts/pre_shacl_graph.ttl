@@ -1,0 +1,30 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:Beatrix_of_the_Netherlands a :Person,
+        :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Christina_of_the_Netherlands a :Person,
+        :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Irene_of_the_Netherlands a :Person,
+        :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Margriet_of_the_Netherlands a :Person,
+        :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Bernhard_of_Lippe_Biesterfeld a :Man,
+        :Person ;
+    :marriedTo data:Juliana_of_the_Netherlands .
+
+data:Juliana_of_the_Netherlands a :Person,
+        :Woman .
+

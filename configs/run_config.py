@@ -17,6 +17,7 @@ class ModelConfig(BaseModel):
     name: str = "gemini/gemini-flash-lite-latest"
     temperature: float = 0.0
     max_retries: int = 4
+    max_tokens: Optional[int] = None
 
 
 class PromptConfig(BaseModel):

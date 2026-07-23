@@ -1,0 +1,86 @@
+{
+  "aggregated": {
+    "run": "bernhard_trimmed_run_live",
+    "num_subruns": 1,
+    "micro": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "total_correct": 8,
+      "total_extracted": 8,
+      "total_ground_truth": 10
+    },
+    "macro": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889
+    }
+  },
+  "subrun_metrics": [
+    {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "correct": 8,
+      "extracted": 8,
+      "ground_truth": 10,
+      "true_positives": [
+        [
+          "Beatrix_of_the_Netherlands",
+          "isChildOf",
+          "Juliana_of_the_Netherlands"
+        ],
+        [
+          "Beatrix_of_the_Netherlands",
+          "isChildOf",
+          "Prince_Bernhard_of_Lippe-Biesterfeld"
+        ],
+        [
+          "Beatrix_of_the_Netherlands",
+          "type",
+          "Person"
+        ],
+        [
+          "Beatrix_of_the_Netherlands",
+          "type",
+          "Woman"
+        ],
+        [
+          "Juliana_of_the_Netherlands",
+          "type",
+          "Person"
+        ],
+        [
+          "Juliana_of_the_Netherlands",
+          "type",
+          "Woman"
+        ],
+        [
+          "Prince_Bernhard_of_Lippe-Biesterfeld",
+          "type",
+          "Man"
+        ],
+        [
+          "Prince_Bernhard_of_Lippe-Biesterfeld",
+          "type",
+          "Person"
+        ]
+      ],
+      "false_positives": [],
+      "false_negatives": [
+        [
+          "Juliana_of_the_Netherlands",
+          "type",
+          "Ancestor"
+        ],
+        [
+          "Prince_Bernhard_of_Lippe-Biesterfeld",
+          "type",
+          "Ancestor"
+        ]
+      ],
+      "subrun": "335_335",
+      "qid": "Q57304"
+    }
+  ]
+}

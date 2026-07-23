@@ -69,6 +69,14 @@ def parse_args() -> argparse.Namespace:
         help="Directory containing the sorted denoised text files.",
     )
     parser.add_argument(
+        "--text-file",
+        type=Path,
+        help=(
+            "Optional single text file to pair with a single-task walkthrough run. "
+            "When provided, --text-dir is ignored."
+        ),
+    )
+    parser.add_argument(
         "--csv",
         type=Path,
         default=DEFAULT_CSV,
@@ -747,10 +755,10 @@ def write_json(path: Path, payload: Any) -> None:
 def load_spacy_pipeline(model_name: str) -> spacy.language.Language:
     try:
         nlp = spacy.load(model_name)
-    except OSError as exc:
-        raise SystemExit(
-            f"spaCy model '{model_name}' is not installed. Install it before running this script."
-        ) from exc
+    except OSError:
+        # Entity resolution only needs tokenization and Matcher patterns, so a
+        # blank English pipeline is sufficient when the optional model is absent.
+        nlp = spacy.blank("en")
 
     if not nlp.has_pipe("parser") and not nlp.has_pipe("sentencizer"):
         nlp.add_pipe("sentencizer")
@@ -760,9 +768,13 @@ def load_spacy_pipeline(model_name: str) -> spacy.language.Language:
 def main() -> None:
     args = parse_args()
 
-    text_files = sorted(args.text_dir.glob("*.txt"))
+    text_files = [args.text_file] if args.text_file else sorted(args.text_dir.glob("*.txt"))
     if not text_files:
-        raise FileNotFoundError(f"No text files found in {args.text_dir}")
+        raise FileNotFoundError(
+            f"Text input not found: {args.text_file if args.text_file else args.text_dir}"
+        )
+    if any(not text_file.is_file() for text_file in text_files):
+        raise FileNotFoundError(f"Text file not found: {text_files[0]}")
 
     article_to_row, qid_to_row = load_csv_index(args.csv)
 

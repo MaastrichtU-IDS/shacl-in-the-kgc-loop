@@ -21,7 +21,7 @@ scaling to the full dataset.
 |-------|------|------|
 | Input text | `custom_family_bench/royalty/denoised_texts_fuzzy_match/Q57304.txt` | The **only** source of truth the agent may extract from (~215 lines of biography). |
 | Ontology (TBOX) | `custom_family_bench/family_TBOX.ttl` | Allowed classes (`Man`, `Woman`, `Person`, `Ancestor`, …) and properties (`isFatherOf`, `hasChild`, `isUncleOf`, `hasBirthYear`, …). Derived from the co-ode family-tree ontology. |
-| SHACL shapes | `custom_family_bench/family_shacl_final.ttl` | Constraints the extracted graph must satisfy (e.g. cardinality, domain/range). |
+| SHACL shapes | `custom_family_bench/family_shacl_trimmed_final.ttl` | Constraints the extracted graph must satisfy (e.g. cardinality, domain/range). |
 | Seed data graph | *(none — starts empty)* | The agent extracts from scratch. See §10 for why a pre-populated seed breaks this example. |
 | Loader | `loaders/bernhard_loader.py` | Wires the files above into a single `DataEntry`. |
 | Config | `configs/run_config_bernhard.yaml` | Model, runtime toggles, output location; `dataset.source: example_run` selects this loader. |
@@ -36,7 +36,7 @@ def get_loader():
         entry_id="335_335",
         text_filepaths=[f"{bench_dir}/royalty/denoised_texts_fuzzy_match/Q57304.txt"],
         ontology_filepath=f"{bench_dir}/family_TBOX.ttl",
-        shacl_filepath=f"{bench_dir}/family_shacl_final.ttl",
+        shacl_filepath=f"{bench_dir}/family_shacl_trimmed_final.ttl",
         data_graph_path=None,   # start from an empty graph (extract from scratch)
     )
     return Loader([entry])
@@ -82,7 +82,7 @@ runtime:
   prompt_caching_enabled: false  # Google prompt cache is Gemini-genai only; off for OpenRouter
   async: false                # use the sync runner
 output:
-  run_dir: results/bernhard_run_live   # fresh dir; does not clobber committed output
+  run_dir: results/bernhard_trimmed_run_live   # fresh dir; uses the trimmed SHACL walkthrough
 dataset:
   source: example_run
 ```
@@ -103,15 +103,15 @@ pip install -r requirements.txt
 ```
 
 > `spacy` is only used by the dataset/characterization scripts, not by `main.py`.
-> Its install pulls a broken transitive dep here (`click` is missing) — run
-> `pip install click` if you need the spaCy CLI. The pipeline runs without it.
+> `click` is pinned explicitly because it is needed when importing spaCy's CLI
+> modules.
 
-**Model integration.** `requirements.txt` ships *no* LLM provider package. Install
-the one matching your credentials:
+**Model integration.** `requirements.txt` includes `langchain-openrouter` for
+this walkthrough. A native Google route instead requires its own provider
+packages:
 
 ```bash
-pip install langchain-openrouter      # to use the OpenRouter route (this walkthrough)
-# or: pip install langchain-google-genai google-genai   # for the native Google route
+pip install langchain-google-genai google-genai
 ```
 
 **Credentials.** Put the key in a `.env` file at the repo root (loaded via
@@ -206,7 +206,7 @@ can blow past the model's context limit here (see §10).
 ## 6. Outputs
 
 Everything lands under the configured `run_dir` (here
-`results/bernhard_run_live/`), one folder per entry:
+`results/bernhard_trimmed_run_live/`), one folder per entry:
 
 ```
 <run_dir>/
@@ -232,7 +232,7 @@ Command:
 .venv/bin/python main.py --config configs/run_config_bernhard.yaml
 ```
 
-Finished in **~11 seconds, 5 iterations**, `done_reason: llm_finished` — a clean
+Finished in **~8 seconds, 5 iterations**, `done_reason: llm_finished` — a clean
 finish that passed the SHACL / typing / min-iteration guardrails (not a timeout).
 `task_manifest.json`:
 
@@ -244,28 +244,34 @@ finish that passed the SHACL / typing / min-iteration guardrails (not a timeout)
 }
 ```
 
-Extracted graph (`results/bernhard_run_live/335_335/final_data_graph.ttl`):
+The committed copy of the extracted graph is
+`experiments/bernhard_task3_artifacts/extracted_graph.ttl`:
 
 ```turtle
 @prefix : <http://example.com/family_TBOX.ttl#> .
-@prefix data: <http://example.org/data/> .
+@prefix data: <http://example.com/data#> .
 
-data:Bernhard_Of_Lippe_Biesterfeld a :Ancestor, :Man, :Person ;
-    :isFatherOf data:Beatrix_Of_The_Netherlands,
-        data:Christina_Of_The_Netherlands,
-        data:Irene_Of_The_Netherlands,
-        data:Margriet_Of_The_Netherlands .
+data:Beatrix_of_the_Netherlands a :Person, :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
 
-data:Juliana_Of_The_Netherlands a :Ancestor, :Person, :Woman ;
-    :isMotherOf data:Beatrix_Of_The_Netherlands,
-        data:Christina_Of_The_Netherlands,
-        data:Irene_Of_The_Netherlands,
-        data:Margriet_Of_The_Netherlands .
+data:Christina_of_the_Netherlands a :Person, :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
 
-data:Beatrix_Of_The_Netherlands a :Person, :Woman .
-data:Christina_Of_The_Netherlands a :Person, :Woman .
-data:Irene_Of_The_Netherlands a :Person, :Woman .
-data:Margriet_Of_The_Netherlands a :Person, :Woman .
+data:Irene_of_the_Netherlands a :Person, :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Margriet_of_the_Netherlands a :Person, :Woman ;
+    :isChildOf data:Bernhard_of_Lippe_Biesterfeld,
+        data:Juliana_of_the_Netherlands .
+
+data:Bernhard_of_Lippe_Biesterfeld a :Man, :Person ;
+    :marriedTo data:Juliana_of_the_Netherlands .
+
+data:Juliana_of_the_Netherlands a :Person, :Woman ;
+    :marriedTo data:Bernhard_of_Lippe_Biesterfeld .
 ```
 
 Observations that illustrate the design intent:
@@ -275,8 +281,10 @@ Observations that illustrate the design intent:
   nothing was pulled from the model's background knowledge.
 - **Snake_Case identifiers, no relational suffixes** — per the naming rules in
   `main_system.md`.
-- **Every node is typed** — required to pass the `Finish` typing guardrail; the
-  agent used `Ancestor`/`Person` alongside `Man`/`Woman`.
+- **Every node is typed** — required to pass the `Finish` typing guardrail.
+- **Trimmed-SHACL feedback is visible** — the first validation found a missing
+  reciprocal `marriedTo` fact; the agent added it and the second validation
+  conformed.
 - **Empty seed ⇒ `delta_graph.ttl` == `final_data_graph.ttl`** (the delta is the
   whole graph, since it started from nothing).
 
@@ -287,35 +295,63 @@ Observations that illustrate the design intent:
 
 ## 8. Evaluating the result
 
-`scripts/evaluate_bernhard.py` scores the extracted graph against the family
-ground truth at the triple level (precision / recall / F1):
+The Task 3 evaluation uses the existing entity-resolution and precision/recall
+pipeline. First resolve extracted entities against Q57304:
 
 ```bash
-.venv/bin/python scripts/evaluate_bernhard.py
+.venv/bin/python experiments/metrics/fuzzy_entity_match.py \
+  --run-directory results/bernhard_trimmed_run_live \
+  --text-file custom_family_bench/royalty/denoised_texts_fuzzy_match/Q57304.txt \
+  --csv experiments/dataset_creation/ground_truth.csv \
+  --ground-truth-dir custom_family_bench/royalty/ground_truths
 ```
 
-It normalizes entity URIs, maps the specialised predicates
-(`hasFather`/`hasMother`/`hasDaughter`/`hasSon`) down to a common `hasParent`
-relation, then compares against parent/child rows in
-`custom_family_bench/royalty/ground_truth.csv`. It prints the matched (TP),
-spurious (FP), and missed (FN) triples plus the three metrics.
+Then compare the extracted graph directly with the inferred Q57304 ground truth
+on the entity-resolved, predicate-comparable triple slice:
 
-> The script's paths are hard-coded to
-> `results/bernhard_run/Prince_Bernhard_of_Lippe-Biesterfeld/final_data_graph.ttl`.
-> Our verified run writes to `results/bernhard_run_live/335_335/` instead, so point
-> `EXTRACTED_TTL` there (and note the predicates above are `isFatherOf` /
-> `isMotherOf`, which the script maps via its child/parent predicate sets).
+```bash
+.venv/bin/python experiments/metrics/precision_recall.py \
+  --results-root results/bernhard_trimmed_run_live \
+  --extracted-graph-name delta_graph.ttl \
+  --output-file-name matched_triple_accuracy.json
+```
+
+Verified result:
+
+| Measure | Meaning | Result |
+|---|---|---:|
+| Entity matches | Extracted people resolved to Q57304 GT people | 3 / 6 |
+| True positives | Resolved extracted facts found in inferred GT | 8 |
+| False positives | Resolved extracted facts absent from inferred GT | 0 |
+| False negatives | Comparable inferred-GT facts missed by extraction | 2 |
+| Matched-triple precision / accuracy | `TP / (TP + FP)` | 1.0000 |
+| Recall | `TP / (TP + FN)` | 0.8000 |
+| F1 | Precision/recall balance | 0.8889 |
+
+The complete method, triple lists, and interpretation are in
+`experiments/bernhard_task3_report.md`; machine-readable evidence is under
+`experiments/bernhard_task3_artifacts/`.
 
 ---
 
-## 9. Committed reference output
+## 9. Inference before SHACL
 
-An older committed run lives at
-`results/bernhard_run/Prince_Bernhard_of_Lippe-Biesterfeld/` (3 iterations,
-`llm_finished`). It was produced by an earlier loader version whose `entry_id` was
-`Prince_Bernhard_of_Lippe-Biesterfeld` rather than the current `335_335`, which is
-why the eval script's paths point there. Treat it as a reference sample, not the
-output of the current loader.
+The first data-graph snapshot after LLM edits and before the first SHACL call
+contains 21 triples. Apply ontology inference locally:
+
+```bash
+JAVA_TOOL_OPTIONS='-Duser.language=en -Duser.country=US' \
+  .venv/bin/python experiments/infer_kg.py \
+  results/bernhard_trimmed_run_live/335_335/pre_shacl_data_graph.ttl \
+  --output results/bernhard_trimmed_run_live/335_335/pre_shacl_data_graph_inferred.ttl \
+  --tbox custom_family_bench/family_TBOX.ttl
+```
+
+The inferred graph has 118 triples (97 new). Validate the raw and inferred
+graphs with `family_shacl_trimmed_final.ttl`. The raw graph has one violation:
+the reciprocal `Juliana marriedTo Bernhard` fact is missing. Inference
+materializes that symmetric fact, after which the inferred graph conforms with
+zero violations.
 
 ---
 
@@ -324,8 +360,9 @@ output of the current loader.
 1. **Python 3.14 can't install `requirements.txt`.** `spacy==3.8.14` has no 3.14
    build. Use Python 3.12/3.11 for the venv (§3).
 
-2. **No model package in `requirements.txt`.** Install `langchain-openrouter` (or
-   `langchain-google-genai` + `google-genai`) yourself, matching your key.
+2. **Provider package must match the config.** The Bernhard config uses
+   `langchain-openrouter`; native Google configs instead require
+   `langchain-google-genai` + `google-genai`.
 
 3. **`google/gemini-2.0-flash-001` is delisted on OpenRouter** ("No endpoints
    found"). Use a current slug — `google/gemini-3.1-flash-lite` works and matches
@@ -346,13 +383,15 @@ output of the current loader.
    `temperature` to `0.0` and keeping message payloads small (gotcha #4) makes the
    tool-calling loop far more stable.
 
-6. **`entry_id` vs. output folder.** The loader uses `entry_id="335_335"`, so a run
-   writes to `<run_dir>/335_335/`. The eval script and the committed reference use
-   `Prince_Bernhard_of_Lippe-Biesterfeld/`. Align one to the other before
-   evaluating.
+6. **Owlready2 / Java compatibility.** Pin `owlready2==0.48` for the verified
+   Java 21 setup. Owlready2 0.51 bundles a Jena class compiled for Java 25.
 
-7. **Don't run the default config into committed output.** `example_run_config.yaml`
+7. **Java locale matters for Pellet.** On a Turkish locale, Java may transform
+   `N-TRIPLES` into invalid `N-TRİPLES`. Run inference with
+   `JAVA_TOOL_OPTIONS='-Duser.language=en -Duser.country=US'`.
+
+8. **Don't run the default config into committed output.** `example_run_config.yaml`
    writes to `results/example_run_with_shacl/` (git-tracked). A failed run still
    appends to its `trace.jsonl`. The `run_config_bernhard.yaml` here uses a fresh
-   `results/bernhard_run_live/` to avoid clobbering committed artifacts.
+   `results/bernhard_trimmed_run_live/` to avoid clobbering committed artifacts.
 ```

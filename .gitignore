@@ -11,3 +11,6 @@ scripts/validation_reports/*
 experiments/OSKGC/*
 experiments/text2kg/*
 experiments/target/*
+results/bernhard_run_live/
+results/bernhard_trimmed_run_live/
+helpers/validation_reports/

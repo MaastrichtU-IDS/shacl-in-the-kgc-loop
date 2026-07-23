@@ -109,17 +109,22 @@ def _process_task_entry(
             "temperature": config.model.temperature,
             "max_retries": config.model.max_retries,
         }
+        if config.model.max_tokens is not None:
+            init_kwargs["max_tokens"] = config.model.max_tokens
         if use_cache:
             init_kwargs["cached_content"] = value.name if value else None
         main_llm = init_chat_model(**init_kwargs)
         if not use_cache:
             main_llm = main_llm.bind_tools(tool_obj.tools_schemas, tool_choice="any")
         
-        translation_llm = init_chat_model(
-            model=config.model.name,
-            temperature=config.model.temperature,
-            max_retries=config.model.max_retries
-        )
+        translation_kwargs = {
+            "model": config.model.name,
+            "temperature": config.model.temperature,
+            "max_retries": config.model.max_retries,
+        }
+        if config.model.max_tokens is not None:
+            translation_kwargs["max_tokens"] = config.model.max_tokens
+        translation_llm = init_chat_model(**translation_kwargs)
         
         append_trace(trace_path, "run.entry.agent.invoke", payload={
             "entry_id": task_entry.entry_id,
