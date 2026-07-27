@@ -1,0 +1,235 @@
+Inference-Aware SHACL Improvements Report
+=========================================
+
+MISSING
+    A triple is absent from the raw extraction but can be derived from other
+    extracted triples and ontology axioms.
+
+WRONG
+    The graph contains a cardinality violation, a contradictory assertion, an
+    impossible self-relation, or a likely reversed relation. Ontology inference
+    cannot correct the problem by adding entailed triples.
+
+
+1. Removed MISSING Constraints
+
+1.1 isFatherOf / isMotherOf domain conjunction
+
+Removed:
+    DomainConjunctionShape_isFatherOf
+    DomainConjunctionShape_isMotherOf
+
+The ontology declares Man and Woman as domains of isFatherOf and isMotherOf,
+respectively. After inference, the required subject types are already present.
+Their absence in the raw graph is therefore a MISSING condition, not a
+persistent WRONG assertion.
+
+
+1.2 hasFather / hasMother domain and range validation
+
+Removed:
+    PersonShape-hasFather
+    PersonShape-hasMother
+
+The ontology supplies Person as the domain and Man/Woman as the relevant
+ranges. A reasoner derives these types from the relation assertions. Separate
+SHACL type checks would duplicate inference.
+
+
+1.3 Missing child-parent inverse
+
+Removed:
+    InverseChildParentShape
+
+The ontology defines hasChild as the inverse of isChildOf and defines
+isChildOf as equivalent to hasParent. Given a hasChild assertion, inference
+materializes the corresponding inverse/equivalent relation. The missing
+back-fill is therefore resolved before SHACL validation.
+
+
+1.4 Missing sibling symmetry
+
+Removed:
+    SymmetricSiblingShape
+
+isSiblingOf is an owl:SymmetricProperty. A missing reciprocal sibling edge is
+materialized by inference and is not a persistent extraction error.
+
+
+1.5 Missing ancestor closure
+
+Removed:
+    AncestorCoverageShape
+
+hasParent is a subproperty of hasAncestor and hasAncestor is transitive. The
+reasoner is responsible for materializing ancestor relations supported by the
+extracted parent chain.
+
+
+1.6 Missing marriage symmetry
+
+Removed:
+    SymmetricMarriageShape
+
+marriedTo is an owl:SymmetricProperty. If one direction was extracted, the
+opposite direction follows by inference.
+
+
+1.7 isUncleOf / isAuntOf domain conjunction
+
+Removed:
+    DomainConjunctionShape_isUncleOf
+    DomainConjunctionShape_isAuntOf
+
+The ontology declares Man and Woman as the respective domains. The missing
+subject types are inferred from the relation assertions.
+
+
+2. Split Mixed MISSING and WRONG Shapes
+
+2.1 hasFather / hasMother type and cardinality
+
+The class constraints were removed and the retained shapes were renamed:
+    Person-hasFather-Cardinality
+    Person-hasMother-Cardinality
+
+Only sh:maxCount 1 remains. Inference cannot determine which duplicate father
+or mother assertion should be removed.
+
+
+2.2 hasParent type and cardinality
+
+Previous state:
+
+Person-hasParent combined an inferable sh:class Person range check with
+sh:maxCount 2.
+
+Change:
+
+The range-type constraint was removed and
+Person-hasParent-Cardinality retains only sh:maxCount 2.
+
+
+2.3 Brother/sister type and disjointness
+
+The type constraints were removed. Man-isBrotherOf-Disjoint and
+Woman-isSisterOf-Disjoint retain only the persistent relation contradictions.
+
+
+2.4 Uncle/aunt type and disjointness
+
+
+The type constraints were removed. Man-isUncleOf-Disjoint and
+Woman-isAuntOf-Disjoint retain only the relation contradictions.
+
+
+2.5 Inverse isFatherOf / isMotherOf type and cardinality
+
+The class constraints were removed. The Person-isFatherOf-Inverse-Cardinality and
+Person-isMotherOf-Inverse-Cardinality shapes retain only sh:maxCount 1.
+
+
+3. Retained WRONG Constraints
+
+3.1 Father, mother, and parent cardinality
+
+Retained:
+    Person-hasFather-Cardinality
+    Person-hasMother-Cardinality
+    Person-hasParent-Cardinality
+    Person-isFatherOf-Inverse-Cardinality
+    Person-isMotherOf-Inverse-Cardinality
+
+These shapes detect duplicate parent assertions. Inference can add equivalent
+or inverse facts, but it cannot safely delete a wrong assertion or select the
+correct parent.
+
+
+3.2 Sibling versus parent/child contradictions
+
+Retained:
+    Man-isBrotherOf-Disjoint
+    Woman-isSisterOf-Disjoint
+
+These shapes detect the same subject-object pair being represented by both a
+sibling relation and an incompatible parent/child relation. Materializing more
+facts does not repair the contradiction.
+
+
+3.3 Parent irreflexivity and asymmetry
+
+Retained:
+    Person-hasParent-Irreflexive
+    Person-hasParent-Asymmetric
+
+A person being their own parent, or two people pointing to each other through
+hasParent, indicates an entity-resolution or relation-direction error.
+Inference does not remove either assertion.
+
+
+3.4 Man/Woman contradiction
+
+Retained:
+    MaleFemaleDisjointShape
+    FemaleMaleDisjointShape
+
+Typing the same entity as both Man and Woman is a persistent contradiction.
+Inference may expose the contradiction by deriving additional types, but it
+cannot correct the source assertions.
+
+
+3.5 Biological mother cardinality
+
+Retained:
+    Person-hasBiologicalMother-Cardinality
+
+More than one biological-mother value indicates a duplicate entity or a wrong
+relation assertion under the benchmark's data-quality policy.
+
+
+3.6 Mother without a child relation
+
+Retained:
+    MotherRequiresChildShape
+
+This is a closed-world completeness requirement. OWL existential semantics
+does not normally materialize a specific named child that can satisfy a SHACL
+minCount check. A Mother node without any explicit or inferred hasChild edge
+therefore remains non-conformant.
+
+
+
+3.7 Uncle/aunt contradictions, direction, and irreflexivity
+
+Retained:
+    Man-isUncleOf-Disjoint
+    Woman-isAuntOf-Disjoint
+    UncleDirectionShape
+    AuntDirectionShape
+    Person-isUncleOf-Irreflexive
+    Person-isAuntOf-Irreflexive
+
+These constraints identify incompatible relation labels, reversed roles, and
+self-relations. Inference can provide additional evidence used by the SPARQL
+checks, but it cannot repair the incorrect asserted edge.
+
+
+3.8 Grandparent direction and irreflexivity
+
+Retained:
+    GrandparentDirectionShape
+    Person-isGrandparentOf-Irreflexive
+
+A two-hop parent chain may show that an asserted grandparent relation is
+reversed. The reasoner may materialize that supporting chain, but the wrong
+assertion remains and must still be reported by SHACL.
+
+
+4. Required Validation Order
+
+The new schema must be used with the following order:
+
+    1. Extract the raw RDF graph from text.
+    2. Materialize the graph with family_TBOX.ttl.
+    3. Validate the materialized graph with
+       family_shacl_trimmed_final_with_inference.ttl.

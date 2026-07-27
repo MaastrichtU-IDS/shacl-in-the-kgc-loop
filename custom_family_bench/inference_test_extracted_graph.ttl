@@ -1,0 +1,66 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+# ---------------------------------------------------------------------------
+# Synthetic raw extraction from an imaginary family text.
+#
+# MISSING cases (expected to be repaired by inference):
+# - reciprocal marriedTo edge
+# - inverse/equivalent father edge
+# - subject/object types implied by property domains and ranges
+# - reciprocal isSiblingOf edge
+# - two-hop ancestor and grandparent consequences
+# ---------------------------------------------------------------------------
+
+data:alex :isFatherOf data:child ;
+          :marriedTo data:beth .
+
+data:child :isSiblingOf data:sibling .
+
+data:grandparent :isParentOf data:parent .
+data:parent :isParentOf data:grandchild .
+
+# Additional isolated MISSING families.
+data:parentWithChild :hasChild data:inverseChild .
+data:uncleActor :isUncleOf data:uncleTarget .
+data:auntActor :isAuntOf data:auntTarget .
+data:parentWithSon :hasSon data:sonObject .
+data:parentWithDaughter :hasDaughter data:daughterObject .
+data:sonSubject :isSonOf data:sonParent .
+data:daughterSubject :isDaughterOf data:daughterParent .
+data:fatherChild :hasFather data:fatherObject .
+data:motherChild :hasMother data:motherObject .
+
+# A text-to-KG extractor normally emits the coarse Person type for mentioned
+# entities. More specific types and reciprocal/derived relations remain absent.
+data:alex rdf:type :Person .
+data:child rdf:type :Person .
+data:beth rdf:type :Person .
+data:sibling rdf:type :Person .
+data:grandparent rdf:type :Person .
+data:parent rdf:type :Person .
+data:grandchild rdf:type :Person .
+data:parentWithChild rdf:type :Person .
+data:inverseChild rdf:type :Person .
+data:uncleActor rdf:type :Person .
+data:uncleTarget rdf:type :Person .
+data:auntActor rdf:type :Person .
+data:auntTarget rdf:type :Person .
+data:parentWithSon rdf:type :Person .
+data:sonObject rdf:type :Person .
+data:parentWithDaughter rdf:type :Person .
+data:daughterObject rdf:type :Person .
+data:sonSubject rdf:type :Person .
+data:sonParent rdf:type :Person .
+data:daughterSubject rdf:type :Person .
+data:daughterParent rdf:type :Person .
+data:fatherChild rdf:type :Person .
+data:fatherObject rdf:type :Person .
+data:motherChild rdf:type :Person .
+data:motherObject rdf:type :Person .
+
+# This fixture intentionally contains no WRONG assertions. Keeping the
+# inference fixture consistent prevents the brave-semantics reasoner from
+# dropping assertions while repairing inconsistent branches.

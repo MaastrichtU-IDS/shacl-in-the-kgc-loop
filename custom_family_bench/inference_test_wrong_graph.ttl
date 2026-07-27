@@ -1,0 +1,25 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+# Synthetic post-inference graph containing persistent WRONG assertions.
+# Supporting types and relations are explicit so this fixture tests the
+# inference-aware SHACL constraints independently of reasoner recovery.
+
+# Self-parent: both irreflexivity and asymmetry must report it.
+data:selfParent rdf:type :Person ;
+                :hasParent data:selfParent .
+
+# The same ordered pair is labelled both uncle and father.
+data:wrongUncle rdf:type :Man ;
+                :isUncleOf data:uncleTarget ;
+                :isFatherOf data:uncleTarget .
+data:uncleTarget rdf:type :Person .
+
+# A reversed grandparent assertion contradicted by a two-hop hasParent chain.
+data:wrongGrandchild rdf:type :Person ;
+                     :hasParent data:wrongParent ;
+                     :isGrandparentOf data:wrongGrandparent .
+data:wrongParent rdf:type :Person ;
+                 :hasParent data:wrongGrandparent .
+data:wrongGrandparent rdf:type :Person .

@@ -1,0 +1,319 @@
+@prefix :    <http://example.com/family_TBOX.ttl#> .
+@prefix esh: <http://example.org/esh#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# -------------------------------------------------------------------
+# 1. FATHER / MOTHER CARDINALITY
+#    Type checks from the original shapes are omitted because inference
+#    derives them from property ranges. Cardinality remains a data-quality
+#    requirement: inference cannot choose or delete a duplicate parent.
+# -------------------------------------------------------------------
+
+:Person-hasFather-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasFather ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasFather fact." .
+
+:Person-hasMother-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasMother ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasMother fact." .
+
+
+# -------------------------------------------------------------------
+# 2. PARENT CARDINALITY CAP
+#    The range-type check is omitted because it is inferable. More than
+#    two distinct parent values remains a persistent WRONG condition.
+# -------------------------------------------------------------------
+
+:Person-hasParent-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    sh:maxCount 2 ;
+    sh:message "A person may have at most 2 hasParent facts." .
+
+
+# -------------------------------------------------------------------
+# 3. SIBLING VS. PARENT/CHILD RELATION CONTRADICTIONS
+#    Range-type checks are omitted; only overlapping incompatible
+#    relation value sets remain.
+# -------------------------------------------------------------------
+
+:Man-isBrotherOf-Disjoint
+    a sh:PropertyShape ;
+    sh:targetClass :Man ;
+    sh:path :isBrotherOf ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isBrotherOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+:Woman-isSisterOf-Disjoint
+    a sh:PropertyShape ;
+    sh:targetClass :Woman ;
+    sh:path :isSisterOf ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isSisterOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+
+# -------------------------------------------------------------------
+# 4. REUSABLE IRREFLEXIVITY CONSTRAINT
+# -------------------------------------------------------------------
+
+esh:IrreflexiveConstraintComponent
+    a sh:ConstraintComponent ;
+    sh:parameter esh:IrreflexiveParameter ;
+    sh:propertyValidator esh:IrreflexivePropertyValidator .
+
+esh:IrreflexiveParameter
+    a sh:Parameter ;
+    sh:path esh:isIrreflexive ;
+    sh:datatype xsd:boolean ;
+    sh:name "is irreflexive" ;
+    sh:description "When true, ensures a node does not point to itself via this property." .
+
+esh:IrreflexivePropertyValidator
+    a sh:SPARQLSelectValidator ;
+    sh:message "Irreflexive violation: Node {$this} points to itself." ;
+    sh:select """
+        SELECT $this ?value
+        WHERE {
+            $this $PATH ?value .
+            FILTER ($isIrreflexive = true && $this = ?value)
+        }
+    """ .
+
+:Person-hasParent-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    esh:isIrreflexive true .
+
+
+# -------------------------------------------------------------------
+# 5. ASYMMETRY ON hasParent
+# -------------------------------------------------------------------
+
+esh:AsymmetricConstraintComponent
+    a sh:ConstraintComponent ;
+    sh:parameter esh:AsymmetricParameter ;
+    sh:propertyValidator esh:AsymmetricPropertyValidator .
+
+esh:AsymmetricParameter
+    a sh:Parameter ;
+    sh:path esh:isAsymmetric ;
+    sh:datatype xsd:boolean ;
+    sh:name "is asymmetric" ;
+    sh:description "When true, ensures that if A points to B, B does not point back to A via the same property." .
+
+esh:AsymmetricPropertyValidator
+    a sh:SPARQLSelectValidator ;
+    sh:message "Asymmetric violation: Node {$this} and another node point to each other via the same property." ;
+    sh:select """
+        SELECT $this ?value
+        WHERE {
+            FILTER ($isAsymmetric = true)
+            $this $PATH ?value .
+            ?value $PATH $this .
+        }
+    """ .
+
+:Person-hasParent-Asymmetric
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasParent ;
+    esh:isAsymmetric true .
+
+
+# -------------------------------------------------------------------
+# 6. MAN / WOMAN CLASS CONTRADICTION
+# -------------------------------------------------------------------
+
+:MaleFemaleDisjointShape
+    a sh:NodeShape ;
+    sh:targetClass :Man ;
+    sh:not [ sh:class :Woman ] ;
+    sh:message "A Man cannot also be typed Woman (gender disjointness violation)." .
+
+:FemaleMaleDisjointShape
+    a sh:NodeShape ;
+    sh:targetClass :Woman ;
+    sh:not [ sh:class :Man ] ;
+    sh:message "A Woman cannot also be typed Man (gender disjointness violation)." .
+
+
+# -------------------------------------------------------------------
+# 7. BIOLOGICAL MOTHER CARDINALITY
+# -------------------------------------------------------------------
+
+:Person-hasBiologicalMother-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :hasBiologicalMother ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 hasBiologicalMother fact; check for an unmerged duplicate entity." .
+
+
+# -------------------------------------------------------------------
+# 8. MOTHER WITHOUT A SUPPORTING CHILD ASSERTION
+#    OWL existential semantics does not materialize a specific named child
+#    that satisfies this closed-world completeness requirement.
+# -------------------------------------------------------------------
+
+:MotherRequiresChildShape
+    a sh:NodeShape ;
+    sh:targetClass :Mother ;
+    sh:property [
+        sh:path :hasChild ;
+        sh:minCount 1 ;
+        sh:message "Entity typed Mother must have at least one explicit or inferred hasChild relation." ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 9. IDENTITY CONTRADICTION
+# -------------------------------------------------------------------
+
+:IdentityContradictionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "Entity is asserted both owl:sameAs and owl:differentFrom the same node; this is a coreference contradiction." ;
+        sh:select """
+            PREFIX owl: <http://www.w3.org/2002/07/owl#>
+            SELECT $this ?other
+            WHERE {
+                $this owl:sameAs ?other .
+                $this owl:differentFrom ?other .
+            }
+        """ ;
+    ] .
+
+
+# -------------------------------------------------------------------
+# 10. UNCLE / AUNT VS. PARENT/CHILD CONTRADICTIONS
+#     Range-type checks are omitted because inference derives them.
+# -------------------------------------------------------------------
+
+:Man-isUncleOf-Disjoint
+    a sh:PropertyShape ;
+    sh:targetClass :Man ;
+    sh:path :isUncleOf ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isUncleOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+:Woman-isAuntOf-Disjoint
+    a sh:PropertyShape ;
+    sh:targetClass :Woman ;
+    sh:path :isAuntOf ;
+    sh:disjoint :hasDaughter, :hasFather, :hasMother, :hasParent,
+                :hasSon, :isChildOf, :isDaughterOf, :isFatherOf,
+                :isMotherOf, :isParentOf, :isSonOf ;
+    sh:message "isAuntOf value set must not overlap with any parent/child relation value set for the same subject." .
+
+
+# -------------------------------------------------------------------
+# 11. REVERSED OR SELF-REFERENTIAL UNCLE / AUNT RELATIONS
+# -------------------------------------------------------------------
+
+:UncleDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isUncleOf direction looks reversed: the object is already on record as this node's parent." ;
+        sh:select """
+            SELECT $this ?nephew
+            WHERE {
+                $this :isUncleOf ?nephew .
+                ?nephew :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+:AuntDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isAuntOf direction looks reversed: the object is already on record as this node's parent." ;
+        sh:select """
+            SELECT $this ?niece
+            WHERE {
+                $this :isAuntOf ?niece .
+                ?niece :isParentOf $this .
+            }
+        """ ;
+    ] .
+
+:Person-isUncleOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isUncleOf ;
+    esh:isIrreflexive true .
+
+:Person-isAuntOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isAuntOf ;
+    esh:isIrreflexive true .
+
+
+# -------------------------------------------------------------------
+# 12. INVERSE-PATH FATHER / MOTHER CARDINALITY
+#     Type checks are omitted because inference derives the asserting
+#     subjects' classes from isFatherOf/isMotherOf domains.
+# -------------------------------------------------------------------
+
+:Person-isFatherOf-Inverse-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isFatherOf ] ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isFatherOf fact asserted about them." .
+
+:Person-isMotherOf-Inverse-Cardinality
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path [ sh:inversePath :isMotherOf ] ;
+    sh:maxCount 1 ;
+    sh:message "A person may have at most 1 isMotherOf fact asserted about them." .
+
+
+# -------------------------------------------------------------------
+# 13. REVERSED OR SELF-REFERENTIAL GRANDPARENT RELATIONS
+# -------------------------------------------------------------------
+
+:GrandparentDirectionShape
+    a sh:NodeShape ;
+    sh:targetClass :Person ;
+    sh:sparql [
+        sh:message "isGrandparentOf direction looks reversed: a two-hop parent/child chain shows this node is the grandchild." ;
+        sh:select """
+            SELECT $this ?other
+            WHERE {
+                $this :isGrandparentOf ?other .
+                {
+                    $this :hasParent ?p .
+                    ?p :hasParent ?other .
+                } UNION {
+                    ?other :hasChild ?c .
+                    ?c :hasChild $this .
+                }
+            }
+        """ ;
+    ] .
+
+:Person-isGrandparentOf-Irreflexive
+    a sh:PropertyShape ;
+    sh:targetClass :Person ;
+    sh:path :isGrandparentOf ;
+    esh:isIrreflexive true .

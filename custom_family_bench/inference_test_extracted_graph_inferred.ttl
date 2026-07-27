@@ -1,0 +1,193 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+
+data:auntActor a :Person,
+        :Woman ;
+    :hasSex data:female ;
+    :isAuntOf data:auntTarget .
+
+data:uncleActor a :Man,
+        :Person ;
+    :hasSex data:male ;
+    :isUncleOf data:uncleTarget .
+
+data:auntTarget a :Person .
+
+data:beth a :Person ;
+    :marriedTo data:alex .
+
+data:uncleTarget a :Person .
+
+data:sibling a :Person ;
+    :hasRelation data:child ;
+    :isBloodrelationOf data:child ;
+    :isSiblingOf data:child .
+
+data:inverseChild a :Person ;
+    :hasAncestor data:parentWithChild ;
+    :hasParent data:parentWithChild ;
+    :hasRelation data:parentWithChild ;
+    :isChildOf data:parentWithChild .
+
+data:parentWithChild a :Ancestor,
+        :Person ;
+    :hasChild data:inverseChild ;
+    :hasRelation data:inverseChild ;
+    :isAncestorOf data:inverseChild ;
+    :isParentOf data:inverseChild .
+
+data:daughterObject a :Person,
+        :Woman ;
+    :hasAncestor data:parentWithDaughter ;
+    :hasParent data:parentWithDaughter ;
+    :hasRelation data:parentWithDaughter ;
+    :hasSex data:female ;
+    :isChildOf data:parentWithDaughter ;
+    :isDaughterOf data:parentWithDaughter .
+
+data:fatherChild a :Person ;
+    :hasAncestor data:fatherObject ;
+    :hasFather data:fatherObject ;
+    :hasParent data:fatherObject ;
+    :hasRelation data:fatherObject ;
+    :isChildOf data:fatherObject .
+
+data:fatherObject a :Ancestor,
+        :Man,
+        :Person ;
+    :hasChild data:fatherChild ;
+    :hasRelation data:fatherChild ;
+    :hasSex data:male ;
+    :isAncestorOf data:fatherChild ;
+    :isFatherOf data:fatherChild ;
+    :isParentOf data:fatherChild .
+
+data:motherChild a :Person ;
+    :hasAncestor data:motherObject ;
+    :hasMother data:motherObject ;
+    :hasParent data:motherObject ;
+    :hasRelation data:motherObject ;
+    :isChildOf data:motherObject .
+
+data:motherObject a :Ancestor,
+        :Person,
+        :Woman ;
+    :hasChild data:motherChild ;
+    :hasRelation data:motherChild ;
+    :hasSex data:female ;
+    :isAncestorOf data:motherChild ;
+    :isMotherOf data:motherChild ;
+    :isParentOf data:motherChild .
+
+data:parentWithDaughter a :Ancestor,
+        :Person ;
+    :hasChild data:daughterObject ;
+    :hasDaughter data:daughterObject ;
+    :hasRelation data:daughterObject ;
+    :isAncestorOf data:daughterObject ;
+    :isParentOf data:daughterObject .
+
+data:parentWithSon a :Ancestor,
+        :Person ;
+    :hasChild data:sonObject ;
+    :hasRelation data:sonObject ;
+    :hasSon data:sonObject ;
+    :isAncestorOf data:sonObject ;
+    :isParentOf data:sonObject .
+
+data:sonObject a :Man,
+        :Person ;
+    :hasAncestor data:parentWithSon ;
+    :hasParent data:parentWithSon ;
+    :hasRelation data:parentWithSon ;
+    :hasSex data:male ;
+    :isChildOf data:parentWithSon ;
+    :isSonOf data:parentWithSon .
+
+data:sonParent a :Ancestor,
+        :Person ;
+    :hasChild data:sonSubject ;
+    :hasRelation data:sonSubject ;
+    :hasSon data:sonSubject ;
+    :isAncestorOf data:sonSubject ;
+    :isParentOf data:sonSubject .
+
+data:sonSubject a :Man,
+        :Person ;
+    :hasAncestor data:sonParent ;
+    :hasParent data:sonParent ;
+    :hasRelation data:sonParent ;
+    :hasSex data:male ;
+    :isChildOf data:sonParent ;
+    :isSonOf data:sonParent .
+
+data:alex a :Ancestor,
+        :Man,
+        :Person ;
+    :hasChild data:child ;
+    :hasRelation data:child ;
+    :hasSex data:male ;
+    :isAncestorOf data:child ;
+    :isFatherOf data:child ;
+    :isParentOf data:child ;
+    :marriedTo data:beth .
+
+data:daughterParent a :Ancestor,
+        :Person ;
+    :hasChild data:daughterSubject ;
+    :hasDaughter data:daughterSubject ;
+    :hasRelation data:daughterSubject ;
+    :isAncestorOf data:daughterSubject ;
+    :isFatherOf data:daughterSubject ;
+    :isParentOf data:daughterSubject .
+
+data:daughterSubject a :Person,
+        :Woman ;
+    :hasAncestor data:daughterParent ;
+    :hasFather data:daughterParent ;
+    :hasParent data:daughterParent ;
+    :hasRelation data:daughterParent ;
+    :hasSex data:female ;
+    :isChildOf data:daughterParent ;
+    :isDaughterOf data:daughterParent .
+
+data:grandchild a :Person ;
+    :hasAncestor data:grandparent,
+        data:parent ;
+    :hasParent data:parent ;
+    :hasRelation data:grandparent,
+        data:parent ;
+    :isChildOf data:parent ;
+    :isGrandchildOf data:grandparent .
+
+data:grandparent a :Ancestor,
+        :Person ;
+    :hasChild data:parent ;
+    :hasRelation data:grandchild,
+        data:parent ;
+    :isAncestorOf data:grandchild,
+        data:parent ;
+    :isGrandparentOf data:grandchild ;
+    :isParentOf data:parent .
+
+data:child a :Person ;
+    :hasAncestor data:alex ;
+    :hasFather data:alex ;
+    :hasParent data:alex ;
+    :hasRelation data:alex,
+        data:sibling ;
+    :isBloodrelationOf data:sibling ;
+    :isChildOf data:alex ;
+    :isSiblingOf data:sibling .
+
+data:parent a :Ancestor,
+        :Person ;
+    :hasAncestor data:grandparent ;
+    :hasChild data:grandchild ;
+    :hasParent data:grandparent ;
+    :hasRelation data:grandchild,
+        data:grandparent ;
+    :isAncestorOf data:grandchild ;
+    :isChildOf data:grandparent ;
+    :isParentOf data:grandchild .
+
