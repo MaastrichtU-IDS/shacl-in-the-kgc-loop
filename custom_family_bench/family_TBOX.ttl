@@ -60,10 +60,8 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 ###  http://example.com/family_TBOX.ttl#hasAncestor
 :hasAncestor rdf:type owl:ObjectProperty ;
-             rdfs:subPropertyOf :hasRelation ,
-                                owl:topObjectProperty ;
+             rdfs:subPropertyOf owl:topObjectProperty ;
              owl:inverseOf :isAncestorOf ;
-             rdf:type owl:TransitiveProperty ;
              rdfs:domain :Person ;
              rdfs:range :Ancestor .
 
@@ -126,13 +124,6 @@ dcterms:source rdf:type owl:AnnotationProperty .
                       :Person .
 
 
-###  http://example.com/family_TBOX.ttl#hasRelation
-:hasRelation rdf:type owl:ObjectProperty ,
-                      owl:SymmetricProperty ;
-             rdfs:domain :Person ;
-             rdfs:range :Person .
-
-
 ###  http://example.com/family_TBOX.ttl#hasSex
 :hasSex rdf:type owl:ObjectProperty ,
                  owl:FunctionalProperty ;
@@ -161,7 +152,6 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 ###  http://example.com/family_TBOX.ttl#isAncestorOf
 :isAncestorOf rdf:type owl:ObjectProperty ;
-              rdfs:subPropertyOf :hasRelation ;
               rdfs:domain :Ancestor ;
               rdfs:range :Person .
 
@@ -173,14 +163,6 @@ dcterms:source rdf:type owl:AnnotationProperty .
           owl:propertyChainAxiom ( :isSisterOf
                                    :isParentOf
                                  ) .
-
-
-###  http://example.com/family_TBOX.ttl#isBloodrelationOf
-:isBloodrelationOf rdf:type owl:ObjectProperty ;
-                   rdfs:subPropertyOf :hasRelation ,
-                                      owl:topObjectProperty ;
-                   rdfs:domain :Person ;
-                   rdfs:range :Person .
 
 
 ###  http://example.com/family_TBOX.ttl#isBrotherOf
@@ -235,9 +217,8 @@ dcterms:source rdf:type owl:AnnotationProperty .
 
 
 ###  http://example.com/family_TBOX.ttl#isSiblingOf
-:isSiblingOf rdf:type owl:ObjectProperty ;
-             rdfs:subPropertyOf :isBloodrelationOf ;
-             rdf:type owl:SymmetricProperty ,
+:isSiblingOf rdf:type owl:ObjectProperty ,
+                      owl:SymmetricProperty ,
                       owl:TransitiveProperty ;
              rdfs:domain :Person ;
              rdfs:range :Person ;

@@ -6,7 +6,13 @@ either the synchronous or asynchronous runner depending on the config.
 
 import argparse
 import asyncio
+import sys
 from dotenv import load_dotenv
+
+# Rich ontologies (e.g. the co-ode family tree with nested class expressions and
+# role chains) exceed CPython's default recursion limit when rdflib serializes
+# them to Turtle for the prompt.
+sys.setrecursionlimit(10000)
 
 from configs.run_config import RunConfig
 from runner import run

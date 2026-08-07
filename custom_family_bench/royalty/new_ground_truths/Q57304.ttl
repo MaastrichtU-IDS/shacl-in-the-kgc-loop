@@ -1,0 +1,47 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix data: <http://example.com/data#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+data:Prince_Bernhard_of_Lippe-Biesterfeld a :Person ;
+    :hasChild data:Beatrix_of_the_Netherlands,
+        data:Princess_Christina_of_the_Netherlands,
+        data:Princess_Irene_of_the_Netherlands,
+        data:Princess_Margriet_of_the_Netherlands ;
+    :hasFather data:Prince_Bernhard_of_Lippe_%281872%E2%80%931934%29 ;
+    :hasMother data:Armgard_von_Cramm ;
+    :hasSex data:male ;
+    :hasSpouse data:Juliana_of_the_Netherlands ;
+    :isSiblingOf data:Prince_Aschwin_of_Lippe-Biesterfeld .
+
+data:Armgard_von_Cramm a :Person ;
+    :hasSex data:female .
+
+data:Beatrix_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Juliana_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Prince_Aschwin_of_Lippe-Biesterfeld a :Person ;
+    :hasSex data:male .
+
+data:Prince_Bernhard_of_Lippe_%281872%E2%80%931934%29 a :Person ;
+    :hasSex data:male .
+
+data:Princess_Christina_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Princess_Irene_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:Princess_Margriet_of_the_Netherlands a :Person ;
+    :hasSex data:female .
+
+data:male a :Male .
+
+data:female a :Female .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( data:Armgard_von_Cramm data:Beatrix_of_the_Netherlands data:Juliana_of_the_Netherlands data:Prince_Aschwin_of_Lippe-Biesterfeld data:Prince_Bernhard_of_Lippe-Biesterfeld data:Prince_Bernhard_of_Lippe_%281872%E2%80%931934%29 data:Princess_Christina_of_the_Netherlands data:Princess_Irene_of_the_Netherlands data:Princess_Margriet_of_the_Netherlands ) .
+

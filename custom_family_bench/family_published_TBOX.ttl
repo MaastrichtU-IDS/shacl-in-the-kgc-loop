@@ -1,0 +1,229 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:Ancestor a owl:Class ;
+    owl:disjointWith :Marriage,
+        :Sex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Person [ a owl:Restriction ;
+                        owl:onProperty :isAncestorOf ;
+                        owl:someValuesFrom :Person ] ) ] .
+
+:alsoKnownAs a owl:AnnotationProperty .
+
+:formerlyKnownAs a owl:AnnotationProperty .
+
+:hasBirthYear a owl:AnnotationProperty .
+
+:hasBrother a owl:ObjectProperty ;
+    owl:inverseOf :isBrotherOf ;
+    owl:propertyDisjointWith :isChildOf .
+
+:hasDaughter a owl:ObjectProperty ;
+    rdfs:subPropertyOf :hasChild ;
+    owl:inverseOf :isDaughterOf .
+
+:hasDeathYear a owl:AnnotationProperty .
+
+:hasHusband a owl:ObjectProperty ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :hasSpouse ;
+    owl:inverseOf :isHusbandOf ;
+    owl:propertyChainAxiom ( :isFemalePartnerIn :hasMalePartner ) .
+
+:hasMarriageYear a owl:AnnotationProperty .
+
+:hasSister a owl:ObjectProperty ;
+    owl:inverseOf :isSisterOf .
+
+:hasSon a owl:ObjectProperty ;
+    rdfs:subPropertyOf :hasChild ;
+    owl:inverseOf :isSonOf .
+
+:hasWife a owl:ObjectProperty ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :hasSpouse ;
+    owl:inverseOf :isWifeOf ;
+    owl:propertyChainAxiom ( :isMalePartnerIn :hasFemalePartner ) .
+
+:isUncleOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:range :Person ;
+    owl:propertyChainAxiom ( :isBrotherOf :isParentOf ) .
+
+:knownAs a owl:AnnotationProperty .
+
+<http://www.co-ode.org/roberts/family-tree.owl> a owl:Ontology ;
+    rdfs:comment "A simple family relationships ontology and associated instances. the description is of the family of Robert Stevens and the intention is to use the minimal of asserted relationships and the maximum of inference. To do this  I've used role chains, nominals and properties hierarchies." .
+
+<http://www.co-ode.org/roberts/family-tree.owl#hasBirthYear> a rdfs:Datatype .
+
+:hasAncestor a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:subPropertyOf :hasRelation,
+        owl:topObjectProperty ;
+    owl:inverseOf :isAncestorOf .
+
+:hasFather a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :hasParent ;
+    owl:inverseOf :isFatherOf .
+
+:hasFemalePartner a owl:ObjectProperty ;
+    rdfs:domain :Marriage ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :hasPartner ;
+    owl:inverseOf :isFemalePartnerIn .
+
+:hasMalePartner a owl:ObjectProperty ;
+    rdfs:domain :Marriage ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :hasPartner ;
+    owl:inverseOf :isMalePartnerIn .
+
+:hasMother a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :hasParent ;
+    owl:inverseOf :isMotherOf .
+
+:isBloodrelationOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf :hasRelation,
+        owl:topObjectProperty .
+
+:isDaughterOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf :isChildOf .
+
+:isFatherOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf :isParentOf .
+
+:isHusbandOf a owl:ObjectProperty .
+
+:isMotherOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf :isParentOf .
+
+:isPartnerIn a owl:ObjectProperty .
+
+:isSisterOf a owl:ObjectProperty ;
+    rdfs:domain :Woman ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isSiblingOf .
+
+:isSonOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf :isChildOf .
+
+:isSpouseOf a owl:ObjectProperty .
+
+:isWifeOf a owl:ObjectProperty .
+
+:Female a owl:Class ;
+    rdfs:subClassOf :Sex ;
+    owl:disjointWith :Male .
+
+:hasChild a owl:ObjectProperty ;
+    owl:inverseOf :isChildOf .
+
+:hasPartner a owl:ObjectProperty ;
+    rdfs:domain :Marriage ;
+    rdfs:range :Person ;
+    owl:inverseOf :isPartnerIn .
+
+:hasRelation a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person .
+
+:hasSpouse a owl:ObjectProperty ;
+    owl:inverseOf :isSpouseOf .
+
+:isAncestorOf a owl:ObjectProperty .
+
+:isBrotherOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isSiblingOf .
+
+:isFemalePartnerIn a owl:ObjectProperty .
+
+:isMalePartnerIn a owl:ObjectProperty .
+
+:isSiblingOf a owl:ObjectProperty,
+        owl:SymmetricProperty,
+        owl:TransitiveProperty ;
+    rdfs:subPropertyOf :isBloodrelationOf ;
+    owl:propertyChainAxiom ( :hasParent :isParentOf ) .
+
+:DomainEntity a owl:Class .
+
+:Male a owl:Class ;
+    rdfs:subClassOf :Sex .
+
+:hasSex a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Sex .
+
+:hasParent a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasAncestor ;
+    owl:equivalentProperty :isChildOf ;
+    owl:inverseOf :isParentOf .
+
+:Marriage a owl:Class ;
+    rdfs:subClassOf :DomainEntity ;
+    owl:disjointWith :Person,
+        :Sex,
+        :Woman .
+
+:isChildOf a owl:ObjectProperty .
+
+:isParentOf a owl:ObjectProperty .
+
+:Man a owl:Class ;
+    owl:disjointWith :Marriage,
+        :Woman ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Person [ a owl:Restriction ;
+                        owl:onProperty :hasSex ;
+                        owl:someValuesFrom :Male ] ) ] .
+
+:Sex a owl:Class ;
+    rdfs:subClassOf :DomainEntity ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Female :Male ) ] .
+
+:Woman a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Person [ a owl:Restriction ;
+                        owl:onProperty :hasSex ;
+                        owl:someValuesFrom :Female ] ) ] .
+
+:Person a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :hasSex ;
+            owl:someValuesFrom :Sex ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onClass :Person ;
+            owl:onProperty :hasParent ],
+        [ a owl:Restriction ;
+            owl:onProperty :hasFather ;
+            owl:someValuesFrom :Man ],
+        [ a owl:Restriction ;
+            owl:onProperty :hasMother ;
+            owl:someValuesFrom :Woman ],
+        :DomainEntity ;
+    owl:disjointWith :Sex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Man :Woman ) ] .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest () ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] ] .
+

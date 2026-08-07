@@ -1,0 +1,340 @@
+@prefix : <http://example.com/family_TBOX.ttl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix ns2: <http://www.w3.org/2003/11/swrl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+: a owl:Ontology ;
+    dcterms:source <http://www.co-ode.org/roberts/family-tree.owl> .
+
+:alsoKnownAs a owl:AnnotationProperty .
+
+:formerlyKnownAs a owl:AnnotationProperty .
+
+:hasBirthYear a owl:AnnotationProperty .
+
+:hasDeathYear a owl:AnnotationProperty .
+
+:hasMarriageYear a owl:AnnotationProperty .
+
+:isAuntOf a owl:ObjectProperty ;
+    rdfs:domain :Woman ;
+    rdfs:range :Person ;
+    owl:propertyChainAxiom ( :isSisterOf :isParentOf ) .
+
+:isUncleOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:range :Person ;
+    owl:propertyChainAxiom ( :isBrotherOf :isParentOf ) .
+
+:knownAs a owl:AnnotationProperty .
+
+dcterms:source a owl:AnnotationProperty .
+
+ns1:isRuleEnabled a owl:AnnotationProperty .
+
+:female a :Female,
+        owl:NamedIndividual .
+
+:hasBrother a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :isSiblingOf ;
+    owl:inverseOf :isBrotherOf ;
+    owl:propertyDisjointWith :isChildOf,
+        :isParentOf .
+
+:hasDaughter a owl:ObjectProperty ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :hasChild,
+        :isParentOf ;
+    owl:inverseOf :isDaughterOf .
+
+:hasFather a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :hasParent ;
+    owl:inverseOf :isFatherOf .
+
+:hasMother a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :hasParent,
+        :isChildOf ;
+    owl:inverseOf :isMotherOf .
+
+:hasSister a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Woman ;
+    rdfs:subPropertyOf :isSiblingOf ;
+    owl:inverseOf :isSisterOf ;
+    owl:propertyDisjointWith :isChildOf,
+        :isParentOf .
+
+:hasSon a owl:ObjectProperty ;
+    rdfs:range :Man ;
+    rdfs:subPropertyOf :hasChild,
+        :isParentOf ;
+    owl:inverseOf :isSonOf .
+
+:isBloodrelationOf a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasRelation,
+        owl:topObjectProperty .
+
+:isDaughterOf a owl:ObjectProperty ;
+    rdfs:domain :Woman ;
+    rdfs:subPropertyOf :hasParent,
+        :isChildOf .
+
+:isFatherOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasChild,
+        :isParentOf .
+
+:isMotherOf a owl:ObjectProperty ;
+    rdfs:domain :Woman ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasChild,
+        :isParentOf .
+
+:isSonOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:subPropertyOf :hasParent,
+        :isChildOf .
+
+:male a :Male,
+        owl:NamedIndividual .
+
+:hasAncestor a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:domain :Person ;
+    rdfs:subPropertyOf :hasRelation,
+        owl:topObjectProperty ;
+    owl:inverseOf :isAncestorOf .
+
+:isBrotherOf a owl:ObjectProperty ;
+    rdfs:domain :Man ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isSiblingOf ;
+    owl:propertyDisjointWith :isChildOf,
+        :isParentOf .
+
+:p a ns2:Variable .
+
+:Female a owl:Class ;
+    rdfs:subClassOf :Sex ;
+    owl:disjointWith :Male .
+
+:hasRelation a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person .
+
+:isAncestorOf a owl:ObjectProperty ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasRelation .
+
+:Male a owl:Class ;
+    rdfs:subClassOf :Sex .
+
+:isSisterOf a owl:ObjectProperty ;
+    rdfs:domain :Woman ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isSiblingOf .
+
+:hasSex a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Sex .
+
+:Sex a owl:Class ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Female :Male ) ] .
+
+:hasChild a owl:ObjectProperty ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isAncestorOf ;
+    owl:inverseOf :isChildOf .
+
+:hasParent a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :hasAncestor ;
+    owl:equivalentProperty :isChildOf ;
+    owl:inverseOf :isParentOf .
+
+:isSiblingOf a owl:ObjectProperty,
+        owl:SymmetricProperty ;
+    rdfs:domain :Person ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isBloodrelationOf .
+
+:isChildOf a owl:ObjectProperty ;
+    rdfs:domain :Person ;
+    rdfs:subPropertyOf :hasAncestor ;
+    owl:propertyDisjointWith :isSisterOf .
+
+:Man a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue :male ;
+            owl:onProperty :hasSex ] ;
+    owl:disjointWith :Sex,
+        :Woman ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Person [ a owl:Restriction ;
+                        owl:onProperty :hasSex ;
+                        owl:someValuesFrom :Male ] ) ] .
+
+:isParentOf a owl:ObjectProperty ;
+    rdfs:range :Person ;
+    rdfs:subPropertyOf :isAncestorOf ;
+    owl:propertyDisjointWith :isSisterOf .
+
+:x a ns2:Variable .
+
+:Woman a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:hasValue :female ;
+            owl:onProperty :hasSex ] ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Person [ a owl:Restriction ;
+                        owl:onProperty :hasSex ;
+                        owl:someValuesFrom :Female ] ) ] .
+
+:y a ns2:Variable .
+
+:Person a owl:Class ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty :hasFather ;
+            owl:someValuesFrom :Man ],
+        [ a owl:Restriction ;
+            owl:onProperty :hasMother ;
+            owl:someValuesFrom :Woman ],
+        [ a owl:Restriction ;
+            owl:onProperty :hasSex ;
+            owl:someValuesFrom :Sex ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "2"^^xsd:nonNegativeInteger ;
+            owl:onClass :Person ;
+            owl:onProperty :hasParent ] ;
+    owl:disjointWith :Sex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Man :Woman ) ] .
+
+[] a ns2:Imp ;
+    rdfs:label "infer isSiblingOf from shared parent" ;
+    ns1:isRuleEnabled true ;
+    ns2:body [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :p ;
+                    ns2:propertyPredicate :hasParent ] ;
+            rdf:rest [ a ns2:AtomList ;
+                    rdf:first [ a ns2:IndividualPropertyAtom ;
+                            ns2:argument1 :p ;
+                            ns2:argument2 :y ;
+                            ns2:propertyPredicate :isParentOf ] ;
+                    rdf:rest [ a ns2:AtomList ;
+                            rdf:first [ a ns2:DifferentIndividualsAtom ;
+                                    ns2:argument1 :x ;
+                                    ns2:argument2 :y ] ;
+                            rdf:rest () ] ] ] ;
+    ns2:head [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :isSiblingOf ] ;
+            rdf:rest () ] .
+
+[] a ns2:Imp ;
+    rdfs:label "infer hasSon" ;
+    ns1:isRuleEnabled true ;
+    rdfs:comment "" ;
+    ns2:body [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasChild ] ;
+            rdf:rest [ a ns2:AtomList ;
+                    rdf:first [ a ns2:ClassAtom ;
+                            ns2:argument1 :y ;
+                            ns2:classPredicate :Man ] ;
+                    rdf:rest () ] ] ;
+    ns2:head [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasSon ] ;
+            rdf:rest () ] .
+
+[] a ns2:Imp ;
+    rdfs:label "infer hasBrother" ;
+    ns1:isRuleEnabled true ;
+    rdfs:comment "" ;
+    ns2:body [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :isSiblingOf ] ;
+            rdf:rest [ a ns2:AtomList ;
+                    rdf:first [ a ns2:ClassAtom ;
+                            ns2:argument1 :y ;
+                            ns2:classPredicate :Man ] ;
+                    rdf:rest () ] ] ;
+    ns2:head [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasBrother ] ;
+            rdf:rest () ] .
+
+[] a ns2:Imp ;
+    rdfs:label "infer hasDaughter" ;
+    ns1:isRuleEnabled true ;
+    rdfs:comment "" ;
+    ns2:body [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasChild ] ;
+            rdf:rest [ a ns2:AtomList ;
+                    rdf:first [ a ns2:ClassAtom ;
+                            ns2:argument1 :y ;
+                            ns2:classPredicate :Woman ] ;
+                    rdf:rest () ] ] ;
+    ns2:head [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasDaughter ] ;
+            rdf:rest () ] .
+
+[] a ns2:Imp ;
+    rdfs:label "infer hasSister" ;
+    ns1:isRuleEnabled true ;
+    rdfs:comment "" ;
+    ns2:body [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :isSiblingOf ] ;
+            rdf:rest [ a ns2:AtomList ;
+                    rdf:first [ a ns2:ClassAtom ;
+                            ns2:argument1 :y ;
+                            ns2:classPredicate :Woman ] ;
+                    rdf:rest () ] ] ;
+    ns2:head [ a ns2:AtomList ;
+            rdf:first [ a ns2:IndividualPropertyAtom ;
+                    ns2:argument1 :x ;
+                    ns2:argument2 :y ;
+                    ns2:propertyPredicate :hasSister ] ;
+            rdf:rest () ] .
+

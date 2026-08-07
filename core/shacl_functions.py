@@ -7,6 +7,7 @@ and artifacts.
 
 from rdflib import Graph, SH, RDF, URIRef
 from pyshacl import validate as py_validate
+import owlrl
 import re
 import textwrap
 
@@ -15,9 +16,33 @@ from helpers import strip_uri, strip_ns
 from core.data_graph_functions import extract_classes
 
 
+def infer_closure(data_graph: Graph, ont_graph: Graph) -> Graph:
+    """Materialize the OWL-RL closure of the extracted triples together with the
+    ontology TBox.
+
+    Bridges relation direction/subsumption (e.g. `isFatherOf` -> `isParentOf`
+    -> inverse `hasParent`) and asserts inferable rdf:types (domain/range), so
+    downstream SHACL shapes and triple matching see the entailed graph rather
+    than only the raw extracted triples. Returns a new graph; inputs are left
+    untouched.
+    """
+    inferred = Graph()
+    for prefix, ns in data_graph.namespaces():
+        inferred.bind(prefix, ns)
+    for triple in data_graph:
+        inferred.add(triple)
+    for triple in ont_graph:
+        inferred.add(triple)
+    owlrl.DeductiveClosure(owlrl.OWLRL_Semantics).expand(inferred)
+    return inferred
+
+
 def pyshacl_validate(data_graph: Graph, ont_graph: Graph, shacl_graph: Graph, debug: bool = False) -> tuple[bool, ValidationReport]:
+    # Step 2: run OWL-RL inference on the extracted triples (+ TBox) BEFORE SHACL,
+    # so the shapes validate the entailed graph (inferred types/relations included).
+    inferred_graph = infer_closure(data_graph, ont_graph)
     conforms, results_graph, _ = py_validate(
-        data_graph=data_graph + shacl_graph,
+        data_graph=inferred_graph + shacl_graph,
         shacl_graph=shacl_graph,
         #ont_graph=ont_graph,
         advanced=True,
